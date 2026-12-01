@@ -2,9 +2,9 @@
   "version": 1,
   "formats": {
     "Test": {
-      "matches": 931,
-      "through": "2026-11-23",
-      "revision": "4fed2f058d69e4b4"
+      "matches": 932,
+      "through": "2026-11-26",
+      "revision": "c872e7e81afc98eb"
     },
     "ODI": {
       "matches": 3246,
