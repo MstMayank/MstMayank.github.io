@@ -1,5 +1,7 @@
 {
-  "discoveryPending": [],
+  "discoveryPending": [
+    "series 1561006 on 2026-11-29: HTTP Error 502: Bad Gateway"
+  ],
   "matches": {
     "1525664": {
       "aliases": {
