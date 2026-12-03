@@ -9802,6 +9802,11 @@
         "title": "Thailand win ICC Women's World Twenty20 Qualifying Series Asia Region"
       },
       {
+        "date": "2026-11-27",
+        "summary": "Indonesia defeated Malaysia by 8 wickets in the final of Malaysia Women's T20I Tri-Series.",
+        "title": "Indonesia win Malaysia Women's T20I Tri-Series"
+      },
+      {
         "competition": "Men’s ODI",
         "date": "2013-11-27",
         "summary": "Dale Steyn took 6 wickets for 39 runs for South Africa against Pakistan in ODI cricket.",
@@ -9812,12 +9817,6 @@
         "date": "2017-11-27",
         "summary": "Nisha Ali took 5 wickets for 7 runs for United Arab Emirates against Thailand in T20I cricket.",
         "title": "Nisha Ali takes 5/7 against Thailand"
-      },
-      {
-        "competition": "Men’s T20I",
-        "date": "2026-11-27",
-        "summary": "Jamie Overton took 5 wickets for 12 runs for England against Australia in T20I cricket.",
-        "title": "Jamie Overton takes 5/12 against Australia"
       }
     ],
     "11-28": [
@@ -9873,8 +9872,8 @@
       {
         "competition": "Men’s T20I",
         "date": "2026-11-29",
-        "summary": "Mitchell Ross Marsh scored 119 for Australia against England in T20I cricket.",
-        "title": "Mitchell Ross Marsh scores 119 against England"
+        "summary": "Mitchell Marsh scored 119 for Australia against England in T20I cricket.",
+        "title": "Mitchell Marsh scores 119 against England"
       },
       {
         "competition": "Men’s T20I",
@@ -9955,6 +9954,12 @@
         "title": "Ravi Rampaul takes 5/49 against Bangladesh"
       },
       {
+        "competition": "Men’s T20I",
+        "date": "2026-12-02",
+        "summary": "Mitchell Marsh scored 105 for Australia against England in T20I cricket.",
+        "title": "Mitchell Marsh scores 105 against England"
+      },
+      {
         "competition": "Men’s ODI",
         "date": "2012-12-02",
         "summary": "Anamul Haque scored 120 for Bangladesh against West Indies in ODI cricket.",
@@ -9965,12 +9970,6 @@
         "date": "2007-12-02",
         "summary": "Herschelle Gibbs scored 119 for South Africa against New Zealand in ODI cricket.",
         "title": "Herschelle Gibbs scores 119 against New Zealand"
-      },
-      {
-        "competition": "Men’s ODI",
-        "date": "2011-12-02",
-        "summary": "Virat Kohli scored 117 for India against West Indies in ODI cricket.",
-        "title": "Virat Kohli scores 117 against West Indies"
       }
     ],
     "12-03": [
