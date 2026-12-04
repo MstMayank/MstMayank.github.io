@@ -3,10 +3,12 @@ import assert from 'node:assert/strict';
 import {start,validate,players,nextBid,teams,computerBid,tick,advance,placeBid,canBid} from '../browser-auction/game/engine';
 import {miniAuction,miniPlan,MINI_PENDING} from '../browser-auction/game/mini-auction';
 import {miniFixture} from './mini-auction-fixture';
-test('confirmed releases can start while new registrations are pending',()=>{
- const game=start('rcb');assert.ok(validate(game));assert.equal(miniAuction.registrationsConfirmed,false);
- assert.equal(Object.values(game.squads).flat().length,184);assert.equal(game.queue.length,86);
+test('published auction starts in PDF lot order with locked retentions',()=>{
+ const game=start('rcb');assert.ok(validate(game));assert.equal(miniAuction.registrationsConfirmed,true);
+ assert.equal(Object.values(game.squads).flat().length,184);assert.equal(game.queue.length,282);
  assert.equal(game.purses.rcb,1415);assert.equal(game.purses.lsg,4745);
+ assert.deepEqual(game.queue,miniAuction.registeredPlayers.map(r=>r.player.id));
+ assert.deepEqual(miniAuction.registeredPlayers.map(r=>r.player.lot),Array.from({length:282},(_,i)=>i+1));
  const config=miniFixture();config.status='pending';assert.throws(()=>start('rcb',config),new RegExp(MINI_PENDING));
  config.status='ready';config.registrationsConfirmed=false;assert.throws(()=>start('rcb',config),/Unconfirmed registrations/);
  config.registeredPlayers=[];assert.ok(validate(start('rcb',config),config));
@@ -51,6 +53,6 @@ test('every franchise can complete the published released-player auction without
    }else g=advance(g);
    assert.ok(validate(g),team.id+' step '+steps);
   }
-  assert.equal(g.stage,'COMPLETE');assert.equal(g.history.length,86);
+  assert.equal(g.stage,'COMPLETE');assert.equal(g.history.length,282);
  }
 });

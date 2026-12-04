@@ -4,7 +4,7 @@ import setData from './auction-sets.json';
 import {bidLimit,strategyFor,STRATEGIES,valueReport} from './strategy';
 export {STRATEGIES,strategyFor} from './strategy';
 
-const uncappedIds=new Set([...setData.uncappedPlayerIds,...miniAuction.registeredPlayers.filter(r=>r.uncapped).map(r=>r.player.id)]);
+const uncappedIds=new Set([...setData.uncappedPlayerIds.filter(id=>!miniAuction.registeredPlayers.some(r=>r.player.id===id)),...miniAuction.registeredPlayers.filter(r=>r.uncapped).map(r=>r.player.id)]);
 export const auctionSets=['Wicketkeepers','Batters','All-rounders','Bowlers','Uncapped players'] as const;
 export function auctionSet(player:Player):typeof auctionSets[number]{
   if(uncappedIds.has(player.id))return 'Uncapped players';
@@ -44,7 +44,7 @@ export function canBid(g:Game,teamId:string,price=nextBid(g)){
 export function start(teamId:string,config:MiniAuction=miniAuction):Game{
   if(!teams.some(t=>t.id===teamId))throw Error('Choose a valid team.');
   const {squads,purses,budgets,prices,catalog}=miniPlan(config);
-  const queue=Object.keys(prices).sort((a,b)=>auctionSets.indexOf(auctionSet(catalog.get(a)!))-auctionSets.indexOf(auctionSet(catalog.get(b)!))||prices[b]-prices[a]||a.localeCompare(b));
+  const queue=Object.keys(prices).sort((a,b)=>(catalog.get(a)!.lot ?? Infinity)-(catalog.get(b)!.lot ?? Infinity)||auctionSets.indexOf(auctionSet(catalog.get(a)!))-auctionSets.indexOf(auctionSet(catalog.get(b)!))||prices[b]-prices[a]||a.localeCompare(b));
   return {version:2,mode:'MINI',poolRevision:config.revision,budgets,entryPrices:prices,registeredPlayers:config.registeredPlayers.map(r=>r.player),revision:0,teamId,squads,purses,queue,index:0,bid:0,leader:null,passed:[],seconds:10,stage:'BIDDING',paused:true,history:[],message:'Retained squads are locked. Start bidding when you’re ready.'};
 }
 

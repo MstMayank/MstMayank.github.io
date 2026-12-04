@@ -1,16 +1,17 @@
 {
   "season": 2027,
   "status": "ready",
-  "revision": "2027-retentions-2026-11-18-released-preview-v1",
+  "revision": "ipl-2027-auction-list-2026-12-03",
   "retentionsConfirmed": true,
-  "registrationsConfirmed": false,
-  "basePrices": "simulation",
+  "registrationsConfirmed": true,
+  "basePrices": "official",
   "sources": [
     "https://www.cricbuzz.com/cricket-news/140949/ipl-2027-all-retentions-and-releases-cricbuzzcom",
     "https://www.rajasthanroyals.com/latest-news/ipl-2027-rr-players-retention-list-retained-released",
     "https://www.gujarattitansipl.com/ipl-2027-retentions",
     "https://www.iplt20.com/news/article/mohd-shami-and-m-siddharth-traded-to-rajasthan-royals-sam-curran-traded-to-lucknow-super-giants",
-    "https://www.iplt20.com/news/article/harshal-patel-traded-to-gujarat-titans-from-sunrisers-hyderabad"
+    "https://www.iplt20.com/news/article/harshal-patel-traded-to-gujarat-titans-from-sunrisers-hyderabad",
+    "https://www.iplt20.com/cms/files/jot2qw8s50z1/1C2rzkzPKzoAooxX6DUxJ2/98f575a1549feb25c4834476e1cfd4cb/TATA_IPL_2027_Auction_List_3rd_December.pdf"
   ],
   "teams": {
     "csk": {
@@ -802,211 +803,39 @@
   },
   "releasedPlayers": [
     {
-      "id": "ipl-f4fba21e-0212-4637-8059-38b4d8cae682",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-ec280c77-b2ea-428a-9863-69f71c25e788",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-bd6945ff-904f-4e4b-af8b-7cb7b3e371a3",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-573b5a8d-0c09-4d9c-b49f-efc0b34b6c1e",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-7ab8ba6e-986e-4fd9-b149-fcfc6c816c36",
-      "basePriceLakh": 100
-    },
-    {
-      "id": "ipl-aa897886-742b-4030-9ab3-41758c120eb2",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-5927d16d-7590-4198-b80e-d0a91688826d",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-684afa6e-59c8-4425-bcef-8d95659af6af",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-1cda4d55-ae58-4bd0-9eef-a689660cb59b",
-      "basePriceLakh": 100
-    },
-    {
-      "id": "ipl-dbdecfdc-6207-42c0-a89d-1f043038ff71",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-249ba79f-6914-43ea-a573-8df1fbcdb614",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-0ffdb1b8-673b-43ba-899d-f73591b333e3",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-d8ef30f9-0585-41b6-9fa1-52446fd5bfb6",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-3fe37c1b-923c-48ff-820a-c84bece0ece3",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-7833cfb4-9ea5-4003-9537-7e09001d7bc3",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-336e718e-daed-45eb-b5f8-8af98aafbb86",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-00cacbc7-9653-4040-9ff3-03f6b4fb114b",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-ae73cb65-5aae-4bb6-8940-cb65b6d1c753",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-ee2f3969-85c3-44f8-92a7-b66e62d27cc9",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-87788332-24a6-47e0-8137-e140ec4d63cd",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-e2295c33-e3b2-4feb-b4d5-47a699903252",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-fac47c06-8bae-4838-a576-7f158d52f663",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-ca84de69-27d0-4852-9956-0ea88e86f599",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-7ea9d1e7-564d-4d8d-ab0a-fd0b4c8faa13",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-623e455d-76be-4cb0-8d59-ebf213e979c8",
-      "basePriceLakh": 200
-    },
-    {
       "id": "ipl-472104a1-11b0-4f9a-a7d9-bf9685ba880f",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-cc58629c-af9d-4ee5-8bee-698bb6f7b4cb",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-610a260d-3195-4760-84d8-5354607a832c",
-      "basePriceLakh": 100
+      "basePriceLakh": 75
     },
     {
       "id": "ipl-7f31f192-224c-4d6c-aa27-c11d4a84857c",
+      "basePriceLakh": 75
+    },
+    {
+      "id": "ipl-c7f6b263-8041-461f-8b3a-82c070d68510",
       "basePriceLakh": 200
     },
     {
-      "id": "ipl-8fcb7dd1-d4ac-4961-b814-64af6b5c28e8",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-14944865-9494-455c-b339-cff5b8b039eb",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-1f26a054-3c7f-4fa1-82c0-3057221e1686",
-      "basePriceLakh": 100
-    },
-    {
-      "id": "ipl-78688c2f-c599-4d53-a33d-5019d6c48253",
-      "basePriceLakh": 100
-    },
-    {
-      "id": "ipl-42d6087f-0ced-49d3-9d86-2d96795519c7",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-2fc7c130-8327-4e84-9d7d-5ccc09b322b2",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-970b06bf-2a42-4c1a-8157-93036d0700bf",
-      "basePriceLakh": 100
-    },
-    {
-      "id": "ipl-d53bcc73-0ed1-4c2c-833f-15be64bb2446",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-e47a5a38-7d91-4709-a5bb-f3cb5995c268",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-1d758638-d708-4b89-96c7-cd1cf3cb8623",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-c9a740e1-9bf6-4cc4-90a7-676cf99f64a5",
-      "basePriceLakh": 100
-    },
-    {
-      "id": "ipl-5bdb8d0b-74d6-498b-860c-b740d36961dc",
-      "basePriceLakh": 100
-    },
-    {
-      "id": "ipl-434136d2-5375-44a5-9171-5fb3e01abd2a",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-c7608f6f-661b-4043-bd43-efdf88e3b79c",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-c8d06511-d621-4e7a-82a6-e8fc0e546d05",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-d1575619-7447-4911-943a-73bf6639e074",
-      "basePriceLakh": 100
-    },
-    {
-      "id": "ipl-ae1abc5f-f213-44af-9d0a-04c84b951b50",
-      "basePriceLakh": 100
+      "id": "ipl-fac47c06-8bae-4838-a576-7f158d52f663",
+      "basePriceLakh": 75
     },
     {
       "id": "ipl-68ae36e2-00d4-4d93-be51-1ccdcc056138",
       "basePriceLakh": 200
     },
     {
-      "id": "ipl-2a9353ee-f76e-445c-ad2f-5fdfc0444c7f",
-      "basePriceLakh": 100
-    },
-    {
-      "id": "ipl-b34d09be-77fa-434b-97b5-22b9beb798eb",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-a6c1a92e-ca31-4213-af08-d501653636e9",
+      "id": "ipl-76d02e46-ac83-4f34-80c3-20c0608e59c3",
       "basePriceLakh": 200
     },
     {
-      "id": "ipl-61761e27-5930-4284-a9b7-502207955b94",
-      "basePriceLakh": 30
+      "id": "ipl-e47a5a38-7d91-4709-a5bb-f3cb5995c268",
+      "basePriceLakh": 75
     },
     {
-      "id": "ipl-8ff6d6c1-e5a9-41c2-9453-e451c85d1813",
+      "id": "ipl-c9a740e1-9bf6-4cc4-90a7-676cf99f64a5",
+      "basePriceLakh": 75
+    },
+    {
+      "id": "ipl-5bdb8d0b-74d6-498b-860c-b740d36961dc",
       "basePriceLakh": 100
     },
     {
@@ -1014,87 +843,91 @@
       "basePriceLakh": 200
     },
     {
-      "id": "ipl-8ab2c3e0-a13a-46ca-805b-81a66912cc6a",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-76d02e46-ac83-4f34-80c3-20c0608e59c3",
+      "id": "ipl-8ff6d6c1-e5a9-41c2-9453-e451c85d1813",
       "basePriceLakh": 200
     },
     {
-      "id": "ipl-89371fe9-32cb-40b7-ab98-de023186e9ed",
+      "id": "ipl-1cda4d55-ae58-4bd0-9eef-a689660cb59b",
       "basePriceLakh": 200
     },
     {
-      "id": "ipl-0092311e-73e9-4f70-bb38-f0e8be3a3379",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-15281d08-fe87-429d-bb50-52d9032dbdda",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-a9a99fe2-951a-4069-b39b-8fb5d5007e17",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-4de0836e-ce14-43f4-8e33-42049b9cb37b",
+      "id": "ipl-48aa5dc3-9990-4f47-bd84-bd6902667da2",
       "basePriceLakh": 100
     },
     {
-      "id": "ipl-7309a385-e3cb-497d-932f-2779b5f03b17",
+      "id": "ipl-c8d06511-d621-4e7a-82a6-e8fc0e546d05",
       "basePriceLakh": 200
     },
     {
-      "id": "ipl-3ff99b8d-72f2-49b8-8dad-9270faa16b79",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-c7f6b263-8041-461f-8b3a-82c070d68510",
+      "id": "ipl-684afa6e-59c8-4425-bcef-8d95659af6af",
       "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-b91c2efe-3c0b-4f84-b5aa-c3f628414481",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-48904fc9-0f07-4acd-8988-e83d6070dc97",
-      "basePriceLakh": 30
-    },
-    {
-      "id": "ipl-4b2a7361-7cdb-43fc-9692-f41284235064",
-      "basePriceLakh": 30
     },
     {
       "id": "ipl-d038687d-1087-4f5d-947a-60c07442830e",
       "basePriceLakh": 100
     },
     {
-      "id": "ipl-d2d60aff-246c-44fa-973f-e036b63071e2",
-      "basePriceLakh": 200
+      "id": "ipl-dbdecfdc-6207-42c0-a89d-1f043038ff71",
+      "basePriceLakh": 150
     },
     {
-      "id": "ipl-13688f33-8fe1-4989-8dff-2124c28547e6",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-2781c422-4201-4d31-9042-f7f02e6c72bf",
-      "basePriceLakh": 100
-    },
-    {
-      "id": "ipl-02c3d48a-5f7d-4854-94c5-946bd48ea26b",
+      "id": "ipl-61761e27-5930-4284-a9b7-502207955b94",
       "basePriceLakh": 30
     },
     {
-      "id": "ipl-14c3c843-ed5a-4e29-985b-d54e349bf411",
-      "basePriceLakh": 200
+      "id": "ipl-bd6945ff-904f-4e4b-af8b-7cb7b3e371a3",
+      "basePriceLakh": 40
     },
     {
-      "id": "ipl-a6a84974-f373-47c0-99d4-66e545c7cff7",
+      "id": "ipl-610a260d-3195-4760-84d8-5354607a832c",
+      "basePriceLakh": 50
+    },
+    {
+      "id": "ipl-cc58629c-af9d-4ee5-8bee-698bb6f7b4cb",
       "basePriceLakh": 30
     },
     {
-      "id": "ipl-c1b305ff-79d3-4853-a5b7-5971414b6485",
+      "id": "ipl-78688c2f-c599-4d53-a33d-5019d6c48253",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-ec280c77-b2ea-428a-9863-69f71c25e788",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-4de0836e-ce14-43f4-8e33-42049b9cb37b",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-00cacbc7-9653-4040-9ff3-03f6b4fb114b",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-1f26a054-3c7f-4fa1-82c0-3057221e1686",
+      "basePriceLakh": 40
+    },
+    {
+      "id": "ipl-48904fc9-0f07-4acd-8988-e83d6070dc97",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-2a9353ee-f76e-445c-ad2f-5fdfc0444c7f",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-249ba79f-6914-43ea-a573-8df1fbcdb614",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-8ab2c3e0-a13a-46ca-805b-81a66912cc6a",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-4addb11c-f37a-41b4-82f0-69e39f9b4a35",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-d8ef30f9-0585-41b6-9fa1-52446fd5bfb6",
       "basePriceLakh": 30
     },
     {
@@ -1102,11 +935,79 @@
       "basePriceLakh": 30
     },
     {
-      "id": "ipl-ce91f263-45d7-47fa-be0a-00a29b5ad186",
+      "id": "ipl-2781c422-4201-4d31-9042-f7f02e6c72bf",
+      "basePriceLakh": 75
+    },
+    {
+      "id": "ipl-fe31dc03-3e9a-4917-afdb-f62828cc2536",
+      "basePriceLakh": 75
+    },
+    {
+      "id": "ipl-ee2f3969-85c3-44f8-92a7-b66e62d27cc9",
       "basePriceLakh": 200
     },
     {
+      "id": "ipl-ae1abc5f-f213-44af-9d0a-04c84b951b50",
+      "basePriceLakh": 75
+    },
+    {
+      "id": "ipl-a6a84974-f373-47c0-99d4-66e545c7cff7",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-02c3d48a-5f7d-4854-94c5-946bd48ea26b",
+      "basePriceLakh": 30
+    },
+    {
       "id": "ipl-9574e55f-de3f-45fe-9417-5ca502876b8c",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-4b2a7361-7cdb-43fc-9692-f41284235064",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-7ab8ba6e-986e-4fd9-b149-fcfc6c816c36",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-f4fba21e-0212-4637-8059-38b4d8cae682",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-970b06bf-2a42-4c1a-8157-93036d0700bf",
+      "basePriceLakh": 50
+    },
+    {
+      "id": "ipl-b4b4d8e5-714e-4985-8f7b-85a0253637d5",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-b91c2efe-3c0b-4f84-b5aa-c3f628414481",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-3ff99b8d-72f2-49b8-8dad-9270faa16b79",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-13688f33-8fe1-4989-8dff-2124c28547e6",
+      "basePriceLakh": 200
+    },
+    {
+      "id": "ipl-c7608f6f-661b-4043-bd43-efdf88e3b79c",
+      "basePriceLakh": 75
+    },
+    {
+      "id": "ipl-70384a8b-3619-40d2-a18b-559bcb991664",
+      "basePriceLakh": 75
+    },
+    {
+      "id": "ipl-5b07d6b6-23e1-4437-840d-f06f5da0c57b",
+      "basePriceLakh": 200
+    },
+    {
+      "id": "ipl-14944865-9494-455c-b339-cff5b8b039eb",
       "basePriceLakh": 30
     },
     {
@@ -1114,39 +1015,4568 @@
       "basePriceLakh": 30
     },
     {
-      "id": "ipl-a86cf571-96f0-424f-b682-328e623c03cd",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-5b07d6b6-23e1-4437-840d-f06f5da0c57b",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-b4b4d8e5-714e-4985-8f7b-85a0253637d5",
+      "id": "ipl-e2295c33-e3b2-4feb-b4d5-47a699903252",
       "basePriceLakh": 30
     },
     {
-      "id": "ipl-70384a8b-3619-40d2-a18b-559bcb991664",
-      "basePriceLakh": 200
-    },
-    {
-      "id": "ipl-fe31dc03-3e9a-4917-afdb-f62828cc2536",
+      "id": "ipl-ca84de69-27d0-4852-9956-0ea88e86f599",
       "basePriceLakh": 100
     },
     {
-      "id": "ipl-ef3ec648-ac95-4e53-99e6-d386adc4bc79",
-      "basePriceLakh": 200
+      "id": "ipl-8fcb7dd1-d4ac-4961-b814-64af6b5c28e8",
+      "basePriceLakh": 100
     },
     {
-      "id": "ipl-4addb11c-f37a-41b4-82f0-69e39f9b4a35",
+      "id": "ipl-d2d60aff-246c-44fa-973f-e036b63071e2",
+      "basePriceLakh": 75
+    },
+    {
+      "id": "ipl-573b5a8d-0c09-4d9c-b49f-efc0b34b6c1e",
       "basePriceLakh": 30
     },
     {
-      "id": "ipl-48aa5dc3-9990-4f47-bd84-bd6902667da2",
-      "basePriceLakh": 100
+      "id": "ipl-ce91f263-45d7-47fa-be0a-00a29b5ad186",
+      "basePriceLakh": 150
+    },
+    {
+      "id": "ipl-5927d16d-7590-4198-b80e-d0a91688826d",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-1d758638-d708-4b89-96c7-cd1cf3cb8623",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-c1b305ff-79d3-4853-a5b7-5971414b6485",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-3fe37c1b-923c-48ff-820a-c84bece0ece3",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-aa897886-742b-4030-9ab3-41758c120eb2",
+      "basePriceLakh": 30
+    },
+    {
+      "id": "ipl-15281d08-fe87-429d-bb50-52d9032dbdda",
+      "basePriceLakh": 30
     }
   ],
-  "registeredPlayers": [],
+  "registeredPlayers": [
+    {
+      "player": {
+        "id": "ipl27-bevonjacobs",
+        "teamId": "",
+        "salary": null,
+        "name": "Bevon Jacobs",
+        "role": "BATTER",
+        "nationality": "New Zealand",
+        "isOverseas": true,
+        "setCode": "BA1",
+        "setNumber": 1,
+        "lot": 1
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-darylmitchell",
+        "teamId": "",
+        "salary": null,
+        "name": "Daryl Mitchell",
+        "role": "BATTER",
+        "nationality": "New Zealand",
+        "isOverseas": true,
+        "setCode": "BA1",
+        "setNumber": 1,
+        "lot": 2
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-jakefrasermcgurk",
+        "teamId": "",
+        "salary": null,
+        "name": "Jake Fraser-McGurk",
+        "role": "BATTER",
+        "nationality": "Australia",
+        "isOverseas": true,
+        "setCode": "BA1",
+        "setNumber": 1,
+        "lot": 3
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-472104a1-11b0-4f9a-a7d9-bf9685ba880f",
+        "name": "Karun Nair",
+        "role": "BATTER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "dc",
+        "salary": 50,
+        "setCode": "BA1",
+        "setNumber": 1,
+        "lot": 4
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-7f31f192-224c-4d6c-aa27-c11d4a84857c",
+        "name": "Pathum Nissanka",
+        "role": "BATTER",
+        "isOverseas": true,
+        "nationality": "Sri Lanka",
+        "teamId": "dc",
+        "salary": 400,
+        "setCode": "BA1",
+        "setNumber": 1,
+        "lot": 5
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-c7f6b263-8041-461f-8b3a-82c070d68510",
+        "name": "Shimron Hetmyer",
+        "role": "BATTER",
+        "isOverseas": true,
+        "nationality": "West Indies",
+        "teamId": "rr",
+        "salary": 1100,
+        "setCode": "BA1",
+        "setNumber": 1,
+        "lot": 6
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-sinethjayawardena",
+        "teamId": "",
+        "salary": null,
+        "name": "Sineth Jayawardena",
+        "role": "BATTER",
+        "nationality": "Sri Lanka",
+        "isOverseas": true,
+        "setCode": "BA1",
+        "setNumber": 1,
+        "lot": 7
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-benstokes",
+        "teamId": "",
+        "salary": null,
+        "name": "Ben Stokes",
+        "role": "ALL_ROUNDER",
+        "nationality": "England",
+        "isOverseas": true,
+        "setCode": "AL1",
+        "setNumber": 2,
+        "lot": 8
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-deepakhooda",
+        "teamId": "",
+        "salary": null,
+        "name": "Deepak Hooda",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "AL1",
+        "setNumber": 2,
+        "lot": 9
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-fac47c06-8bae-4838-a576-7f158d52f663",
+        "name": "Dian Forrester",
+        "role": "ALL_ROUNDER",
+        "isOverseas": true,
+        "nationality": "South Africa",
+        "teamId": "csk",
+        "salary": 75,
+        "setCode": "AL1",
+        "setNumber": 2,
+        "lot": 10
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-duanjansen",
+        "teamId": "",
+        "salary": null,
+        "name": "Duan Jansen",
+        "role": "ALL_ROUNDER",
+        "nationality": "South Africa",
+        "isOverseas": true,
+        "setCode": "AL1",
+        "setNumber": 2,
+        "lot": 11
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-nathansmith",
+        "teamId": "",
+        "salary": null,
+        "name": "Nathan Smith",
+        "role": "ALL_ROUNDER",
+        "nationality": "New Zealand",
+        "isOverseas": true,
+        "setCode": "AL1",
+        "setNumber": 2,
+        "lot": 12
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-68ae36e2-00d4-4d93-be51-1ccdcc056138",
+        "name": "Rachin Ravindra",
+        "role": "ALL_ROUNDER",
+        "isOverseas": true,
+        "nationality": "New Zealand",
+        "teamId": "kkr",
+        "salary": 200,
+        "setCode": "AL1",
+        "setNumber": 2,
+        "lot": 13
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-shamarspringer",
+        "teamId": "",
+        "salary": null,
+        "name": "Shamar Springer",
+        "role": "ALL_ROUNDER",
+        "nationality": "West Indies",
+        "isOverseas": true,
+        "setCode": "AL1",
+        "setNumber": 2,
+        "lot": 14
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-76d02e46-ac83-4f34-80c3-20c0608e59c3",
+        "name": "Wanindu Hasaranga",
+        "role": "ALL_ROUNDER",
+        "isOverseas": true,
+        "nationality": "Sri Lanka",
+        "teamId": "lsg",
+        "salary": 200,
+        "setCode": "AL1",
+        "setNumber": 2,
+        "lot": 15
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-e47a5a38-7d91-4709-a5bb-f3cb5995c268",
+        "name": "Connor Esterhuizen",
+        "role": "WICKETKEEPER",
+        "isOverseas": true,
+        "nationality": "South Africa",
+        "teamId": "gt",
+        "salary": 75,
+        "setCode": "WK1",
+        "setNumber": 3,
+        "lot": 16
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-kusalmendis",
+        "teamId": "",
+        "salary": null,
+        "name": "Kusal Mendis",
+        "role": "WICKETKEEPER",
+        "nationality": "Sri Lanka",
+        "isOverseas": true,
+        "setCode": "WK1",
+        "setNumber": 3,
+        "lot": 17
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-c9a740e1-9bf6-4cc4-90a7-676cf99f64a5",
+        "name": "Rahul Tripathi",
+        "role": "WICKETKEEPER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "kkr",
+        "salary": 75,
+        "setCode": "WK1",
+        "setNumber": 3,
+        "lot": 18
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-shaihope",
+        "teamId": "",
+        "salary": null,
+        "name": "Shai Hope",
+        "role": "WICKETKEEPER",
+        "nationality": "West Indies",
+        "isOverseas": true,
+        "setCode": "WK1",
+        "setNumber": 3,
+        "lot": 19
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-5bdb8d0b-74d6-498b-860c-b740d36961dc",
+        "name": "Akash Deep",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "kkr",
+        "salary": 100,
+        "setCode": "FA1",
+        "setNumber": 4,
+        "lot": 20
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-a66b938f-2cd6-481f-8bef-a3377b02585a",
+        "name": "Anrich Nortje",
+        "role": "BOWLER",
+        "isOverseas": true,
+        "nationality": "South Africa",
+        "teamId": "lsg",
+        "salary": 200,
+        "setCode": "FA1",
+        "setNumber": 4,
+        "lot": 21
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-8ff6d6c1-e5a9-41c2-9453-e451c85d1813",
+        "name": "Avesh Khan",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "lsg",
+        "salary": 975,
+        "setCode": "FA1",
+        "setNumber": 4,
+        "lot": 22
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-1cda4d55-ae58-4bd0-9eef-a689660cb59b",
+        "name": "Deepak Chahar",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "mi",
+        "salary": 925,
+        "setCode": "FA1",
+        "setNumber": 4,
+        "lot": 23
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-48aa5dc3-9990-4f47-bd84-bd6902667da2",
+        "name": "Jaydev Unadkat",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "srh",
+        "salary": 100,
+        "setCode": "FA1",
+        "setNumber": 4,
+        "lot": 24
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-c8d06511-d621-4e7a-82a6-e8fc0e546d05",
+        "name": "Matheesha Pathirana",
+        "role": "BOWLER",
+        "isOverseas": true,
+        "nationality": "Sri Lanka",
+        "teamId": "kkr",
+        "salary": 1800,
+        "setCode": "FA1",
+        "setNumber": 4,
+        "lot": 25
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-684afa6e-59c8-4425-bcef-8d95659af6af",
+        "name": "Trent Boult",
+        "role": "BOWLER",
+        "isOverseas": true,
+        "nationality": "New Zealand",
+        "teamId": "mi",
+        "salary": 1250,
+        "setCode": "FA1",
+        "setNumber": 4,
+        "lot": 26
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-d038687d-1087-4f5d-947a-60c07442830e",
+        "name": "Tushar Deshpande",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "rr",
+        "salary": 650,
+        "setCode": "FA1",
+        "setNumber": 4,
+        "lot": 27
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-dbdecfdc-6207-42c0-a89d-1f043038ff71",
+        "name": "Allah Mohammad Ghazanfar",
+        "role": "BOWLER",
+        "isOverseas": true,
+        "nationality": "Afghanistan",
+        "teamId": "mi",
+        "salary": 480,
+        "setCode": "SP1",
+        "setNumber": 5,
+        "lot": 28
+      },
+      "basePriceLakh": 150,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-arabgul",
+        "teamId": "",
+        "salary": null,
+        "name": "Arab Gul",
+        "role": "BOWLER",
+        "nationality": "Afghanistan",
+        "isOverseas": true,
+        "setCode": "SP1",
+        "setNumber": 5,
+        "lot": 29
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-maheeshtheekshana",
+        "teamId": "",
+        "salary": null,
+        "name": "Maheesh Theekshana",
+        "role": "BOWLER",
+        "nationality": "Sri Lanka",
+        "isOverseas": true,
+        "setCode": "SP1",
+        "setNumber": 5,
+        "lot": 30
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-mujeeburrahman",
+        "teamId": "",
+        "salary": null,
+        "name": "Mujeeb Ur Rahman",
+        "role": "BOWLER",
+        "nationality": "Afghanistan",
+        "isOverseas": true,
+        "setCode": "SP1",
+        "setNumber": 5,
+        "lot": 31
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-61761e27-5930-4284-a9b7-502207955b94",
+        "name": "Himmat Singh",
+        "role": "BATTER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "lsg",
+        "salary": 30,
+        "setCode": "UBA1",
+        "setNumber": 6,
+        "lot": 32
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-bd6945ff-904f-4e4b-af8b-7cb7b3e371a3",
+        "name": "Mahipal Lomror",
+        "role": "BATTER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "mi",
+        "salary": 50,
+        "setCode": "UBA1",
+        "setNumber": 6,
+        "lot": 33
+      },
+      "basePriceLakh": 40,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-610a260d-3195-4760-84d8-5354607a832c",
+        "name": "Nitish Rana",
+        "role": "BATTER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "dc",
+        "salary": 420,
+        "setCode": "UBA1",
+        "setNumber": 6,
+        "lot": 34
+      },
+      "basePriceLakh": 50,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-pukhrajmann",
+        "teamId": "",
+        "salary": null,
+        "name": "Pukhraj Mann",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA1",
+        "setNumber": 6,
+        "lot": 35
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-cc58629c-af9d-4ee5-8bee-698bb6f7b4cb",
+        "name": "Sahil Parakh",
+        "role": "BATTER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "dc",
+        "salary": 30,
+        "setCode": "UBA1",
+        "setNumber": 6,
+        "lot": 36
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-78688c2f-c599-4d53-a33d-5019d6c48253",
+        "name": "Shahrukh Khan",
+        "role": "BATTER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "gt",
+        "salary": 400,
+        "setCode": "UBA1",
+        "setNumber": 6,
+        "lot": 37
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-udaysaharan",
+        "teamId": "",
+        "salary": null,
+        "name": "Uday Saharan",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA1",
+        "setNumber": 6,
+        "lot": 38
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-yashdhull",
+        "teamId": "",
+        "salary": null,
+        "name": "Yash Dhull",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA1",
+        "setNumber": 6,
+        "lot": 39
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-khilanpatel",
+        "teamId": "",
+        "salary": null,
+        "name": "Khilan Patel",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL1",
+        "setNumber": 7,
+        "lot": 40
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-ec280c77-b2ea-428a-9863-69f71c25e788",
+        "name": "Krish Bhagat",
+        "role": "ALL_ROUNDER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "mi",
+        "salary": 30,
+        "setCode": "UAL1",
+        "setNumber": 7,
+        "lot": 41
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-mhemanthreddy",
+        "teamId": "",
+        "salary": null,
+        "name": "M Hemanth Reddy",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL1",
+        "setNumber": 7,
+        "lot": 42
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-manvanthkumar",
+        "teamId": "",
+        "salary": null,
+        "name": "Manvanth Kumar",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL1",
+        "setNumber": 7,
+        "lot": 43
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-4de0836e-ce14-43f4-8e33-42049b9cb37b",
+        "name": "Nehal Wadhera",
+        "role": "ALL_ROUNDER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "pbks",
+        "salary": 420,
+        "setCode": "UAL1",
+        "setNumber": 7,
+        "lot": 44
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-00cacbc7-9653-4040-9ff3-03f6b4fb114b",
+        "name": "Prashant Veer",
+        "role": "ALL_ROUNDER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "csk",
+        "salary": 1420,
+        "setCode": "UAL1",
+        "setNumber": 7,
+        "lot": 45
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-sukhdeepsinghbajwa",
+        "teamId": "",
+        "salary": null,
+        "name": "Sukhdeep Singh Bajwa",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL1",
+        "setNumber": 7,
+        "lot": 46
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-vikalptiwari",
+        "teamId": "",
+        "salary": null,
+        "name": "Vikalp Tiwari",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL1",
+        "setNumber": 7,
+        "lot": 47
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-1f26a054-3c7f-4fa1-82c0-3057221e1686",
+        "name": "Abishek Porel",
+        "role": "WICKETKEEPER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "dc",
+        "salary": 400,
+        "setCode": "UWK1",
+        "setNumber": 8,
+        "lot": 48
+      },
+      "basePriceLakh": 40,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-bipinsaurabh",
+        "teamId": "",
+        "salary": null,
+        "name": "Bipin Saurabh",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK1",
+        "setNumber": 8,
+        "lot": 49
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-mohammedazharuddeen",
+        "teamId": "",
+        "salary": null,
+        "name": "Mohammed Azharuddeen",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK1",
+        "setNumber": 8,
+        "lot": 50
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-48904fc9-0f07-4acd-8988-e83d6070dc97",
+        "name": "Ravi Singh",
+        "role": "WICKETKEEPER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "rr",
+        "salary": 95,
+        "setCode": "UWK1",
+        "setNumber": 8,
+        "lot": 51
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-sdnvprasad",
+        "teamId": "",
+        "salary": null,
+        "name": "SDNV Prasad",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK1",
+        "setNumber": 8,
+        "lot": 52
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-siddharthjoon",
+        "teamId": "",
+        "salary": null,
+        "name": "Siddharth Joon",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK1",
+        "setNumber": 8,
+        "lot": 53
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-2a9353ee-f76e-445c-ad2f-5fdfc0444c7f",
+        "name": "Tejasvi Dahiya",
+        "role": "WICKETKEEPER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "kkr",
+        "salary": 300,
+        "setCode": "UWK1",
+        "setNumber": 8,
+        "lot": 54
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-yashdalal",
+        "teamId": "",
+        "salary": null,
+        "name": "Yash Dalal",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK1",
+        "setNumber": 8,
+        "lot": 55
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-abhilashshetty",
+        "teamId": "",
+        "salary": null,
+        "name": "Abhilash Shetty",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA1",
+        "setNumber": 9,
+        "lot": 56
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-249ba79f-6914-43ea-a573-8df1fbcdb614",
+        "name": "Mohammed Izhar",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "mi",
+        "salary": 30,
+        "setCode": "UFA1",
+        "setNumber": 9,
+        "lot": 57
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-moneygrewal",
+        "teamId": "",
+        "salary": null,
+        "name": "Money Grewal",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA1",
+        "setNumber": 9,
+        "lot": 58
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-8ab2c3e0-a13a-46ca-805b-81a66912cc6a",
+        "name": "Naman Tiwari",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "lsg",
+        "salary": 100,
+        "setCode": "UFA1",
+        "setNumber": 9,
+        "lot": 59
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-4addb11c-f37a-41b4-82f0-69e39f9b4a35",
+        "name": "Onkar Tarmale",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "srh",
+        "salary": 30,
+        "setCode": "UFA1",
+        "setNumber": 9,
+        "lot": 60
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-pratyushkumar",
+        "teamId": "",
+        "salary": null,
+        "name": "Pratyush Kumar",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA1",
+        "setNumber": 9,
+        "lot": 61
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-rajlimbani",
+        "teamId": "",
+        "salary": null,
+        "name": "Raj Limbani",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA1",
+        "setNumber": 9,
+        "lot": 62
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-satyanarayanaraju",
+        "teamId": "",
+        "salary": null,
+        "name": "Satyanarayana Raju",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA1",
+        "setNumber": 9,
+        "lot": 63
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-badalrawat",
+        "teamId": "",
+        "salary": null,
+        "name": "Badal Rawat",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP1",
+        "setNumber": 10,
+        "lot": 64
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-bailapudiyeswanth",
+        "teamId": "",
+        "salary": null,
+        "name": "Bailapudi Yeswanth",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP1",
+        "setNumber": 10,
+        "lot": 65
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-gurdeepsinghsodhi",
+        "teamId": "",
+        "salary": null,
+        "name": "Gurdeep Singh Sodhi",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP1",
+        "setNumber": 10,
+        "lot": 66
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-kartikchadha",
+        "teamId": "",
+        "salary": null,
+        "name": "Kartik Chadha",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP1",
+        "setNumber": 10,
+        "lot": 67
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-kumarkartikeya",
+        "teamId": "",
+        "salary": null,
+        "name": "Kumar Kartikeya",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP1",
+        "setNumber": 10,
+        "lot": 68
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-d8ef30f9-0585-41b6-9fa1-52446fd5bfb6",
+        "name": "Mayank Markande",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "mi",
+        "salary": 30,
+        "setCode": "USP1",
+        "setNumber": 10,
+        "lot": 69
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-7219d20c-4274-4611-8af1-f9af6c104fc4",
+        "name": "Satvik Deswal",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "rcb",
+        "salary": 30,
+        "setCode": "USP1",
+        "setNumber": 10,
+        "lot": 70
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-shivamshukla",
+        "teamId": "",
+        "salary": null,
+        "name": "Shivam Shukla",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP1",
+        "setNumber": 10,
+        "lot": 71
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-danlawrence",
+        "teamId": "",
+        "salary": null,
+        "name": "Dan Lawrence",
+        "role": "ALL_ROUNDER",
+        "nationality": "England",
+        "isOverseas": true,
+        "setCode": "AL2",
+        "setNumber": 11,
+        "lot": 72
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-jamescoles",
+        "teamId": "",
+        "salary": null,
+        "name": "James Coles",
+        "role": "ALL_ROUNDER",
+        "nationality": "England",
+        "isOverseas": true,
+        "setCode": "AL2",
+        "setNumber": 11,
+        "lot": 73
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-keemopaul",
+        "teamId": "",
+        "salary": null,
+        "name": "Keemo Paul",
+        "role": "ALL_ROUNDER",
+        "nationality": "West Indies",
+        "isOverseas": true,
+        "setCode": "AL2",
+        "setNumber": 11,
+        "lot": 74
+      },
+      "basePriceLakh": 150,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-michaelbracewell",
+        "teamId": "",
+        "salary": null,
+        "name": "Michael Bracewell",
+        "role": "ALL_ROUNDER",
+        "nationality": "New Zealand",
+        "isOverseas": true,
+        "setCode": "AL2",
+        "setNumber": 11,
+        "lot": 75
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-nikhilchaudhary",
+        "teamId": "",
+        "salary": null,
+        "name": "Nikhil Chaudhary",
+        "role": "ALL_ROUNDER",
+        "nationality": "Australia",
+        "isOverseas": true,
+        "setCode": "AL2",
+        "setNumber": 11,
+        "lot": 76
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-tomcurran",
+        "teamId": "",
+        "salary": null,
+        "name": "Tom Curran",
+        "role": "ALL_ROUNDER",
+        "nationality": "England",
+        "isOverseas": true,
+        "setCode": "AL2",
+        "setNumber": 11,
+        "lot": 77
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-wiaanmulder",
+        "teamId": "",
+        "salary": null,
+        "name": "Wiaan Mulder",
+        "role": "ALL_ROUNDER",
+        "nationality": "South Africa",
+        "isOverseas": true,
+        "setCode": "AL2",
+        "setNumber": 11,
+        "lot": 78
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-willsutherland",
+        "teamId": "",
+        "salary": null,
+        "name": "Will Sutherland",
+        "role": "ALL_ROUNDER",
+        "nationality": "Australia",
+        "isOverseas": true,
+        "setCode": "AL2",
+        "setNumber": 11,
+        "lot": 79
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-2781c422-4201-4d31-9042-f7f02e6c72bf",
+        "name": "Kuldeep Sen",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "rr",
+        "salary": 75,
+        "setCode": "FA2",
+        "setNumber": 12,
+        "lot": 80
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-mahlibeardman",
+        "teamId": "",
+        "salary": null,
+        "name": "Mahli Beardman",
+        "role": "BOWLER",
+        "nationality": "Australia",
+        "isOverseas": true,
+        "setCode": "FA2",
+        "setNumber": 12,
+        "lot": 81
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-rileymeredith",
+        "teamId": "",
+        "salary": null,
+        "name": "Riley Meredith",
+        "role": "BOWLER",
+        "nationality": "Australia",
+        "isOverseas": true,
+        "setCode": "FA2",
+        "setNumber": 12,
+        "lot": 82
+      },
+      "basePriceLakh": 150,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-shamarjoseph",
+        "teamId": "",
+        "salary": null,
+        "name": "Shamar Joseph",
+        "role": "BOWLER",
+        "nationality": "West Indies",
+        "isOverseas": true,
+        "setCode": "FA2",
+        "setNumber": 12,
+        "lot": 83
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-fe31dc03-3e9a-4917-afdb-f62828cc2536",
+        "name": "Shivam Mavi",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "srh",
+        "salary": 75,
+        "setCode": "FA2",
+        "setNumber": 12,
+        "lot": 84
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-sonnybaker",
+        "teamId": "",
+        "salary": null,
+        "name": "Sonny Baker",
+        "role": "BOWLER",
+        "nationality": "England",
+        "isOverseas": true,
+        "setCode": "FA2",
+        "setNumber": 12,
+        "lot": 85
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-ee2f3969-85c3-44f8-92a7-b66e62d27cc9",
+        "name": "Spencer Johnson",
+        "role": "BOWLER",
+        "isOverseas": true,
+        "nationality": "Australia",
+        "teamId": "csk",
+        "salary": 150,
+        "setCode": "FA2",
+        "setNumber": 12,
+        "lot": 86
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-ae1abc5f-f213-44af-9d0a-04c84b951b50",
+        "name": "Umran Malik",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "kkr",
+        "salary": 75,
+        "setCode": "FA2",
+        "setNumber": 12,
+        "lot": 87
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-aaryavirsehwag",
+        "teamId": "",
+        "salary": null,
+        "name": "Aaryavir Sehwag",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA2",
+        "setNumber": 13,
+        "lot": 88
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-abhinavmanohar",
+        "teamId": "",
+        "salary": null,
+        "name": "Abhinav Manohar",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA2",
+        "setNumber": 13,
+        "lot": 89
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-ashwinhebbar",
+        "teamId": "",
+        "salary": null,
+        "name": "Ashwin Hebbar",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA2",
+        "setNumber": 13,
+        "lot": 90
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-atharvataide",
+        "teamId": "",
+        "salary": null,
+        "name": "Atharva Taide",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA2",
+        "setNumber": 13,
+        "lot": 91
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-balasubramaniamsachin",
+        "teamId": "",
+        "salary": null,
+        "name": "Balasubramaniam Sachin",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA2",
+        "setNumber": 13,
+        "lot": 92
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-kodimelahimateja",
+        "teamId": "",
+        "salary": null,
+        "name": "Kodimela Himateja",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA2",
+        "setNumber": 13,
+        "lot": 93
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-shikharmohan",
+        "teamId": "",
+        "salary": null,
+        "name": "Shikhar Mohan",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA2",
+        "setNumber": 13,
+        "lot": 94
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-a6a84974-f373-47c0-99d4-66e545c7cff7",
+        "name": "Vihaan Malhotra",
+        "role": "BATTER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "rcb",
+        "salary": 30,
+        "setCode": "UBA2",
+        "setNumber": 13,
+        "lot": 95
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-02c3d48a-5f7d-4854-94c5-946bd48ea26b",
+        "name": "Emanjot Singh Chahal",
+        "role": "ALL_ROUNDER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "rr",
+        "salary": 30,
+        "setCode": "UAL2",
+        "setNumber": 14,
+        "lot": 96
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-karanlal",
+        "teamId": "",
+        "salary": null,
+        "name": "Karan Lal",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL2",
+        "setNumber": 14,
+        "lot": 97
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-9574e55f-de3f-45fe-9417-5ca502876b8c",
+        "name": "Mangesh Yadav",
+        "role": "ALL_ROUNDER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "rcb",
+        "salary": 520,
+        "setCode": "UAL2",
+        "setNumber": 14,
+        "lot": 98
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-mdkounainquraishi",
+        "teamId": "",
+        "salary": null,
+        "name": "Md Kounain Quraishi",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL2",
+        "setNumber": 14,
+        "lot": 99
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-nachiketbhute",
+        "teamId": "",
+        "salary": null,
+        "name": "Nachiket Bhute",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL2",
+        "setNumber": 14,
+        "lot": 100
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-samantjakhar",
+        "teamId": "",
+        "salary": null,
+        "name": "Samant Jakhar",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL2",
+        "setNumber": 14,
+        "lot": 101
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-sanvirsingh",
+        "teamId": "",
+        "salary": null,
+        "name": "Sanvir Singh",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL2",
+        "setNumber": 14,
+        "lot": 102
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-4b2a7361-7cdb-43fc-9692-f41284235064",
+        "name": "Yudhvir Singh",
+        "role": "ALL_ROUNDER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "rr",
+        "salary": 35,
+        "setCode": "UAL2",
+        "setNumber": 14,
+        "lot": 103
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-andriesgous",
+        "teamId": "",
+        "salary": null,
+        "name": "Andries Gous",
+        "role": "WICKETKEEPER",
+        "nationality": "USA",
+        "isOverseas": true,
+        "setCode": "UWK2",
+        "setNumber": 15,
+        "lot": 104
+      },
+      "basePriceLakh": 50,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-aryanjuyal",
+        "teamId": "",
+        "salary": null,
+        "name": "Aryan Juyal",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK2",
+        "setNumber": 15,
+        "lot": 105
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-harvanshpangalia",
+        "teamId": "",
+        "salary": null,
+        "name": "Harvansh Pangalia",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK2",
+        "setNumber": 15,
+        "lot": 106
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-harvikdesai",
+        "teamId": "",
+        "salary": null,
+        "name": "Harvik Desai",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK2",
+        "setNumber": 15,
+        "lot": 107
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-kunalchandela",
+        "teamId": "",
+        "salary": null,
+        "name": "Kunal Chandela",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK2",
+        "setNumber": 15,
+        "lot": 108
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-kunalsinghrathore",
+        "teamId": "",
+        "salary": null,
+        "name": "Kunal Singh Rathore",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK2",
+        "setNumber": 15,
+        "lot": 109
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-7ab8ba6e-986e-4fd9-b149-fcfc6c816c36",
+        "name": "Robin Minz",
+        "role": "WICKETKEEPER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "mi",
+        "salary": 65,
+        "setCode": "UWK2",
+        "setNumber": 15,
+        "lot": 110
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-f4fba21e-0212-4637-8059-38b4d8cae682",
+        "name": "Ruchit Ahir",
+        "role": "WICKETKEEPER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "mi",
+        "salary": 30,
+        "setCode": "UWK2",
+        "setNumber": 15,
+        "lot": 111
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-chetansakariya",
+        "teamId": "",
+        "salary": null,
+        "name": "Chetan Sakariya",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA2",
+        "setNumber": 16,
+        "lot": 112
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-harshraj",
+        "teamId": "",
+        "salary": null,
+        "name": "Harsh Raj",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA2",
+        "setNumber": 16,
+        "lot": 113
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-970b06bf-2a42-4c1a-8157-93036d0700bf",
+        "name": "Ishant Sharma",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "gt",
+        "salary": 75,
+        "setCode": "UFA2",
+        "setNumber": 16,
+        "lot": 114
+      },
+      "basePriceLakh": 50,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-mnidheesh",
+        "teamId": "",
+        "salary": null,
+        "name": "M Nidheesh",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA2",
+        "setNumber": 16,
+        "lot": 115
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-rishabhrajput",
+        "teamId": "",
+        "salary": null,
+        "name": "Rishabh Rajput",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA2",
+        "setNumber": 16,
+        "lot": 116
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-safvanpatel",
+        "teamId": "",
+        "salary": null,
+        "name": "Safvan Patel",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA2",
+        "setNumber": 16,
+        "lot": 117
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-simarjeetsingh",
+        "teamId": "",
+        "salary": null,
+        "name": "Simarjeet Singh",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA2",
+        "setNumber": 16,
+        "lot": 118
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-vivekshelar",
+        "teamId": "",
+        "salary": null,
+        "name": "Vivek Shelar",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA2",
+        "setNumber": 16,
+        "lot": 119
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-b4b4d8e5-714e-4985-8f7b-85a0253637d5",
+        "name": "Amit Kumar",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "srh",
+        "salary": 30,
+        "setCode": "USP2",
+        "setNumber": 17,
+        "lot": 120
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-jhathavedhsubramanyan",
+        "teamId": "",
+        "salary": null,
+        "name": "Jhathavedh Subramanyan",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP2",
+        "setNumber": 17,
+        "lot": 121
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-karthikbnair",
+        "teamId": "",
+        "salary": null,
+        "name": "Karthik B Nair",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP2",
+        "setNumber": 17,
+        "lot": 122
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-mohitrathee",
+        "teamId": "",
+        "salary": null,
+        "name": "Mohit Rathee",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP2",
+        "setNumber": 17,
+        "lot": 123
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-rahulbhutra",
+        "teamId": "",
+        "salary": null,
+        "name": "Rahul Bhutra",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP2",
+        "setNumber": 17,
+        "lot": 124
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-rohanbhutra",
+        "teamId": "",
+        "salary": null,
+        "name": "Rohan Bhutra",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP2",
+        "setNumber": 17,
+        "lot": 125
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-b91c2efe-3c0b-4f84-b5aa-c3f628414481",
+        "name": "Vignesh Puthur",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "rr",
+        "salary": 30,
+        "setCode": "USP2",
+        "setNumber": 17,
+        "lot": 126
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-3ff99b8d-72f2-49b8-8dad-9270faa16b79",
+        "name": "Vishal Nishad",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "pbks",
+        "salary": 30,
+        "setCode": "USP2",
+        "setNumber": 17,
+        "lot": 127
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-danielsams",
+        "teamId": "",
+        "salary": null,
+        "name": "Daniel Sams",
+        "role": "ALL_ROUNDER",
+        "nationality": "Australia",
+        "isOverseas": true,
+        "setCode": "AL3",
+        "setNumber": 18,
+        "lot": 128
+      },
+      "basePriceLakh": 150,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-davidwiese",
+        "teamId": "",
+        "salary": null,
+        "name": "David Wiese",
+        "role": "ALL_ROUNDER",
+        "nationality": "South Africa",
+        "isOverseas": true,
+        "setCode": "AL3",
+        "setNumber": 18,
+        "lot": 129
+      },
+      "basePriceLakh": 150,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-matthewforde",
+        "teamId": "",
+        "salary": null,
+        "name": "Matthew Forde",
+        "role": "ALL_ROUNDER",
+        "nationality": "West Indies",
+        "isOverseas": true,
+        "setCode": "AL3",
+        "setNumber": 18,
+        "lot": 130
+      },
+      "basePriceLakh": 125,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-mohammadnabi",
+        "teamId": "",
+        "salary": null,
+        "name": "Mohammad Nabi",
+        "role": "ALL_ROUNDER",
+        "nationality": "Afghanistan",
+        "isOverseas": true,
+        "setCode": "AL3",
+        "setNumber": 18,
+        "lot": 131
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-nqobanimokoena",
+        "teamId": "",
+        "salary": null,
+        "name": "Nqobani Mokoena",
+        "role": "ALL_ROUNDER",
+        "nationality": "South Africa",
+        "isOverseas": true,
+        "setCode": "AL3",
+        "setNumber": 18,
+        "lot": 132
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-rostonchase",
+        "teamId": "",
+        "salary": null,
+        "name": "Roston Chase",
+        "role": "ALL_ROUNDER",
+        "nationality": "West Indies",
+        "isOverseas": true,
+        "setCode": "AL3",
+        "setNumber": 18,
+        "lot": 133
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-13688f33-8fe1-4989-8dff-2124c28547e6",
+        "name": "Adam Milne",
+        "role": "BOWLER",
+        "isOverseas": true,
+        "nationality": "New Zealand",
+        "teamId": "rr",
+        "salary": 240,
+        "setCode": "FA3",
+        "setNumber": 19,
+        "lot": 134
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-c7608f6f-661b-4043-bd43-efdf88e3b79c",
+        "name": "Blessing Muzarabani",
+        "role": "BOWLER",
+        "isOverseas": true,
+        "nationality": "Zimbabwe",
+        "teamId": "kkr",
+        "salary": 75,
+        "setCode": "FA3",
+        "setNumber": 19,
+        "lot": 135
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-70384a8b-3619-40d2-a18b-559bcb991664",
+        "name": "Dilshan Madushanka",
+        "role": "BOWLER",
+        "isOverseas": true,
+        "nationality": "Sri Lanka",
+        "teamId": "srh",
+        "salary": 75,
+        "setCode": "FA3",
+        "setNumber": 19,
+        "lot": 136
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-fazalhaqfarooqi",
+        "teamId": "",
+        "salary": null,
+        "name": "Fazalhaq Farooqi",
+        "role": "BOWLER",
+        "nationality": "Afghanistan",
+        "isOverseas": true,
+        "setCode": "FA3",
+        "setNumber": 19,
+        "lot": 137
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-5b07d6b6-23e1-4437-840d-f06f5da0c57b",
+        "name": "Gerald Coetzee",
+        "role": "BOWLER",
+        "isOverseas": true,
+        "nationality": "South Africa",
+        "teamId": "srh",
+        "salary": 200,
+        "setCode": "FA3",
+        "setNumber": 19,
+        "lot": 138
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-ottneilbaartman",
+        "teamId": "",
+        "salary": null,
+        "name": "Ottneil Baartman",
+        "role": "BOWLER",
+        "nationality": "South Africa",
+        "isOverseas": true,
+        "setCode": "FA3",
+        "setNumber": 19,
+        "lot": 139
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-umeshyadav",
+        "teamId": "",
+        "salary": null,
+        "name": "Umesh Yadav",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "FA3",
+        "setNumber": 19,
+        "lot": 140
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-willorourke",
+        "teamId": "",
+        "salary": null,
+        "name": "Will O'Rourke",
+        "role": "BOWLER",
+        "nationality": "New Zealand",
+        "isOverseas": true,
+        "setCode": "FA3",
+        "setNumber": 19,
+        "lot": 141
+      },
+      "basePriceLakh": 200,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-14944865-9494-455c-b339-cff5b8b039eb",
+        "name": "Ajay Mandal",
+        "role": "BATTER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "dc",
+        "salary": 30,
+        "setCode": "UBA3",
+        "setNumber": 20,
+        "lot": 142
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-amanmokhade",
+        "teamId": "",
+        "salary": null,
+        "name": "Aman Mokhade",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA3",
+        "setNumber": 20,
+        "lot": 143
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-ankitkumar",
+        "teamId": "",
+        "salary": null,
+        "name": "Ankit Kumar",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA3",
+        "setNumber": 20,
+        "lot": 144
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-anmolpreetsingh",
+        "teamId": "",
+        "salary": null,
+        "name": "Anmolpreet Singh",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA3",
+        "setNumber": 20,
+        "lot": 145
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-jayjain",
+        "teamId": "",
+        "salary": null,
+        "name": "Jay Jain",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA3",
+        "setNumber": 20,
+        "lot": 146
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-mananvohra",
+        "teamId": "",
+        "salary": null,
+        "name": "Manan Vohra",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA3",
+        "setNumber": 20,
+        "lot": 147
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-paulwalter",
+        "teamId": "",
+        "salary": null,
+        "name": "Paul Walter",
+        "role": "BATTER",
+        "nationality": "England",
+        "isOverseas": true,
+        "setCode": "UBA3",
+        "setNumber": 20,
+        "lot": 148
+      },
+      "basePriceLakh": 50,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-rahulkumar",
+        "teamId": "",
+        "salary": null,
+        "name": "Rahul Kumar",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA3",
+        "setNumber": 20,
+        "lot": 149
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-arjunrajput",
+        "teamId": "",
+        "salary": null,
+        "name": "Arjun Rajput",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL3",
+        "setNumber": 21,
+        "lot": 150
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-ayushvartak",
+        "teamId": "",
+        "salary": null,
+        "name": "Ayush Vartak",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL3",
+        "setNumber": 21,
+        "lot": 151
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-deepeshdevendran",
+        "teamId": "",
+        "salary": null,
+        "name": "Deepesh Devendran",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL3",
+        "setNumber": 21,
+        "lot": 152
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-kartikyadav",
+        "teamId": "",
+        "salary": null,
+        "name": "Kartik Yadav",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL3",
+        "setNumber": 21,
+        "lot": 153
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-mohitulva",
+        "teamId": "",
+        "salary": null,
+        "name": "Mohit Ulva",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL3",
+        "setNumber": 21,
+        "lot": 154
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-8bbcc84c-f7cd-43ea-af3b-3ed0b400924d",
+        "name": "R S Ambrish",
+        "role": "ALL_ROUNDER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "srh",
+        "salary": 45,
+        "setCode": "UAL3",
+        "setNumber": 21,
+        "lot": 155
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-tripureshsingh",
+        "teamId": "",
+        "salary": null,
+        "name": "Tripuresh Singh",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL3",
+        "setNumber": 21,
+        "lot": 156
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-varunbisht",
+        "teamId": "",
+        "salary": null,
+        "name": "Varun Bisht",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL3",
+        "setNumber": 21,
+        "lot": 157
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-abhishekpathak",
+        "teamId": "",
+        "salary": null,
+        "name": "Abhishek Pathak",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK3",
+        "setNumber": 22,
+        "lot": 158
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-adityaraval",
+        "teamId": "",
+        "salary": null,
+        "name": "Aditya Raval",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK3",
+        "setNumber": 22,
+        "lot": 159
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-ashishsiwach",
+        "teamId": "",
+        "salary": null,
+        "name": "Ashish Siwach",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK3",
+        "setNumber": 22,
+        "lot": 160
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-athishsr",
+        "teamId": "",
+        "salary": null,
+        "name": "Athish SR",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK3",
+        "setNumber": 22,
+        "lot": 161
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-dineshbana",
+        "teamId": "",
+        "salary": null,
+        "name": "Dinesh Bana",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK3",
+        "setNumber": 22,
+        "lot": 162
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-hardiktamore",
+        "teamId": "",
+        "salary": null,
+        "name": "Hardik Tamore",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK3",
+        "setNumber": 22,
+        "lot": 163
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-riturajsharma",
+        "teamId": "",
+        "salary": null,
+        "name": "Rituraj Sharma",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK3",
+        "setNumber": 22,
+        "lot": 164
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-tusharraheja",
+        "teamId": "",
+        "salary": null,
+        "name": "Tushar Raheja",
+        "role": "WICKETKEEPER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UWK3",
+        "setNumber": 22,
+        "lot": 165
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-jakeempollard",
+        "teamId": "",
+        "salary": null,
+        "name": "Jakeem Pollard",
+        "role": "BOWLER",
+        "nationality": "West Indies",
+        "isOverseas": true,
+        "setCode": "UFA3",
+        "setNumber": 23,
+        "lot": 166
+      },
+      "basePriceLakh": 40,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-kmasif",
+        "teamId": "",
+        "salary": null,
+        "name": "KM Asif",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA3",
+        "setNumber": 23,
+        "lot": 167
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-e2295c33-e3b2-4feb-b4d5-47a699903252",
+        "name": "Kuldip Yadav",
+        "role": "BOWLER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "csk",
+        "salary": 30,
+        "setCode": "UFA3",
+        "setNumber": 23,
+        "lot": 168
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-navpreetsingh",
+        "teamId": "",
+        "salary": null,
+        "name": "Navpreet Singh",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA3",
+        "setNumber": 23,
+        "lot": 169
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-pranavragavendra",
+        "teamId": "",
+        "salary": null,
+        "name": "Pranav Ragavendra",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA3",
+        "setNumber": 23,
+        "lot": 170
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-sahilbhaskar",
+        "teamId": "",
+        "salary": null,
+        "name": "Sahil Bhaskar",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA3",
+        "setNumber": 23,
+        "lot": 171
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-sayanghosh",
+        "teamId": "",
+        "salary": null,
+        "name": "Sayan Ghosh",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA3",
+        "setNumber": 23,
+        "lot": 172
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-tombalkin",
+        "teamId": "",
+        "salary": null,
+        "name": "Tom Balkin",
+        "role": "BOWLER",
+        "nationality": "Australia",
+        "isOverseas": true,
+        "setCode": "UFA3",
+        "setNumber": 23,
+        "lot": 173
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-aniketrahal",
+        "teamId": "",
+        "salary": null,
+        "name": "Aniket Rahal",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP3",
+        "setNumber": 24,
+        "lot": 174
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-jassindersingh",
+        "teamId": "",
+        "salary": null,
+        "name": "Jassinder Singh",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP3",
+        "setNumber": 24,
+        "lot": 175
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-jikkubright",
+        "teamId": "",
+        "salary": null,
+        "name": "Jikku Bright",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP3",
+        "setNumber": 24,
+        "lot": 176
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-jishanadil",
+        "teamId": "",
+        "salary": null,
+        "name": "Jishan Adil",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP3",
+        "setNumber": 24,
+        "lot": 177
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-khairullahnikmal",
+        "teamId": "",
+        "salary": null,
+        "name": "Khairullah Nikmal",
+        "role": "BOWLER",
+        "nationality": "Afghanistan",
+        "isOverseas": true,
+        "setCode": "USP3",
+        "setNumber": 24,
+        "lot": 178
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-mayurpatel",
+        "teamId": "",
+        "salary": null,
+        "name": "Mayur Patel",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP3",
+        "setNumber": 24,
+        "lot": 179
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-rameshkumar",
+        "teamId": "",
+        "salary": null,
+        "name": "Ramesh Kumar",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP3",
+        "setNumber": 24,
+        "lot": 180
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-tejpreetsingh",
+        "teamId": "",
+        "salary": null,
+        "name": "Tejpreet Singh",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "USP3",
+        "setNumber": 24,
+        "lot": 181
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-chrisgreen",
+        "teamId": "",
+        "salary": null,
+        "name": "Chris Green",
+        "role": "ALL_ROUNDER",
+        "nationality": "Australia",
+        "isOverseas": true,
+        "setCode": "AL4",
+        "setNumber": 25,
+        "lot": 182
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-dunithwellalage",
+        "teamId": "",
+        "salary": null,
+        "name": "Dunith Wellalage",
+        "role": "ALL_ROUNDER",
+        "nationality": "Sri Lanka",
+        "isOverseas": true,
+        "setCode": "AL4",
+        "setNumber": 25,
+        "lot": 183
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-eathanbosch",
+        "teamId": "",
+        "salary": null,
+        "name": "Eathan Bosch",
+        "role": "ALL_ROUNDER",
+        "nationality": "South Africa",
+        "isOverseas": true,
+        "setCode": "AL4",
+        "setNumber": 25,
+        "lot": 184
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-jasonsmith",
+        "teamId": "",
+        "salary": null,
+        "name": "Jason Smith",
+        "role": "ALL_ROUNDER",
+        "nationality": "South Africa",
+        "isOverseas": true,
+        "setCode": "AL4",
+        "setNumber": 25,
+        "lot": 185
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-ca84de69-27d0-4852-9956-0ea88e86f599",
+        "name": "Zak Foulkes",
+        "role": "ALL_ROUNDER",
+        "isOverseas": true,
+        "nationality": "New Zealand",
+        "teamId": "csk",
+        "salary": 75,
+        "setCode": "AL4",
+        "setNumber": 25,
+        "lot": 186
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-billystanlake",
+        "teamId": "",
+        "salary": null,
+        "name": "Billy Stanlake",
+        "role": "BOWLER",
+        "nationality": "Australia",
+        "isOverseas": true,
+        "setCode": "FA4",
+        "setNumber": 26,
+        "lot": 187
+      },
+      "basePriceLakh": 125,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-8fcb7dd1-d4ac-4961-b814-64af6b5c28e8",
+        "name": "Dushmantha Chameera",
+        "role": "BOWLER",
+        "isOverseas": true,
+        "nationality": "Sri Lanka",
+        "teamId": "dc",
+        "salary": 75,
+        "setCode": "FA4",
+        "setNumber": 26,
+        "lot": 188
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-d2d60aff-246c-44fa-973f-e036b63071e2",
+        "name": "Kwena Maphaka",
+        "role": "BOWLER",
+        "isOverseas": true,
+        "nationality": "South Africa",
+        "teamId": "rr",
+        "salary": 150,
+        "setCode": "FA4",
+        "setNumber": 26,
+        "lot": 189
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-lizaadwilliams",
+        "teamId": "",
+        "salary": null,
+        "name": "Lizaad Williams",
+        "role": "BOWLER",
+        "nationality": "South Africa",
+        "isOverseas": true,
+        "setCode": "FA4",
+        "setNumber": 26,
+        "lot": 190
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-matthewfisher",
+        "teamId": "",
+        "salary": null,
+        "name": "Matthew Fisher",
+        "role": "BOWLER",
+        "nationality": "New Zealand",
+        "isOverseas": true,
+        "setCode": "FA4",
+        "setNumber": 26,
+        "lot": 191
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-aaryadesai",
+        "teamId": "",
+        "salary": null,
+        "name": "Aarya Desai",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA4",
+        "setNumber": 27,
+        "lot": 192
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-adarshsingh",
+        "teamId": "",
+        "salary": null,
+        "name": "Adarsh Singh",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA4",
+        "setNumber": 27,
+        "lot": 193
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-573b5a8d-0c09-4d9c-b49f-efc0b34b6c1e",
+        "name": "Danish Malewar",
+        "role": "BATTER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "mi",
+        "salary": 30,
+        "setCode": "UBA4",
+        "setNumber": 27,
+        "lot": 194
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-parthchoudhary",
+        "teamId": "",
+        "salary": null,
+        "name": "Parth Choudhary",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA4",
+        "setNumber": 27,
+        "lot": 195
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-rohankunnummal",
+        "teamId": "",
+        "salary": null,
+        "name": "Rohan Kunnummal",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA4",
+        "setNumber": 27,
+        "lot": 196
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-sachinyadav",
+        "teamId": "",
+        "salary": null,
+        "name": "Sachin Yadav",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA4",
+        "setNumber": 27,
+        "lot": 197
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-salmannizar",
+        "teamId": "",
+        "salary": null,
+        "name": "Salman Nizar",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA4",
+        "setNumber": 27,
+        "lot": 198
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-yajassharma",
+        "teamId": "",
+        "salary": null,
+        "name": "Yajas Sharma",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA4",
+        "setNumber": 27,
+        "lot": 199
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-amanbhadoriya",
+        "teamId": "",
+        "salary": null,
+        "name": "Aman Bhadoriya",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL4",
+        "setNumber": 28,
+        "lot": 200
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-arjunazad",
+        "teamId": "",
+        "salary": null,
+        "name": "Arjun Azad",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL4",
+        "setNumber": 28,
+        "lot": 201
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-aryamansingh",
+        "teamId": "",
+        "salary": null,
+        "name": "Aryaman Singh",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL4",
+        "setNumber": 28,
+        "lot": 202
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-maxwellswaminathan",
+        "teamId": "",
+        "salary": null,
+        "name": "Maxwell Swaminathan",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL4",
+        "setNumber": 28,
+        "lot": 203
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-pugazhendiakash",
+        "teamId": "",
+        "salary": null,
+        "name": "Pugazhendi Akash",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL4",
+        "setNumber": 28,
+        "lot": 204
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-ritiktada",
+        "teamId": "",
+        "salary": null,
+        "name": "Ritik Tada",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL4",
+        "setNumber": 28,
+        "lot": 205
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-sunnysandhu",
+        "teamId": "",
+        "salary": null,
+        "name": "Sunny Sandhu",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL4",
+        "setNumber": 28,
+        "lot": 206
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-yashkadam",
+        "teamId": "",
+        "salary": null,
+        "name": "Yash Kadam",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL4",
+        "setNumber": 28,
+        "lot": 207
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-anshumanhooda",
+        "teamId": "",
+        "salary": null,
+        "name": "Anshuman Hooda",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA4",
+        "setNumber": 29,
+        "lot": 208
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-arbindrai",
+        "teamId": "",
+        "salary": null,
+        "name": "Arbind Rai",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA4",
+        "setNumber": 29,
+        "lot": 209
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-atifmushtaq",
+        "teamId": "",
+        "salary": null,
+        "name": "Atif Mushtaq",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA4",
+        "setNumber": 29,
+        "lot": 210
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-ishantbhardwaj",
+        "teamId": "",
+        "salary": null,
+        "name": "Ishant Bhardwaj",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA4",
+        "setNumber": 29,
+        "lot": 211
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-jjbasson",
+        "teamId": "",
+        "salary": null,
+        "name": "JJ Basson",
+        "role": "BOWLER",
+        "nationality": "South Africa",
+        "isOverseas": true,
+        "setCode": "UFA4",
+        "setNumber": 29,
+        "lot": 212
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-rakshanreaddi",
+        "teamId": "",
+        "salary": null,
+        "name": "Rakshan Readdi",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA4",
+        "setNumber": 29,
+        "lot": 213
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-vidwathkaverappa",
+        "teamId": "",
+        "salary": null,
+        "name": "Vidwath Kaverappa",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA4",
+        "setNumber": 29,
+        "lot": 214
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-vijaykumar",
+        "teamId": "",
+        "salary": null,
+        "name": "Vijay Kumar",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA4",
+        "setNumber": 29,
+        "lot": 215
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-blairtickner",
+        "teamId": "",
+        "salary": null,
+        "name": "Blair Tickner",
+        "role": "BOWLER",
+        "nationality": "New Zealand",
+        "isOverseas": true,
+        "setCode": "FA5",
+        "setNumber": 30,
+        "lot": 216
+      },
+      "basePriceLakh": 100,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-jaydenseales",
+        "teamId": "",
+        "salary": null,
+        "name": "Jayden Seales",
+        "role": "BOWLER",
+        "nationality": "West Indies",
+        "isOverseas": true,
+        "setCode": "FA5",
+        "setNumber": 30,
+        "lot": 217
+      },
+      "basePriceLakh": 150,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-matthewpotts",
+        "teamId": "",
+        "salary": null,
+        "name": "Matthew Potts",
+        "role": "BOWLER",
+        "nationality": "England",
+        "isOverseas": true,
+        "setCode": "FA5",
+        "setNumber": 30,
+        "lot": 218
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-reecetopley",
+        "teamId": "",
+        "salary": null,
+        "name": "Reece Topley",
+        "role": "BOWLER",
+        "nationality": "England",
+        "isOverseas": true,
+        "setCode": "FA5",
+        "setNumber": 30,
+        "lot": 219
+      },
+      "basePriceLakh": 75,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl-ce91f263-45d7-47fa-be0a-00a29b5ad186",
+        "name": "Richard Gleeson",
+        "role": "BOWLER",
+        "isOverseas": true,
+        "nationality": "England",
+        "teamId": "rcb",
+        "salary": 160,
+        "setCode": "FA5",
+        "setNumber": 30,
+        "lot": 220
+      },
+      "basePriceLakh": 150,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-anirudhsingh",
+        "teamId": "",
+        "salary": null,
+        "name": "Anirudh Singh",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA5",
+        "setNumber": 31,
+        "lot": 221
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-anmolsharma",
+        "teamId": "",
+        "salary": null,
+        "name": "Anmol Sharma",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA5",
+        "setNumber": 31,
+        "lot": 222
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-matthewdevilliers",
+        "teamId": "",
+        "salary": null,
+        "name": "Matthew de Villiers",
+        "role": "BATTER",
+        "nationality": "South Africa",
+        "isOverseas": true,
+        "setCode": "UBA5",
+        "setNumber": 31,
+        "lot": 223
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-musaifajaz",
+        "teamId": "",
+        "salary": null,
+        "name": "Musaif Ajaz",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA5",
+        "setNumber": 31,
+        "lot": 224
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-rahulrajnamala",
+        "teamId": "",
+        "salary": null,
+        "name": "Rahul Raj Namala",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA5",
+        "setNumber": 31,
+        "lot": 225
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-5927d16d-7590-4198-b80e-d0a91688826d",
+        "name": "Atharva Ankolekar",
+        "role": "ALL_ROUNDER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "mi",
+        "salary": 30,
+        "setCode": "UAL5",
+        "setNumber": 32,
+        "lot": 226
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-1d758638-d708-4b89-96c7-cd1cf3cb8623",
+        "name": "Daksh Kamra",
+        "role": "ALL_ROUNDER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "kkr",
+        "salary": 30,
+        "setCode": "UAL5",
+        "setNumber": 32,
+        "lot": 227
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-devlakra",
+        "teamId": "",
+        "salary": null,
+        "name": "Dev Lakra",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL5",
+        "setNumber": 32,
+        "lot": 228
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-edenappletom",
+        "teamId": "",
+        "salary": null,
+        "name": "Eden Apple Tom",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL5",
+        "setNumber": 32,
+        "lot": 229
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-jordanthompson",
+        "teamId": "",
+        "salary": null,
+        "name": "Jordan Thompson",
+        "role": "ALL_ROUNDER",
+        "nationality": "England",
+        "isOverseas": true,
+        "setCode": "UAL5",
+        "setNumber": 32,
+        "lot": 230
+      },
+      "basePriceLakh": 50,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-madhavsinghpathania",
+        "teamId": "",
+        "salary": null,
+        "name": "Madhav Singh Pathania",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL5",
+        "setNumber": 32,
+        "lot": 231
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-sairajpatil",
+        "teamId": "",
+        "salary": null,
+        "name": "Sairaj Patil",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL5",
+        "setNumber": 32,
+        "lot": 232
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-c1b305ff-79d3-4853-a5b7-5971414b6485",
+        "name": "Swapnil Singh",
+        "role": "ALL_ROUNDER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "rcb",
+        "salary": 50,
+        "setCode": "UAL5",
+        "setNumber": 32,
+        "lot": 233
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-divanshrawat",
+        "teamId": "",
+        "salary": null,
+        "name": "Divansh Rawat",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA5",
+        "setNumber": 33,
+        "lot": 234
+      },
+      "basePriceLakh": 50,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-ganeshsuthar",
+        "teamId": "",
+        "salary": null,
+        "name": "Ganesh Suthar",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA5",
+        "setNumber": 33,
+        "lot": 235
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-jitenderrana",
+        "teamId": "",
+        "salary": null,
+        "name": "Jitender Rana",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA5",
+        "setNumber": 33,
+        "lot": 236
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-lalityadav",
+        "teamId": "",
+        "salary": null,
+        "name": "Lalit Yadav",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA5",
+        "setNumber": 33,
+        "lot": 237
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-manitjasrotia",
+        "teamId": "",
+        "salary": null,
+        "name": "Manit Jasrotia",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA5",
+        "setNumber": 33,
+        "lot": 238
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-parushmandal",
+        "teamId": "",
+        "salary": null,
+        "name": "Parush Mandal",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA5",
+        "setNumber": 33,
+        "lot": 239
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-dheerajkumar",
+        "teamId": "",
+        "salary": null,
+        "name": "Dheeraj Kumar",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA6",
+        "setNumber": 34,
+        "lot": 240
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-ssoorajvarma",
+        "teamId": "",
+        "salary": null,
+        "name": "S Sooraj Varma",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA6",
+        "setNumber": 34,
+        "lot": 241
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-shubhamkhajuria",
+        "teamId": "",
+        "salary": null,
+        "name": "Shubham Khajuria",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA6",
+        "setNumber": 34,
+        "lot": 242
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-sumeirzaveri",
+        "teamId": "",
+        "salary": null,
+        "name": "Sumeir Zaveri",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA6",
+        "setNumber": 34,
+        "lot": 243
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-yashbhatia",
+        "teamId": "",
+        "salary": null,
+        "name": "Yash Bhatia",
+        "role": "BATTER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UBA6",
+        "setNumber": 34,
+        "lot": 244
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-3fe37c1b-923c-48ff-820a-c84bece0ece3",
+        "name": "Aman Khan",
+        "role": "ALL_ROUNDER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "csk",
+        "salary": 40,
+        "setCode": "UAL6",
+        "setNumber": 35,
+        "lot": 245
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-atitsheth",
+        "teamId": "",
+        "salary": null,
+        "name": "Atit Sheth",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL6",
+        "setNumber": 35,
+        "lot": 246
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-chiragvirdhindsa",
+        "teamId": "",
+        "salary": null,
+        "name": "Chiragvir Dhindsa",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL6",
+        "setNumber": 35,
+        "lot": 247
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-hrithikshokeen",
+        "teamId": "",
+        "salary": null,
+        "name": "Hrithik Shokeen",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL6",
+        "setNumber": 35,
+        "lot": 248
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-aa897886-742b-4030-9ab3-41758c120eb2",
+        "name": "Mayank Rawat",
+        "role": "ALL_ROUNDER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "mi",
+        "salary": 30,
+        "setCode": "UAL6",
+        "setNumber": 35,
+        "lot": 249
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl-15281d08-fe87-429d-bb50-52d9032dbdda",
+        "name": "Praveen Dubey",
+        "role": "ALL_ROUNDER",
+        "isOverseas": false,
+        "nationality": "India",
+        "teamId": "pbks",
+        "salary": 30,
+        "setCode": "UAL6",
+        "setNumber": 35,
+        "lot": 250
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-tanushkotian",
+        "teamId": "",
+        "salary": null,
+        "name": "Tanush Kotian",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL6",
+        "setNumber": 35,
+        "lot": 251
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-yuvrajchaudhary",
+        "teamId": "",
+        "salary": null,
+        "name": "Yuvraj Chaudhary",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL6",
+        "setNumber": 35,
+        "lot": 252
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-ajayyadav",
+        "teamId": "",
+        "salary": null,
+        "name": "Ajay Yadav",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA6",
+        "setNumber": 36,
+        "lot": 253
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-gideonpeters",
+        "teamId": "",
+        "salary": null,
+        "name": "Gideon Peters",
+        "role": "BOWLER",
+        "nationality": "South Africa",
+        "isOverseas": true,
+        "setCode": "UFA6",
+        "setNumber": 36,
+        "lot": 254
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-harshtanna",
+        "teamId": "",
+        "salary": null,
+        "name": "Harsh Tanna",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA6",
+        "setNumber": 36,
+        "lot": 255
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-irfanumair",
+        "teamId": "",
+        "salary": null,
+        "name": "Irfan Umair",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA6",
+        "setNumber": 36,
+        "lot": 256
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-sayedirfanaftab",
+        "teamId": "",
+        "salary": null,
+        "name": "Sayed Irfan Aftab",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA6",
+        "setNumber": 36,
+        "lot": 257
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-sunilkumar",
+        "teamId": "",
+        "salary": null,
+        "name": "Sunil Kumar",
+        "role": "BOWLER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UFA6",
+        "setNumber": 36,
+        "lot": 258
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-divyanshjoshi",
+        "teamId": "",
+        "salary": null,
+        "name": "Divyansh Joshi",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL7",
+        "setNumber": 37,
+        "lot": 259
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-kartiksiddhu",
+        "teamId": "",
+        "salary": null,
+        "name": "Kartik Siddhu",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL7",
+        "setNumber": 37,
+        "lot": 260
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-rrajkumar",
+        "teamId": "",
+        "salary": null,
+        "name": "R Rajkumar",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL7",
+        "setNumber": 37,
+        "lot": 261
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-rajandeepsingh",
+        "teamId": "",
+        "salary": null,
+        "name": "Rajandeep Singh",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL7",
+        "setNumber": 37,
+        "lot": 262
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-sammargajjar",
+        "teamId": "",
+        "salary": null,
+        "name": "Sammar Gajjar",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL7",
+        "setNumber": 37,
+        "lot": 263
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-shubhanghegde",
+        "teamId": "",
+        "salary": null,
+        "name": "Shubhang Hegde",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL7",
+        "setNumber": 37,
+        "lot": 264
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-vanshajsharma",
+        "teamId": "",
+        "salary": null,
+        "name": "Vanshaj Sharma",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL7",
+        "setNumber": 37,
+        "lot": 265
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-yashdabas",
+        "teamId": "",
+        "salary": null,
+        "name": "Yash Dabas",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL7",
+        "setNumber": 37,
+        "lot": 266
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-amshidesilva",
+        "teamId": "",
+        "salary": null,
+        "name": "Amshi de Silva",
+        "role": "ALL_ROUNDER",
+        "nationality": "USA",
+        "isOverseas": true,
+        "setCode": "UAL8",
+        "setNumber": 38,
+        "lot": 267
+      },
+      "basePriceLakh": 40,
+      "uncapped": false
+    },
+    {
+      "player": {
+        "id": "ipl27-aryanpandey",
+        "teamId": "",
+        "salary": null,
+        "name": "Aryan Pandey",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL8",
+        "setNumber": 38,
+        "lot": 268
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-ashwanthvalthapa",
+        "teamId": "",
+        "salary": null,
+        "name": "Ashwanth Valthapa",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL8",
+        "setNumber": 38,
+        "lot": 269
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-harshtyagi",
+        "teamId": "",
+        "salary": null,
+        "name": "Harsh Tyagi",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL8",
+        "setNumber": 38,
+        "lot": 270
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-luckyrajvaghela",
+        "teamId": "",
+        "salary": null,
+        "name": "Luckyraj Vaghela",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL8",
+        "setNumber": 38,
+        "lot": 271
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-mopadaravikiran",
+        "teamId": "",
+        "salary": null,
+        "name": "Mopada Ravikiran",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL8",
+        "setNumber": 38,
+        "lot": 272
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-rohitkumar",
+        "teamId": "",
+        "salary": null,
+        "name": "Rohit Kumar",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL8",
+        "setNumber": 38,
+        "lot": 273
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-yashrathod",
+        "teamId": "",
+        "salary": null,
+        "name": "Yash Rathod",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL8",
+        "setNumber": 38,
+        "lot": 274
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-ankitdabas",
+        "teamId": "",
+        "salary": null,
+        "name": "Ankit Dabas",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL9",
+        "setNumber": 39,
+        "lot": 275
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-irfanulhaq",
+        "teamId": "",
+        "salary": null,
+        "name": "Irfan ul-Haq",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL9",
+        "setNumber": 39,
+        "lot": 276
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-jitenderpal",
+        "teamId": "",
+        "salary": null,
+        "name": "Jitender Pal",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL9",
+        "setNumber": 39,
+        "lot": 277
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-jontysidhu",
+        "teamId": "",
+        "salary": null,
+        "name": "Jonty Sidhu",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL9",
+        "setNumber": 39,
+        "lot": 278
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-pavanshankar",
+        "teamId": "",
+        "salary": null,
+        "name": "Pavan Shankar",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL9",
+        "setNumber": 39,
+        "lot": 279
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-rohanrana",
+        "teamId": "",
+        "salary": null,
+        "name": "Rohan Rana",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL9",
+        "setNumber": 39,
+        "lot": 280
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-siddhantbansal",
+        "teamId": "",
+        "salary": null,
+        "name": "Siddhant Bansal",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL9",
+        "setNumber": 39,
+        "lot": 281
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    },
+    {
+      "player": {
+        "id": "ipl27-sumitsharma",
+        "teamId": "",
+        "salary": null,
+        "name": "Sumit Sharma",
+        "role": "ALL_ROUNDER",
+        "nationality": "India",
+        "isOverseas": false,
+        "setCode": "UAL9",
+        "setNumber": 39,
+        "lot": 282
+      },
+      "basePriceLakh": 30,
+      "uncapped": true
+    }
+  ],
   "excludedPlayers": [
     {
       "id": "ipl-312863bc-7672-4dc3-8d32-eacf60f0ee89",

@@ -1,6 +1,6 @@
 import roster from './players.json';
 import published from './mini-auction.json';
-export type Player = {id:string;name:string;role:string;isOverseas:boolean;nationality:string;teamId:string;salary:number|null};
+export type Player = {id:string;name:string;role:string;isOverseas:boolean;nationality:string;teamId:string;salary:number|null;setCode?:string;setNumber?:number;lot?:number};
 export type MiniAuction = {
   season:number;status:'pending'|'ready';revision:string;retentionsConfirmed:boolean;registrationsConfirmed:boolean;sources:string[];basePrices?:'simulation'|'official';
   teams:Record<string,{retained:Array<{id:string;salaryLakh:number}>;auctionPurseLakh:number}>;
@@ -10,7 +10,7 @@ export type MiniAuction = {
 export const miniAuction=published as MiniAuction;
 export const MINI_PENDING='The mini-auction list is being updated. Please reload shortly.';
 const teamIds=['csk','dc','gt','kkr','lsg','mi','pbks','rr','rcb','srh'];
-export const players:Player[]=[...roster,...miniAuction.registeredPlayers.map(r=>r.player).filter(p=>!roster.some(r=>r.id===p.id))];
+export const players:Player[]=Array.from(new Map([...roster,...miniAuction.registeredPlayers.map(r=>r.player)].map(p=>[p.id,p] as const)).values());
 export function miniPlan(config:MiniAuction=miniAuction){
   if(config.status!=='ready'||!config.retentionsConfirmed)throw Error(MINI_PENDING);
   if(!config.registrationsConfirmed&&config.registeredPlayers.length)throw Error('Unconfirmed registrations cannot enter the auction.');
@@ -47,4 +47,4 @@ export function miniPlan(config:MiniAuction=miniAuction){
 }
 export const miniReady=(()=>{try{miniPlan();return true;}catch{return false;}})();
 
-export const MINI_LIST_NOTE=miniAuction.registrationsConfirmed?'Released and registered players · '+(miniAuction.basePrices==='simulation'?'Simulation opening prices':'Published base prices'):`Bid on ${miniAuction.releasedPlayers.length} released players. Opening prices are simulated.`;
+export const MINI_LIST_NOTE=miniAuction.registrationsConfirmed ? miniAuction.registeredPlayers.length+' auction players · Published reserve prices' : 'Released-player preview · Simulated opening prices';

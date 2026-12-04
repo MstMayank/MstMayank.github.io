@@ -1,0 +1,283 @@
+lot,set_number,set_code,name,country,role,classification,reserve_lakh
+1,1,BA1,Bevon Jacobs,New Zealand,BATTER,Capped,200
+2,1,BA1,Daryl Mitchell,New Zealand,BATTER,Capped,200
+3,1,BA1,Jake Fraser-McGurk,Australia,BATTER,Capped,200
+4,1,BA1,Karun Nair,India,BATTER,Capped,75
+5,1,BA1,Pathum Nissanka,Sri Lanka,BATTER,Capped,75
+6,1,BA1,Shimron Hetmyer,West Indies,BATTER,Capped,200
+7,1,BA1,Sineth Jayawardena,Sri Lanka,BATTER,Capped,75
+8,2,AL1,Ben Stokes,England,ALL-ROUNDER,Capped,200
+9,2,AL1,Deepak Hooda,India,ALL-ROUNDER,Capped,75
+10,2,AL1,Dian Forrester,South Africa,ALL-ROUNDER,Capped,75
+11,2,AL1,Duan Jansen,South Africa,ALL-ROUNDER,Capped,100
+12,2,AL1,Nathan Smith,New Zealand,ALL-ROUNDER,Capped,100
+13,2,AL1,Rachin Ravindra,New Zealand,ALL-ROUNDER,Capped,200
+14,2,AL1,Shamar Springer,West Indies,ALL-ROUNDER,Capped,75
+15,2,AL1,Wanindu Hasaranga,Sri Lanka,ALL-ROUNDER,Capped,200
+16,3,WK1,Connor Esterhuizen,South Africa,WICKETKEEPER,Capped,75
+17,3,WK1,Kusal Mendis,Sri Lanka,WICKETKEEPER,Capped,100
+18,3,WK1,Rahul Tripathi,India,WICKETKEEPER,Capped,75
+19,3,WK1,Shai Hope,West Indies,WICKETKEEPER,Capped,200
+20,4,FA1,Akash Deep,India,BOWLER,Capped,100
+21,4,FA1,Anrich Nortje,South Africa,BOWLER,Capped,200
+22,4,FA1,Avesh Khan,India,BOWLER,Capped,200
+23,4,FA1,Deepak Chahar,India,BOWLER,Capped,200
+24,4,FA1,Jaydev Unadkat,India,BOWLER,Capped,100
+25,4,FA1,Matheesha Pathirana,Sri Lanka,BOWLER,Capped,200
+26,4,FA1,Trent Boult,New Zealand,BOWLER,Capped,200
+27,4,FA1,Tushar Deshpande,India,BOWLER,Capped,100
+28,5,SP1,Allah Mohammad Ghazanfar,Afghanistan,BOWLER,Capped,150
+29,5,SP1,Arab Gul,Afghanistan,BOWLER,Capped,75
+30,5,SP1,Maheesh Theekshana,Sri Lanka,BOWLER,Capped,100
+31,5,SP1,Mujeeb Ur Rahman,Afghanistan,BOWLER,Capped,200
+32,6,UBA1,Himmat Singh,India,BATTER,Uncapped,30
+33,6,UBA1,Mahipal Lomror,India,BATTER,Uncapped,40
+34,6,UBA1,Nitish Rana,India,BATTER,Uncapped,50
+35,6,UBA1,Pukhraj Mann,India,BATTER,Uncapped,30
+36,6,UBA1,Sahil Parakh,India,BATTER,Uncapped,30
+37,6,UBA1,Shahrukh Khan,India,BATTER,Uncapped,30
+38,6,UBA1,Uday Saharan,India,BATTER,Uncapped,30
+39,6,UBA1,Yash Dhull,India,BATTER,Uncapped,30
+40,7,UAL1,Khilan Patel,India,ALL-ROUNDER,Uncapped,30
+41,7,UAL1,Krish Bhagat,India,ALL-ROUNDER,Uncapped,30
+42,7,UAL1,M Hemanth Reddy,India,ALL-ROUNDER,Uncapped,30
+43,7,UAL1,Manvanth Kumar,India,ALL-ROUNDER,Uncapped,30
+44,7,UAL1,Nehal Wadhera,India,ALL-ROUNDER,Uncapped,30
+45,7,UAL1,Prashant Veer,India,ALL-ROUNDER,Uncapped,30
+46,7,UAL1,Sukhdeep Singh Bajwa,India,ALL-ROUNDER,Uncapped,30
+47,7,UAL1,Vikalp Tiwari,India,ALL-ROUNDER,Uncapped,30
+48,8,UWK1,Abishek Porel,India,WICKETKEEPER,Uncapped,40
+49,8,UWK1,Bipin Saurabh,India,WICKETKEEPER,Uncapped,30
+50,8,UWK1,Mohammed Azharuddeen,India,WICKETKEEPER,Uncapped,30
+51,8,UWK1,Ravi Singh,India,WICKETKEEPER,Uncapped,30
+52,8,UWK1,SDNV Prasad,India,WICKETKEEPER,Uncapped,30
+53,8,UWK1,Siddharth Joon,India,WICKETKEEPER,Uncapped,30
+54,8,UWK1,Tejasvi Dahiya,India,WICKETKEEPER,Uncapped,30
+55,8,UWK1,Yash Dalal,India,WICKETKEEPER,Uncapped,30
+56,9,UFA1,Abhilash Shetty,India,BOWLER,Uncapped,30
+57,9,UFA1,Mohammed Izhar,India,BOWLER,Uncapped,30
+58,9,UFA1,Money Grewal,India,BOWLER,Uncapped,30
+59,9,UFA1,Naman Tiwari,India,BOWLER,Uncapped,30
+60,9,UFA1,Onkar Tarmale,India,BOWLER,Uncapped,30
+61,9,UFA1,Pratyush Kumar,India,BOWLER,Uncapped,30
+62,9,UFA1,Raj Limbani,India,BOWLER,Uncapped,30
+63,9,UFA1,Satyanarayana Raju,India,BOWLER,Uncapped,30
+64,10,USP1,Badal Rawat,India,BOWLER,Uncapped,30
+65,10,USP1,Bailapudi Yeswanth,India,BOWLER,Uncapped,30
+66,10,USP1,Gurdeep Singh Sodhi,India,BOWLER,Uncapped,30
+67,10,USP1,Kartik Chadha,India,BOWLER,Uncapped,30
+68,10,USP1,Kumar Kartikeya,India,BOWLER,Uncapped,30
+69,10,USP1,Mayank Markande,India,BOWLER,Uncapped,30
+70,10,USP1,Satvik Deswal,India,BOWLER,Uncapped,30
+71,10,USP1,Shivam Shukla,India,BOWLER,Uncapped,30
+72,11,AL2,Dan Lawrence,England,ALL-ROUNDER,Capped,200
+73,11,AL2,James Coles,England,ALL-ROUNDER,Capped,75
+74,11,AL2,Keemo Paul,West Indies,ALL-ROUNDER,Capped,150
+75,11,AL2,Michael Bracewell,New Zealand,ALL-ROUNDER,Capped,200
+76,11,AL2,Nikhil Chaudhary,Australia,ALL-ROUNDER,Capped,100
+77,11,AL2,Tom Curran,England,ALL-ROUNDER,Capped,200
+78,11,AL2,Wiaan Mulder,South Africa,ALL-ROUNDER,Capped,200
+79,11,AL2,Will Sutherland,Australia,ALL-ROUNDER,Capped,75
+80,12,FA2,Kuldeep Sen,India,BOWLER,Capped,75
+81,12,FA2,Mahli Beardman,Australia,BOWLER,Capped,200
+82,12,FA2,Riley Meredith,Australia,BOWLER,Capped,150
+83,12,FA2,Shamar Joseph,West Indies,BOWLER,Capped,75
+84,12,FA2,Shivam Mavi,India,BOWLER,Capped,75
+85,12,FA2,Sonny Baker,England,BOWLER,Capped,200
+86,12,FA2,Spencer Johnson,Australia,BOWLER,Capped,200
+87,12,FA2,Umran Malik,India,BOWLER,Capped,75
+88,13,UBA2,Aaryavir Sehwag,India,BATTER,Uncapped,30
+89,13,UBA2,Abhinav Manohar,India,BATTER,Uncapped,30
+90,13,UBA2,Ashwin Hebbar,India,BATTER,Uncapped,30
+91,13,UBA2,Atharva Taide,India,BATTER,Uncapped,30
+92,13,UBA2,Balasubramaniam Sachin,India,BATTER,Uncapped,30
+93,13,UBA2,Kodimela Himateja,India,BATTER,Uncapped,30
+94,13,UBA2,Shikhar Mohan,India,BATTER,Uncapped,30
+95,13,UBA2,Vihaan Malhotra,India,BATTER,Uncapped,30
+96,14,UAL2,Emanjot Singh Chahal,India,ALL-ROUNDER,Uncapped,30
+97,14,UAL2,Karan Lal,India,ALL-ROUNDER,Uncapped,30
+98,14,UAL2,Mangesh Yadav,India,ALL-ROUNDER,Uncapped,30
+99,14,UAL2,Md Kounain Quraishi,India,ALL-ROUNDER,Uncapped,30
+100,14,UAL2,Nachiket Bhute,India,ALL-ROUNDER,Uncapped,30
+101,14,UAL2,Samant Jakhar,India,ALL-ROUNDER,Uncapped,30
+102,14,UAL2,Sanvir Singh,India,ALL-ROUNDER,Uncapped,30
+103,14,UAL2,Yudhvir Singh,India,ALL-ROUNDER,Uncapped,30
+104,15,UWK2,Andries Gous,USA,WICKETKEEPER,Associate,50
+105,15,UWK2,Aryan Juyal,India,WICKETKEEPER,Uncapped,30
+106,15,UWK2,Harvansh Pangalia,India,WICKETKEEPER,Uncapped,30
+107,15,UWK2,Harvik Desai,India,WICKETKEEPER,Uncapped,30
+108,15,UWK2,Kunal Chandela,India,WICKETKEEPER,Uncapped,30
+109,15,UWK2,Kunal Singh Rathore,India,WICKETKEEPER,Uncapped,30
+110,15,UWK2,Robin Minz,India,WICKETKEEPER,Uncapped,30
+111,15,UWK2,Ruchit Ahir,India,WICKETKEEPER,Uncapped,30
+112,16,UFA2,Chetan Sakariya,India,BOWLER,Uncapped,30
+113,16,UFA2,Harsh Raj,India,BOWLER,Uncapped,30
+114,16,UFA2,Ishant Sharma,India,BOWLER,Uncapped,50
+115,16,UFA2,M Nidheesh,India,BOWLER,Uncapped,30
+116,16,UFA2,Rishabh Rajput,India,BOWLER,Uncapped,30
+117,16,UFA2,Safvan Patel,India,BOWLER,Uncapped,30
+118,16,UFA2,Simarjeet Singh,India,BOWLER,Uncapped,30
+119,16,UFA2,Vivek Shelar,India,BOWLER,Uncapped,30
+120,17,USP2,Amit Kumar,India,BOWLER,Uncapped,30
+121,17,USP2,Jhathavedh Subramanyan,India,BOWLER,Uncapped,30
+122,17,USP2,Karthik B Nair,India,BOWLER,Uncapped,30
+123,17,USP2,Mohit Rathee,India,BOWLER,Uncapped,30
+124,17,USP2,Rahul Bhutra,India,BOWLER,Uncapped,30
+125,17,USP2,Rohan Bhutra,India,BOWLER,Uncapped,30
+126,17,USP2,Vignesh Puthur,India,BOWLER,Uncapped,30
+127,17,USP2,Vishal Nishad,India,BOWLER,Uncapped,30
+128,18,AL3,Daniel Sams,Australia,ALL-ROUNDER,Capped,150
+129,18,AL3,David Wiese,South Africa,ALL-ROUNDER,Capped,150
+130,18,AL3,Matthew Forde,West Indies,ALL-ROUNDER,Capped,125
+131,18,AL3,Mohammad Nabi,Afghanistan,ALL-ROUNDER,Capped,100
+132,18,AL3,Nqobani Mokoena,South Africa,ALL-ROUNDER,Capped,75
+133,18,AL3,Roston Chase,West Indies,ALL-ROUNDER,Capped,75
+134,19,FA3,Adam Milne,New Zealand,BOWLER,Capped,200
+135,19,FA3,Blessing Muzarabani,Zimbabwe,BOWLER,Capped,75
+136,19,FA3,Dilshan Madushanka,Sri Lanka,BOWLER,Capped,75
+137,19,FA3,Fazalhaq Farooqi,Afghanistan,BOWLER,Capped,200
+138,19,FA3,Gerald Coetzee,South Africa,BOWLER,Capped,200
+139,19,FA3,Ottneil Baartman,South Africa,BOWLER,Capped,100
+140,19,FA3,Umesh Yadav,India,BOWLER,Capped,100
+141,19,FA3,Will O'Rourke,New Zealand,BOWLER,Capped,200
+142,20,UBA3,Ajay Mandal,India,BATTER,Uncapped,30
+143,20,UBA3,Aman Mokhade,India,BATTER,Uncapped,30
+144,20,UBA3,Ankit Kumar,India,BATTER,Uncapped,30
+145,20,UBA3,Anmolpreet Singh,India,BATTER,Uncapped,30
+146,20,UBA3,Jay Jain,India,BATTER,Uncapped,30
+147,20,UBA3,Manan Vohra,India,BATTER,Uncapped,30
+148,20,UBA3,Paul Walter,England,BATTER,Uncapped,50
+149,20,UBA3,Rahul Kumar,India,BATTER,Uncapped,30
+150,21,UAL3,Arjun Rajput,India,ALL-ROUNDER,Uncapped,30
+151,21,UAL3,Ayush Vartak,India,ALL-ROUNDER,Uncapped,30
+152,21,UAL3,Deepesh Devendran,India,ALL-ROUNDER,Uncapped,30
+153,21,UAL3,Kartik Yadav,India,ALL-ROUNDER,Uncapped,30
+154,21,UAL3,Mohit Ulva,India,ALL-ROUNDER,Uncapped,30
+155,21,UAL3,R S Ambrish,India,ALL-ROUNDER,Uncapped,30
+156,21,UAL3,Tripuresh Singh,India,ALL-ROUNDER,Uncapped,30
+157,21,UAL3,Varun Bisht,India,ALL-ROUNDER,Uncapped,30
+158,22,UWK3,Abhishek Pathak,India,WICKETKEEPER,Uncapped,30
+159,22,UWK3,Aditya Raval,India,WICKETKEEPER,Uncapped,30
+160,22,UWK3,Ashish Siwach,India,WICKETKEEPER,Uncapped,30
+161,22,UWK3,Athish SR,India,WICKETKEEPER,Uncapped,30
+162,22,UWK3,Dinesh Bana,India,WICKETKEEPER,Uncapped,30
+163,22,UWK3,Hardik Tamore,India,WICKETKEEPER,Uncapped,30
+164,22,UWK3,Rituraj Sharma,India,WICKETKEEPER,Uncapped,30
+165,22,UWK3,Tushar Raheja,India,WICKETKEEPER,Uncapped,30
+166,23,UFA3,Jakeem Pollard,West Indies,BOWLER,Uncapped,40
+167,23,UFA3,KM Asif,India,BOWLER,Uncapped,30
+168,23,UFA3,Kuldip Yadav,India,BOWLER,Uncapped,30
+169,23,UFA3,Navpreet Singh,India,BOWLER,Uncapped,30
+170,23,UFA3,Pranav Ragavendra,India,BOWLER,Uncapped,30
+171,23,UFA3,Sahil Bhaskar,India,BOWLER,Uncapped,30
+172,23,UFA3,Sayan Ghosh,India,BOWLER,Uncapped,30
+173,23,UFA3,Tom Balkin,Australia,BOWLER,Uncapped,30
+174,24,USP3,Aniket Rahal,India,BOWLER,Uncapped,30
+175,24,USP3,Jassinder Singh,India,BOWLER,Uncapped,30
+176,24,USP3,Jikku Bright,India,BOWLER,Uncapped,30
+177,24,USP3,Jishan Adil,India,BOWLER,Uncapped,30
+178,24,USP3,Khairullah Nikmal,Afghanistan,BOWLER,Uncapped,30
+179,24,USP3,Mayur Patel,India,BOWLER,Uncapped,30
+180,24,USP3,Ramesh Kumar,India,BOWLER,Uncapped,30
+181,24,USP3,Tejpreet Singh,India,BOWLER,Uncapped,30
+182,25,AL4,Chris Green,Australia,ALL-ROUNDER,Capped,75
+183,25,AL4,Dunith Wellalage,Sri Lanka,ALL-ROUNDER,Capped,100
+184,25,AL4,Eathan Bosch,South Africa,ALL-ROUNDER,Capped,75
+185,25,AL4,Jason Smith,South Africa,ALL-ROUNDER,Capped,75
+186,25,AL4,Zak Foulkes,New Zealand,ALL-ROUNDER,Capped,100
+187,26,FA4,Billy Stanlake,Australia,BOWLER,Capped,125
+188,26,FA4,Dushmantha Chameera,Sri Lanka,BOWLER,Capped,100
+189,26,FA4,Kwena Maphaka,South Africa,BOWLER,Capped,75
+190,26,FA4,Lizaad Williams,South Africa,BOWLER,Capped,75
+191,26,FA4,Matthew Fisher,New Zealand,BOWLER,Capped,100
+192,27,UBA4,Aarya Desai,India,BATTER,Uncapped,30
+193,27,UBA4,Adarsh Singh,India,BATTER,Uncapped,30
+194,27,UBA4,Danish Malewar,India,BATTER,Uncapped,30
+195,27,UBA4,Parth Choudhary,India,BATTER,Uncapped,30
+196,27,UBA4,Rohan Kunnummal,India,BATTER,Uncapped,30
+197,27,UBA4,Sachin Yadav,India,BATTER,Uncapped,30
+198,27,UBA4,Salman Nizar,India,BATTER,Uncapped,30
+199,27,UBA4,Yajas Sharma,India,BATTER,Uncapped,30
+200,28,UAL4,Aman Bhadoriya,India,ALL-ROUNDER,Uncapped,30
+201,28,UAL4,Arjun Azad,India,ALL-ROUNDER,Uncapped,30
+202,28,UAL4,Aryaman Singh,India,ALL-ROUNDER,Uncapped,30
+203,28,UAL4,Maxwell Swaminathan,India,ALL-ROUNDER,Uncapped,30
+204,28,UAL4,Pugazhendi Akash,India,ALL-ROUNDER,Uncapped,30
+205,28,UAL4,Ritik Tada,India,ALL-ROUNDER,Uncapped,30
+206,28,UAL4,Sunny Sandhu,India,ALL-ROUNDER,Uncapped,30
+207,28,UAL4,Yash Kadam,India,ALL-ROUNDER,Uncapped,30
+208,29,UFA4,Anshuman Hooda,India,BOWLER,Uncapped,30
+209,29,UFA4,Arbind Rai,India,BOWLER,Uncapped,30
+210,29,UFA4,Atif Mushtaq,India,BOWLER,Uncapped,30
+211,29,UFA4,Ishant Bhardwaj,India,BOWLER,Uncapped,30
+212,29,UFA4,JJ Basson,South Africa,BOWLER,Uncapped,30
+213,29,UFA4,Rakshan Readdi,India,BOWLER,Uncapped,30
+214,29,UFA4,Vidwath Kaverappa,India,BOWLER,Uncapped,30
+215,29,UFA4,Vijay Kumar,India,BOWLER,Uncapped,30
+216,30,FA5,Blair Tickner,New Zealand,BOWLER,Capped,100
+217,30,FA5,Jayden Seales,West Indies,BOWLER,Capped,150
+218,30,FA5,Matthew Potts,England,BOWLER,Capped,75
+219,30,FA5,Reece Topley,England,BOWLER,Capped,75
+220,30,FA5,Richard Gleeson,England,BOWLER,Capped,150
+221,31,UBA5,Anirudh Singh,India,BATTER,Uncapped,30
+222,31,UBA5,Anmol Sharma,India,BATTER,Uncapped,30
+223,31,UBA5,Matthew de Villiers,South Africa,BATTER,Uncapped,30
+224,31,UBA5,Musaif Ajaz,India,BATTER,Uncapped,30
+225,31,UBA5,Rahul Raj Namala,India,BATTER,Uncapped,30
+226,32,UAL5,Atharva Ankolekar,India,ALL-ROUNDER,Uncapped,30
+227,32,UAL5,Daksh Kamra,India,ALL-ROUNDER,Uncapped,30
+228,32,UAL5,Dev Lakra,India,ALL-ROUNDER,Uncapped,30
+229,32,UAL5,Eden Apple Tom,India,ALL-ROUNDER,Uncapped,30
+230,32,UAL5,Jordan Thompson,England,ALL-ROUNDER,Uncapped,50
+231,32,UAL5,Madhav Singh Pathania,India,ALL-ROUNDER,Uncapped,30
+232,32,UAL5,Sairaj Patil,India,ALL-ROUNDER,Uncapped,30
+233,32,UAL5,Swapnil Singh,India,ALL-ROUNDER,Uncapped,30
+234,33,UFA5,Divansh Rawat,India,BOWLER,Uncapped,50
+235,33,UFA5,Ganesh Suthar,India,BOWLER,Uncapped,30
+236,33,UFA5,Jitender Rana,India,BOWLER,Uncapped,30
+237,33,UFA5,Lalit Yadav,India,BOWLER,Uncapped,30
+238,33,UFA5,Manit Jasrotia,India,BOWLER,Uncapped,30
+239,33,UFA5,Parush Mandal,India,BOWLER,Uncapped,30
+240,34,UBA6,Dheeraj Kumar,India,BATTER,Uncapped,30
+241,34,UBA6,S Sooraj Varma,India,BATTER,Uncapped,30
+242,34,UBA6,Shubham Khajuria,India,BATTER,Uncapped,30
+243,34,UBA6,Sumeir Zaveri,India,BATTER,Uncapped,30
+244,34,UBA6,Yash Bhatia,India,BATTER,Uncapped,30
+245,35,UAL6,Aman Khan,India,ALL-ROUNDER,Uncapped,30
+246,35,UAL6,Atit Sheth,India,ALL-ROUNDER,Uncapped,30
+247,35,UAL6,Chiragvir Dhindsa,India,ALL-ROUNDER,Uncapped,30
+248,35,UAL6,Hrithik Shokeen,India,ALL-ROUNDER,Uncapped,30
+249,35,UAL6,Mayank Rawat,India,ALL-ROUNDER,Uncapped,30
+250,35,UAL6,Praveen Dubey,India,ALL-ROUNDER,Uncapped,30
+251,35,UAL6,Tanush Kotian,India,ALL-ROUNDER,Uncapped,30
+252,35,UAL6,Yuvraj Chaudhary,India,ALL-ROUNDER,Uncapped,30
+253,36,UFA6,Ajay Yadav,India,BOWLER,Uncapped,30
+254,36,UFA6,Gideon Peters,South Africa,BOWLER,Uncapped,30
+255,36,UFA6,Harsh Tanna,India,BOWLER,Uncapped,30
+256,36,UFA6,Irfan Umair,India,BOWLER,Uncapped,30
+257,36,UFA6,Sayed Irfan Aftab,India,BOWLER,Uncapped,30
+258,36,UFA6,Sunil Kumar,India,BOWLER,Uncapped,30
+259,37,UAL7,Divyansh Joshi,India,ALL-ROUNDER,Uncapped,30
+260,37,UAL7,Kartik Siddhu,India,ALL-ROUNDER,Uncapped,30
+261,37,UAL7,R Rajkumar,India,ALL-ROUNDER,Uncapped,30
+262,37,UAL7,Rajandeep Singh,India,ALL-ROUNDER,Uncapped,30
+263,37,UAL7,Sammar Gajjar,India,ALL-ROUNDER,Uncapped,30
+264,37,UAL7,Shubhang Hegde,India,ALL-ROUNDER,Uncapped,30
+265,37,UAL7,Vanshaj Sharma,India,ALL-ROUNDER,Uncapped,30
+266,37,UAL7,Yash Dabas,India,ALL-ROUNDER,Uncapped,30
+267,38,UAL8,Amshi de Silva,USA,ALL-ROUNDER,Associate,40
+268,38,UAL8,Aryan Pandey,India,ALL-ROUNDER,Uncapped,30
+269,38,UAL8,Ashwanth Valthapa,India,ALL-ROUNDER,Uncapped,30
+270,38,UAL8,Harsh Tyagi,India,ALL-ROUNDER,Uncapped,30
+271,38,UAL8,Luckyraj Vaghela,India,ALL-ROUNDER,Uncapped,30
+272,38,UAL8,Mopada Ravikiran,India,ALL-ROUNDER,Uncapped,30
+273,38,UAL8,Rohit Kumar,India,ALL-ROUNDER,Uncapped,30
+274,38,UAL8,Yash Rathod,India,ALL-ROUNDER,Uncapped,30
+275,39,UAL9,Ankit Dabas,India,ALL-ROUNDER,Uncapped,30
+276,39,UAL9,Irfan ul-Haq,India,ALL-ROUNDER,Uncapped,30
+277,39,UAL9,Jitender Pal,India,ALL-ROUNDER,Uncapped,30
+278,39,UAL9,Jonty Sidhu,India,ALL-ROUNDER,Uncapped,30
+279,39,UAL9,Pavan Shankar,India,ALL-ROUNDER,Uncapped,30
+280,39,UAL9,Rohan Rana,India,ALL-ROUNDER,Uncapped,30
+281,39,UAL9,Siddhant Bansal,India,ALL-ROUNDER,Uncapped,30
+282,39,UAL9,Sumit Sharma,India,ALL-ROUNDER,Uncapped,30
