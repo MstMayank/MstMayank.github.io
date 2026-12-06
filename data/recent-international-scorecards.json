@@ -1,16 +1,12 @@
 {
   "discoveryPending": [
-    "series 1561006 on 2026-11-27: HTTP Error 502: Bad Gateway",
-    "series 1561011 on 2026-11-26: HTTP Error 502: Bad Gateway",
-    "series 1561011 on 2026-11-27: HTTP Error 502: Bad Gateway",
-    "series 1561011 on 2026-11-29: HTTP Error 502: Bad Gateway",
-    "series 1564156 on 2026-11-28: HTTP Error 502: Bad Gateway",
-    "series 1564156 on 2026-11-29: HTTP Error 502: Bad Gateway",
     "series 1564156 on 2026-12-02: HTTP Error 502: Bad Gateway",
-    "series 1564156 on 2026-12-03: HTTP Error 502: Bad Gateway",
-    "series 24199 on 2026-12-01: HTTP Error 502: Bad Gateway",
-    "series 24466 on 2026-11-30: HTTP Error 502: Bad Gateway",
-    "series 24466 on 2026-12-01: HTTP Error 502: Bad Gateway"
+    "series 24196: HTTP Error 502: Bad Gateway",
+    "series 24197: HTTP Error 502: Bad Gateway",
+    "series 24282: HTTP Error 502: Bad Gateway",
+    "series 24460: HTTP Error 502: Bad Gateway",
+    "series 24557: HTTP Error 502: Bad Gateway",
+    "series 24558: HTTP Error 502: Bad Gateway"
   ],
   "matches": {
     "1539439": {
