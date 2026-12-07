@@ -1,8 +1,5 @@
 {
-  "discoveryPending": [
-    "series 1561006: HTTP Error 502: Bad Gateway",
-    "series 1562322: HTTP Error 502: Bad Gateway"
-  ],
+  "discoveryPending": [],
   "matches": {
     "1539439": {
       "aliases": {
@@ -5833,6 +5830,420 @@
           "1562232",
           2,
           "2026-11-17",
+          "recent-scorecard"
+        ]
+      ]
+    },
+    "1565445": {
+      "aliases": {
+        "espn:1093632": [
+          "Junaid Aziz",
+          "Junaid Aziz Mohamed Aziz Khan Amir K Khan Mehr"
+        ],
+        "espn:1143529": [
+          "Imran Anwar",
+          "Imran Javed Anwar"
+        ],
+        "espn:1143530": [
+          "P Kurup",
+          "Prashant Kurup"
+        ],
+        "espn:1143567": [
+          "Ibrahim Rizan"
+        ],
+        "espn:1167828": [
+          "Ibrahim Shaof Hassan",
+          "Shaof Hassan"
+        ],
+        "espn:1190215": [
+          "WJ Malinda",
+          "Wedage Janaka Malinda",
+          "Wedage Malinda"
+        ],
+        "espn:1217275": [
+          "Abdul Majid",
+          "Abdul Majid Malik"
+        ],
+        "espn:1328734": [
+          "Imran Khan"
+        ],
+        "espn:1447965": [
+          "Mabsar Abdulla"
+        ],
+        "espn:1457570": [
+          "Asif Ali"
+        ],
+        "espn:1471156": [
+          "Asif Mohammad Ibrahim Shaikh",
+          "Asif Shaikh"
+        ],
+        "espn:1512065": [
+          "Asif Javed",
+          "Asif Javed Basher Ahmed"
+        ],
+        "espn:1525769": [
+          "Shujaat Rasool"
+        ],
+        "espn:1565521": [
+          "Nifraz Nazme"
+        ],
+        "espn:1565522": [
+          "O Theekshana",
+          "Oshen Theekshana"
+        ],
+        "espn:1565523": [
+          "P Gunathilake",
+          "Prageeth Gunathilake"
+        ],
+        "espn:1565524": [
+          "S Dinesh",
+          "Sampath Dinesh"
+        ],
+        "espn:522765": [
+          "L Shafeeg",
+          "Leem Shafeeq"
+        ],
+        "espn:625883": [
+          "Ahmed Ameel Mauroof",
+          "Ameel Mauroof"
+        ],
+        "espn:746439": [
+          "Umar Adam",
+          "Umar Adam Nasif"
+        ],
+        "espn:823339": [
+          "Ahmer Bin",
+          "Ahmer Bin Nasir"
+        ],
+        "espn:964521": [
+          "Sohail Ahmed"
+        ]
+      },
+      "date": "2026-12-07",
+      "format": "T20I",
+      "rows": [
+        [
+          "Batting",
+          "Asif Ali",
+          "Bahrain",
+          "Maldives",
+          40,
+          0,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1457570",
+          "",
+          "1565445",
+          2,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Prashant Kurup",
+          "Bahrain",
+          "Maldives",
+          7,
+          0,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1143530",
+          "",
+          "1565445",
+          2,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Imran Anwar",
+          "Bahrain",
+          "Maldives",
+          2,
+          11,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1143529",
+          "",
+          "1565445",
+          1,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Abdul Majid",
+          "Bahrain",
+          "Maldives",
+          0,
+          9,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1217275",
+          "",
+          "1565445",
+          1,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Asif Javed",
+          "Bahrain",
+          "Maldives",
+          2,
+          10,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1512065",
+          "",
+          "1565445",
+          1,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Imran Khan",
+          "Bahrain",
+          "Maldives",
+          0,
+          5,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1328734",
+          "",
+          "1565445",
+          1,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Asif Shaikh",
+          "Bahrain",
+          "Maldives",
+          0,
+          7,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1471156",
+          "",
+          "1565445",
+          1,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Oshen Theekshana",
+          "Maldives",
+          "Bahrain",
+          7,
+          0,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1565522",
+          "",
+          "1565445",
+          1,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Umar Adam",
+          "Maldives",
+          "Bahrain",
+          8,
+          0,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:746439",
+          "",
+          "1565445",
+          1,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Sampath Dinesh",
+          "Maldives",
+          "Bahrain",
+          0,
+          0,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1565524",
+          "",
+          "1565445",
+          1,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Shaof Hassan",
+          "Maldives",
+          "Bahrain",
+          8,
+          0,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1167828",
+          "",
+          "1565445",
+          1,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Ibrahim Rizan",
+          "Maldives",
+          "Bahrain",
+          8,
+          0,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1143567",
+          "",
+          "1565445",
+          1,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Prageeth Gunathilake",
+          "Maldives",
+          "Bahrain",
+          1,
+          0,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1565523",
+          "",
+          "1565445",
+          1,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Nifraz Nazme",
+          "Maldives",
+          "Bahrain",
+          8,
+          0,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1565521",
+          "",
+          "1565445",
+          1,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Leem Shafeeq",
+          "Maldives",
+          "Bahrain",
+          0,
+          19,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:522765",
+          "",
+          "1565445",
+          2,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Mabsar Abdulla",
+          "Maldives",
+          "Bahrain",
+          0,
+          28,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1447965",
+          "",
+          "1565445",
+          2,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Team totals",
+          "Bahrain",
+          "Bahrain",
+          "Maldives",
+          47,
+          0,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "",
+          "",
+          "1565445",
+          2,
+          "2026-12-07",
+          "recent-scorecard"
+        ],
+        [
+          "Team totals",
+          "Maldives",
+          "Maldives",
+          "Bahrain",
+          44,
+          0,
+          "2026-12-07",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "",
+          "",
+          "1565445",
+          1,
+          "2026-12-07",
           "recent-scorecard"
         ]
       ]
