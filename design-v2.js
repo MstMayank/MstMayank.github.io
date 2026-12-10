@@ -34,6 +34,7 @@
   function closeMenu() {
     links?.classList.remove('open');
     toggle?.setAttribute('aria-expanded','false');
+    if (toggle) toggle.textContent = '☰';   // closing by Escape or a link must also turn the × back into ☰
     document.body.classList.remove('menu-open');
   }
   toggle?.addEventListener('click', () => {

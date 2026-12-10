@@ -637,3 +637,9 @@ html body.ds .btn-ic { width: 16px; height: 16px; margin-right: 6px; vertical-al
   html body.ds :is(.tool-table, #ipl-lens) tbody tr:hover { background: rgba(244, 239, 228, .04); }
   html body.ds .pp-bar:hover { fill: #f3b73f !important; }
 }
+
+/* Small standalone links get an invisible 44px-tall tap area on phones; nothing moves on screen. */
+html body.ds :is(.site-nav .logo.d, .footer-brand .logo.d, .footer-base a, .pp-crumbs a, .article-main .bottom > a, .mx > div > a, .battle > a, .fx-name a, .wk-actions .wk-link, .wk-socials .wk-link, .wk-mail) { position: relative; }
+html body.ds :is(.site-nav .logo.d, .footer-brand .logo.d, .footer-base a, .pp-crumbs a, .article-main .bottom > a, .mx > div > a, .battle > a, .fx-name a, .wk-actions .wk-link, .wk-socials .wk-link, .wk-mail)::after { content: ""; position: absolute; left: -6px; right: -6px; top: 50%; height: 44px; transform: translateY(-50%); }
+/* Links inside player-page tables fill more of their row, so dates and names are easy to tap. */
+html body.ds .pp :is(th, td) > a { display: inline-block; padding-block: 10px; }

@@ -199,3 +199,7 @@ html,body{background:var(--ds-bg)}
 .franchise.leading{background:rgba(245,197,24,.1)}.franchise>i{background:#f5c518}
 .franchise img,.team-picker img,.desk-heading>img{filter:none}
 .theme-toggle{display:none!important}
+/* Readable minimum: no label under 12px, and the header link is easy to tap. */
+.eyebrow,.live-label,.stage-top,.room .small,.player-art>span,.bid-display>span,.bid-display>div,.section-label span,.franchise span,.desk-budget span,.desk-list small,.footnote,.room-nav>a:last-child,.franchise strong,.franchise b,.desk-heading .eyebrow,.team-picker small,.desk-list strong small,.room-nav-actions{font-size:12px}
+.room-nav-actions a{position:relative}.room-nav-actions a::after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:44px;transform:translateY(-50%)}
+.room-nav>a:first-child{position:relative}.room-nav>a:first-child::after{content:"";position:absolute;left:-6px;right:-6px;top:50%;height:44px;transform:translateY(-50%)}
