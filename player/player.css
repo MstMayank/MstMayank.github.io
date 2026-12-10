@@ -50,8 +50,8 @@ html body.ds .pp-chart { display: block; width: 100%; height: auto; max-height: 
 html body.ds .pp-bar { fill: rgba(var(--ds-accent-rgb), .45); transition: fill var(--ds-fast); }
 html body.ds .pp-bar.hi { fill: rgb(var(--ds-accent-rgb)); }
 html body.ds .pp-bar:hover { fill: rgb(var(--ds-accent-rgb)); }
-html body.ds .pp-val { fill: var(--ds-text); font: 700 10.5px var(--ds-font); }
-html body.ds .pp-axis { fill: var(--ds-subtle); font: 600 10px var(--ds-font); }
+html body.ds .pp-val { fill: var(--ds-text); font: 700 12px var(--ds-font); }
+html body.ds .pp-axis { fill: var(--ds-subtle); font: 600 11.5px var(--ds-font); }
 
 /* Phase bars */
 html body.ds .pp-phases { display: grid; gap: 14px; }
