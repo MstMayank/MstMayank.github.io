@@ -1,13 +1,5 @@
 {
-  "discoveryPending": [
-    "series 1561011 on 2026-12-02: HTTP Error 502: Bad Gateway",
-    "series 24195: HTTP Error 502: Bad Gateway",
-    "series 24199: HTTP Error 502: Bad Gateway",
-    "series 24280: HTTP Error 502: Bad Gateway",
-    "series 24464: HTTP Error 502: Bad Gateway",
-    "series 24905: HTTP Error 502: Bad Gateway",
-    "series 24918 on 2026-12-10: HTTP Error 502: Bad Gateway"
-  ],
+  "discoveryPending": [],
   "matches": {
     "1539439": {
       "aliases": {
@@ -6586,6 +6578,6 @@
     }
   },
   "pending": {},
-  "scannedThrough": "2026-12-10",
+  "scannedThrough": "2026-12-11",
   "version": 1
 }
