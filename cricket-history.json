@@ -10188,10 +10188,10 @@
         "title": "DN Wyatt-Hodge scores 110 against Pakistan"
       },
       {
-        "competition": "Women’s ODI",
-        "date": "2019-12-09",
-        "summary": "Tammy Beaumont scored 107 for England against Pakistan in ODI cricket.",
-        "title": "Tammy Beaumont scores 107 against Pakistan"
+        "competition": "Men’s ODI",
+        "date": "2026-12-09",
+        "summary": "Smuts scored 110 for Italy against Canada in ODI cricket.",
+        "title": "Smuts scores 110 against Canada"
       }
     ],
     "12-10": [
@@ -10202,15 +10202,27 @@
       },
       {
         "competition": "Men’s ODI",
+        "date": "2026-12-10",
+        "summary": "M Heingo took 5 wickets for 37 runs for Namibia against Kuwait in ODI cricket.",
+        "title": "M Heingo takes 5/37 against Kuwait"
+      },
+      {
+        "competition": "Men’s T20I",
+        "date": "2026-12-10",
+        "summary": "Tanzid Hasan scored 100 for Bangladesh against South Africa in T20I cricket.",
+        "title": "Tanzid Hasan scores 100 against South Africa"
+      },
+      {
+        "competition": "Men’s ODI",
         "date": "2022-12-10",
         "summary": "Ishan Kishan scored 210 for India against Bangladesh in ODI cricket.",
         "title": "Ishan Kishan scores 210 against Bangladesh"
       },
       {
         "competition": "Men’s ODI",
-        "date": "2022-12-10",
-        "summary": "Virat Kohli scored 113 for India against Bangladesh in ODI cricket.",
-        "title": "Virat Kohli scores 113 against Bangladesh"
+        "date": "2026-12-10",
+        "summary": "M van Lingen scored 135 for Namibia against Kuwait in ODI cricket.",
+        "title": "M van Lingen scores 135 against Kuwait"
       }
     ],
     "12-11": [
