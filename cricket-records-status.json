@@ -2,9 +2,9 @@
   "version": 1,
   "formats": {
     "Test": {
-      "matches": 932,
-      "through": "2026-11-27",
-      "revision": "6d03844821e5eac6"
+      "matches": 933,
+      "through": "2026-12-09",
+      "revision": "4965fc5dc3bdedb0"
     },
     "ODI": {
       "matches": 3261,
@@ -12,10 +12,10 @@
       "revision": "184ec7fe83840be7"
     },
     "T20I": {
-      "matches": 6252,
+      "matches": 6253,
       "through": "2026-12-12",
-      "revision": "e841b2bfac5df867"
+      "revision": "ea05ed31df93538a"
     }
   },
-  "pendingScorecards": 0
+  "pendingScorecards": 1
 }
