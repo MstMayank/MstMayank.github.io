@@ -1,5 +1,10 @@
 {
-  "discoveryPending": [],
+  "discoveryPending": [
+    "series 24460: HTTP Error 502: Bad Gateway",
+    "series 24461: HTTP Error 502: Bad Gateway",
+    "series 24463: HTTP Error 502: Bad Gateway",
+    "series 24464: HTTP Error 502: Bad Gateway"
+  ],
   "matches": {
     "1539439": {
       "aliases": {
@@ -6575,9 +6580,2026 @@
           "recent-scorecard"
         ]
       ]
+    },
+    "1564829": {
+      "aliases": {
+        "espn:1156688": [
+          "Manpreet Singh"
+        ],
+        "espn:1179839": [
+          "R Sharma",
+          "Raoul Sharma"
+        ],
+        "espn:1179841": [
+          "IP Swaney",
+          "Ishaan Paul Sawney",
+          "Ishaan Sawney"
+        ],
+        "espn:1179843": [
+          "K Sathish",
+          "Kannusami Sathish"
+        ],
+        "espn:1329997": [
+          "A Chaudhary",
+          "Aryaveer Chaudhary"
+        ],
+        "espn:1337297": [
+          "KB Zandani",
+          "Kabir Biren Zandani",
+          "Kabir Zandani"
+        ],
+        "espn:1337300": [
+          "VT Thiyanesh",
+          "Venkatesan Thiyanesh",
+          "Venkatesan Thiyanesh Thiyanesh"
+        ],
+        "espn:1458470": [
+          "RR Naik",
+          "Riaan Naik",
+          "Riaan Rohan Naik"
+        ],
+        "espn:1474907": [
+          "V Gupta",
+          "Vedansh Gupta"
+        ],
+        "espn:1474908": [
+          "G Gune",
+          "Girin Gune"
+        ],
+        "espn:1535866": [
+          "K Venkatraman",
+          "Kapish Venkatraman"
+        ],
+        "espn:1541830": [
+          "A Khasanov",
+          "Azizjon Khasanov"
+        ],
+        "espn:1541834": [
+          "Luqman Hussan"
+        ],
+        "espn:1541836": [
+          "Nikhil"
+        ],
+        "espn:1541837": [
+          "O Qudratov",
+          "Oybek Qudratov"
+        ],
+        "espn:1541838": [
+          "Saif Ullah"
+        ],
+        "espn:1541839": [
+          "S Shermatov",
+          "Shermukhammad Shermatov"
+        ],
+        "espn:1541843": [
+          "A Musaev",
+          "Asadbek Musaev"
+        ],
+        "espn:1549142": [
+          "Harman Singh"
+        ],
+        "espn:1557187": [
+          "A Vuthandam",
+          "Aahan Vuthandam"
+        ],
+        "espn:1565399": [
+          "A Chalapathy",
+          "Anurudh Chalapathy"
+        ],
+        "espn:1565400": [
+          "Kanav Singh"
+        ],
+        "espn:1565402": [
+          "R Parthasarathy",
+          "Rahul Parthasarathy"
+        ],
+        "espn:1565404": [
+          "A Kappala",
+          "Arush Kappala"
+        ],
+        "espn:1565406": [
+          "Anees Ahmad"
+        ],
+        "espn:1565407": [
+          "Asad Ullah"
+        ],
+        "espn:1565408": [
+          "I Nazarali Ugli",
+          "Ibodullaev Nazarali Ugli"
+        ],
+        "espn:1565409": [
+          "M Bakhtiyor Ugli",
+          "Mamarasulov Bakhtiyor Ugli"
+        ],
+        "espn:1565410": [
+          "Sayed Mansoor"
+        ],
+        "espn:1565412": [
+          "Aziz Moiz Ul"
+        ],
+        "espn:1565413": [
+          "Muhammad Adil"
+        ],
+        "espn:1565414": [
+          "S Shivam Kumar",
+          "Shivam Kumar",
+          "Shrivastava Shivam Kumar"
+        ],
+        "espn:1565415": [
+          "P Ujjwal",
+          "Prakash Ujjwal"
+        ],
+        "espn:1565416": [
+          "Ali Mumtaz"
+        ],
+        "espn:1565417": [
+          "G Azizovich",
+          "Gaybullaev Azizovich"
+        ]
+      },
+      "date": "2026-12-11",
+      "format": "T20I",
+      "rows": []
+    },
+    "1565452": {
+      "aliases": {
+        "espn:1161443": [
+          "RM Dorji",
+          "Ranjung Mikyo Dorji"
+        ],
+        "espn:1167758": [
+          "GK Ghalley",
+          "Gakul Ghalley",
+          "Gakul Kumar Ghalley"
+        ],
+        "espn:1167760": [
+          "N Chejay",
+          "Namgang Chejay"
+        ],
+        "espn:1167761": [
+          "Namgay Thinley"
+        ],
+        "espn:1167764": [
+          "Tashi Dorji"
+        ],
+        "espn:1167766": [
+          "S Yeshey",
+          "Sonam Yeshey"
+        ],
+        "espn:1167813": [
+          "P Suanchuai",
+          "Phiriyapong Suanchuai"
+        ],
+        "espn:1167818": [
+          "P Thongsa",
+          "Phanuphong Thongsa"
+        ],
+        "espn:1167821": [
+          "S Rungrueang",
+          "Satarut Rungrueang"
+        ],
+        "espn:1208993": [
+          "S Chophel",
+          "Sonam Chophel"
+        ],
+        "espn:1322778": [
+          "Tenjin Rabgey"
+        ],
+        "espn:1322787": [
+          "C Chatphaisan",
+          "Chaloemwong Chatphaisan"
+        ],
+        "espn:1322794": [
+          "T Buri",
+          "Thanadon Buri"
+        ],
+        "espn:1337238": [
+          "T Chopel",
+          "Tashi Chopel"
+        ],
+        "espn:1337308": [
+          "W Ngowhuad",
+          "Wiraphan Ngowhuad"
+        ],
+        "espn:1337309": [
+          "A Kalasi",
+          "Anucha Kalasi"
+        ],
+        "espn:1387415": [
+          "Tashi Phuntsho"
+        ],
+        "espn:1387421": [
+          "AP Yadav",
+          "Akshaykumar Palakdhari Yadav",
+          "Akshaykumar Yadav"
+        ],
+        "espn:1418085": [
+          "AV Lazarus",
+          "Austin Lazarus",
+          "Austin Vincent Lazarus"
+        ],
+        "espn:1541242": [
+          "P Jirapatananukul",
+          "Pattarapol Jirapatananukul"
+        ],
+        "espn:307745": [
+          "N Senamontree",
+          "Nopphon Senamontree"
+        ],
+        "espn:387041": [
+          "T Jamtsho",
+          "Thinley Jamtsho"
+        ]
+      },
+      "date": "2026-12-11",
+      "format": "T20I",
+      "rows": [
+        [
+          "Batting",
+          "Namgay Thinley",
+          "Bhutan",
+          "Thailand",
+          21,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1167761",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Namgay Thinley",
+          "Bhutan",
+          "Thailand",
+          2,
+          25,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1167761",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Sonam Chophel",
+          "Bhutan",
+          "Thailand",
+          13,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1208993",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Ranjung Mikyo Dorji",
+          "Bhutan",
+          "Thailand",
+          18,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1161443",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Tenjin Rabgey",
+          "Bhutan",
+          "Thailand",
+          6,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1322778",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Thinley Jamtsho",
+          "Bhutan",
+          "Thailand",
+          2,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:387041",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Thinley Jamtsho",
+          "Bhutan",
+          "Thailand",
+          2,
+          8,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:387041",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Tashi Phuntsho",
+          "Bhutan",
+          "Thailand",
+          17,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1387415",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Tashi Phuntsho",
+          "Bhutan",
+          "Thailand",
+          0,
+          11,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1387415",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Gakul Ghalley",
+          "Bhutan",
+          "Thailand",
+          29,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1167758",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Tashi Dorji",
+          "Bhutan",
+          "Thailand",
+          0,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1167764",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Tashi Dorji",
+          "Bhutan",
+          "Thailand",
+          0,
+          10,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1167764",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Namgang Chejay",
+          "Bhutan",
+          "Thailand",
+          4,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1167760",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Sonam Yeshey",
+          "Bhutan",
+          "Thailand",
+          0,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1167766",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Sonam Yeshey",
+          "Bhutan",
+          "Thailand",
+          2,
+          18,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1167766",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Tashi Chopel",
+          "Bhutan",
+          "Thailand",
+          1,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1337238",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Tashi Chopel",
+          "Bhutan",
+          "Thailand",
+          2,
+          22,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1337238",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Akshaykumar Yadav",
+          "Thailand",
+          "Bhutan",
+          20,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1387421",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Phiriyapong Suanchuai",
+          "Thailand",
+          "Bhutan",
+          6,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1167813",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Austin Lazarus",
+          "Thailand",
+          "Bhutan",
+          0,
+          10,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1418085",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Austin Lazarus",
+          "Thailand",
+          "Bhutan",
+          14,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1418085",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Pattarapol Jirapatananukul",
+          "Thailand",
+          "Bhutan",
+          4,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1541242",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Chaloemwong Chatphaisan",
+          "Thailand",
+          "Bhutan",
+          27,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1322787",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Phanuphong Thongsa",
+          "Thailand",
+          "Bhutan",
+          3,
+          17,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1167818",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Phanuphong Thongsa",
+          "Thailand",
+          "Bhutan",
+          1,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1167818",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Satarut Rungrueang",
+          "Thailand",
+          "Bhutan",
+          5,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1167821",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Nopphon Senamontree",
+          "Thailand",
+          "Bhutan",
+          1,
+          14,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:307745",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Nopphon Senamontree",
+          "Thailand",
+          "Bhutan",
+          3,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:307745",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Wiraphan Ngowhuad",
+          "Thailand",
+          "Bhutan",
+          0,
+          33,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1337308",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Wiraphan Ngowhuad",
+          "Thailand",
+          "Bhutan",
+          0,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1337308",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Anucha Kalasi",
+          "Thailand",
+          "Bhutan",
+          0,
+          23,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1337309",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Anucha Kalasi",
+          "Thailand",
+          "Bhutan",
+          4,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1337309",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Thanadon Buri",
+          "Thailand",
+          "Bhutan",
+          4,
+          26,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1322794",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Thanadon Buri",
+          "Thailand",
+          "Bhutan",
+          2,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "espn:1322794",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Team totals",
+          "Bhutan",
+          "Bhutan",
+          "Thailand",
+          124,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "",
+          "",
+          "1565452",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Team totals",
+          "Thailand",
+          "Thailand",
+          "Bhutan",
+          95,
+          0,
+          "2026-12-11",
+          "male",
+          "Gelephu Men's T20I Series",
+          "2026",
+          "",
+          "",
+          "1565452",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ]
+      ]
+    },
+    "1565670": {
+      "aliases": {
+        "espn:1082740": [
+          "GD Arta",
+          "Gede Arta",
+          "Gede Darma Arta"
+        ],
+        "espn:1082742": [
+          "I Kadek Gamantika",
+          "IK Gamantika",
+          "Kadek Gamantika"
+        ],
+        "espn:1167318": [
+          "DJ Hawoe",
+          "Danilson Hawoe",
+          "Danilson Johanis Hawoe"
+        ],
+        "espn:1167525": [
+          "DK Kesuma",
+          "Dharma Kadek Kesuma",
+          "Dharma Kesuma"
+        ],
+        "espn:1338585": [
+          "GA Priandana",
+          "Gede Agus Priandana",
+          "Gede Priandana"
+        ],
+        "espn:1338587": [
+          "I Ketut Edi Guna Artawan",
+          "IKEG Artawan",
+          "Ketut Artawan"
+        ],
+        "espn:1348998": [
+          "Shah Abrar Hussain"
+        ],
+        "espn:1451257": [
+          "DGAPD Wiswi",
+          "Dewa Gede Andika Pradipta Diatmika Wiswi",
+          "Dewa Wiswi"
+        ],
+        "espn:1460460": [
+          "NT Gireesh",
+          "Nived Gireesh",
+          "Nived Thazhissery Gireesh"
+        ],
+        "espn:1489498": [
+          "S Kharvi",
+          "Sampath Kharvi"
+        ],
+        "espn:1514748": [
+          "Gede Wiguna",
+          "I Gede Teguh Pranatha Wiguna",
+          "IGTP Wiguna"
+        ],
+        "espn:1516325": [
+          "Nirmaljit Singh"
+        ],
+        "espn:1516328": [
+          "Marcelle Hanekom"
+        ],
+        "espn:1516330": [
+          "Mongdara Sok"
+        ],
+        "espn:1530775": [
+          "IBPT Nara",
+          "Ida Bagus Nara",
+          "Ida Bagus Priyatma Tanaya Nara"
+        ],
+        "espn:1565998": [
+          "S Karkera",
+          "Sahil Karkera"
+        ],
+        "espn:1566002": [
+          "Osama"
+        ],
+        "espn:1566005": [
+          "A Praveen Kumar",
+          "Ajay Praveen Kumar"
+        ],
+        "espn:296020": [
+          "Pel Vannak"
+        ],
+        "espn:413023": [
+          "E Beukes",
+          "Etienne Beukes"
+        ],
+        "espn:649433": [
+          "Phon Bunthean"
+        ],
+        "espn:685831": [
+          "Luqman Butt"
+        ]
+      },
+      "date": "2026-12-11",
+      "format": "T20I",
+      "rows": [
+        [
+          "Batting",
+          "Gede Priandana",
+          "Indonesia",
+          "Cambodia",
+          56,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1338585",
+          "",
+          "1565670",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Dharma Kesuma",
+          "Indonesia",
+          "Cambodia",
+          58,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1167525",
+          "",
+          "1565670",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Kadek Gamantika",
+          "Indonesia",
+          "Cambodia",
+          40,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1082742",
+          "",
+          "1565670",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Danilson Hawoe",
+          "Indonesia",
+          "Cambodia",
+          10,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1167318",
+          "",
+          "1565670",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Danilson Hawoe",
+          "Indonesia",
+          "Cambodia",
+          2,
+          25,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1167318",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Ketut Artawan",
+          "Indonesia",
+          "Cambodia",
+          2,
+          20,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1338587",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Dewa Wiswi",
+          "Indonesia",
+          "Cambodia",
+          0,
+          10,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1451257",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Gede Arta",
+          "Indonesia",
+          "Cambodia",
+          0,
+          26,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1082740",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Ida Bagus Nara",
+          "Indonesia",
+          "Cambodia",
+          0,
+          19,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1530775",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Gede Wiguna",
+          "Indonesia",
+          "Cambodia",
+          1,
+          17,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1514748",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Shah Abrar Hussain",
+          "Cambodia",
+          "Indonesia",
+          0,
+          23,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1348998",
+          "",
+          "1565670",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Shah Abrar Hussain",
+          "Cambodia",
+          "Indonesia",
+          29,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1348998",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Marcelle Hanekom",
+          "Cambodia",
+          "Indonesia",
+          0,
+          32,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1516328",
+          "",
+          "1565670",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Marcelle Hanekom",
+          "Cambodia",
+          "Indonesia",
+          0,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1516328",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Etienne Beukes",
+          "Cambodia",
+          "Indonesia",
+          1,
+          31,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:413023",
+          "",
+          "1565670",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Etienne Beukes",
+          "Cambodia",
+          "Indonesia",
+          0,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:413023",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Luqman Butt",
+          "Cambodia",
+          "Indonesia",
+          0,
+          38,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:685831",
+          "",
+          "1565670",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Luqman Butt",
+          "Cambodia",
+          "Indonesia",
+          62,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:685831",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Osama",
+          "Cambodia",
+          "Indonesia",
+          0,
+          16,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1566002",
+          "",
+          "1565670",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Osama",
+          "Cambodia",
+          "Indonesia",
+          4,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1566002",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Nived Gireesh",
+          "Cambodia",
+          "Indonesia",
+          1,
+          34,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1460460",
+          "",
+          "1565670",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Nived Gireesh",
+          "Cambodia",
+          "Indonesia",
+          13,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1460460",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Ajay Praveen Kumar",
+          "Cambodia",
+          "Indonesia",
+          7,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1566005",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Team totals",
+          "Indonesia",
+          "Indonesia",
+          "Cambodia",
+          176,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "",
+          "",
+          "1565670",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Team totals",
+          "Cambodia",
+          "Cambodia",
+          "Indonesia",
+          120,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "",
+          "",
+          "1565670",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ]
+      ]
+    },
+    "1565671": {
+      "aliases": {
+        "espn:1082740": [
+          "GD Arta",
+          "Gede Arta",
+          "Gede Darma Arta"
+        ],
+        "espn:1082742": [
+          "I Kadek Gamantika",
+          "IK Gamantika",
+          "Kadek Gamantika"
+        ],
+        "espn:1167318": [
+          "DJ Hawoe",
+          "Danilson Hawoe",
+          "Danilson Johanis Hawoe"
+        ],
+        "espn:1167525": [
+          "DK Kesuma",
+          "Dharma Kadek Kesuma",
+          "Dharma Kesuma"
+        ],
+        "espn:1338585": [
+          "GA Priandana",
+          "Gede Agus Priandana",
+          "Gede Priandana"
+        ],
+        "espn:1338587": [
+          "I Ketut Edi Guna Artawan",
+          "IKEG Artawan",
+          "Ketut Artawan"
+        ],
+        "espn:1348998": [
+          "Shah Abrar Hussain"
+        ],
+        "espn:1451258": [
+          "AA Hawoe",
+          "Andreas Alexander Hawoe",
+          "Andreas Hawoe"
+        ],
+        "espn:1460460": [
+          "NT Gireesh",
+          "Nived Gireesh",
+          "Nived Thazhissery Gireesh"
+        ],
+        "espn:1489498": [
+          "S Kharvi",
+          "Sampath Kharvi"
+        ],
+        "espn:1514748": [
+          "Gede Wiguna",
+          "I Gede Teguh Pranatha Wiguna",
+          "IGTP Wiguna"
+        ],
+        "espn:1516325": [
+          "Nirmaljit Singh"
+        ],
+        "espn:1516328": [
+          "Marcelle Hanekom"
+        ],
+        "espn:1516330": [
+          "Mongdara Sok"
+        ],
+        "espn:1530775": [
+          "IBPT Nara",
+          "Ida Bagus Nara",
+          "Ida Bagus Priyatma Tanaya Nara"
+        ],
+        "espn:1565998": [
+          "S Karkera",
+          "Sahil Karkera"
+        ],
+        "espn:1566002": [
+          "Osama"
+        ],
+        "espn:1566005": [
+          "A Praveen Kumar",
+          "Ajay Praveen Kumar"
+        ],
+        "espn:296020": [
+          "Pel Vannak"
+        ],
+        "espn:413023": [
+          "E Beukes",
+          "Etienne Beukes"
+        ],
+        "espn:649433": [
+          "Phon Bunthean"
+        ],
+        "espn:685831": [
+          "Luqman Butt"
+        ]
+      },
+      "date": "2026-12-11",
+      "format": "T20I",
+      "rows": [
+        [
+          "Bowling",
+          "Gede Priandana",
+          "Indonesia",
+          "Cambodia",
+          0,
+          9,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1338585",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Gede Priandana",
+          "Indonesia",
+          "Cambodia",
+          6,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1338585",
+          "",
+          "1565671",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Sampath Kharvi",
+          "Indonesia",
+          "Cambodia",
+          0,
+          19,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1489498",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Sampath Kharvi",
+          "Indonesia",
+          "Cambodia",
+          23,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1489498",
+          "",
+          "1565671",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Sahil Karkera",
+          "Indonesia",
+          "Cambodia",
+          16,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1565998",
+          "",
+          "1565671",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Dharma Kesuma",
+          "Indonesia",
+          "Cambodia",
+          19,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1167525",
+          "",
+          "1565671",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Kadek Gamantika",
+          "Indonesia",
+          "Cambodia",
+          1,
+          18,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1082742",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Kadek Gamantika",
+          "Indonesia",
+          "Cambodia",
+          42,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1082742",
+          "",
+          "1565671",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Danilson Hawoe",
+          "Indonesia",
+          "Cambodia",
+          2,
+          15,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1167318",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Gede Arta",
+          "Indonesia",
+          "Cambodia",
+          0,
+          10,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1082740",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Gede Wiguna",
+          "Indonesia",
+          "Cambodia",
+          3,
+          20,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1514748",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Ketut Artawan",
+          "Indonesia",
+          "Cambodia",
+          0,
+          11,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1338587",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Shah Abrar Hussain",
+          "Cambodia",
+          "Indonesia",
+          9,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1348998",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Shah Abrar Hussain",
+          "Cambodia",
+          "Indonesia",
+          0,
+          38,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1348998",
+          "",
+          "1565671",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Marcelle Hanekom",
+          "Cambodia",
+          "Indonesia",
+          7,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1516328",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Marcelle Hanekom",
+          "Cambodia",
+          "Indonesia",
+          2,
+          20,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1516328",
+          "",
+          "1565671",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Etienne Beukes",
+          "Cambodia",
+          "Indonesia",
+          7,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:413023",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Luqman Butt",
+          "Cambodia",
+          "Indonesia",
+          13,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:685831",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Luqman Butt",
+          "Cambodia",
+          "Indonesia",
+          1,
+          24,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:685831",
+          "",
+          "1565671",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Osama",
+          "Cambodia",
+          "Indonesia",
+          8,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1566002",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Osama",
+          "Cambodia",
+          "Indonesia",
+          0,
+          15,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1566002",
+          "",
+          "1565671",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Ajay Praveen Kumar",
+          "Cambodia",
+          "Indonesia",
+          25,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1566005",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Ajay Praveen Kumar",
+          "Cambodia",
+          "Indonesia",
+          0,
+          11,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1566005",
+          "",
+          "1565671",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Nived Gireesh",
+          "Cambodia",
+          "Indonesia",
+          22,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1460460",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Nirmaljit Singh",
+          "Cambodia",
+          "Indonesia",
+          3,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "espn:1516325",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Team totals",
+          "Indonesia",
+          "Indonesia",
+          "Cambodia",
+          109,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "",
+          "",
+          "1565671",
+          2,
+          "2026-12-11",
+          "recent-scorecard"
+        ],
+        [
+          "Team totals",
+          "Cambodia",
+          "Cambodia",
+          "Indonesia",
+          106,
+          0,
+          "2026-12-11",
+          "male",
+          "Cambodia in Indonesia T20I Series 2026/27",
+          "2026",
+          "",
+          "",
+          "1565671",
+          1,
+          "2026-12-11",
+          "recent-scorecard"
+        ]
+      ]
     }
   },
-  "pending": {},
+  "pending": {
+    "1564609": "24903"
+  },
   "scannedThrough": "2026-12-11",
   "version": 1
 }

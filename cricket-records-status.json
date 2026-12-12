@@ -12,10 +12,10 @@
       "revision": "184ec7fe83840be7"
     },
     "T20I": {
-      "matches": 6248,
-      "through": "2026-12-10",
-      "revision": "75d1d340f643cd88"
+      "matches": 6251,
+      "through": "2026-12-11",
+      "revision": "01ae3bab00d1631f"
     }
   },
-  "pendingScorecards": 0
+  "pendingScorecards": 5
 }
