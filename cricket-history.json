@@ -10379,8 +10379,8 @@
       {
         "competition": "Women’s ODI",
         "date": "2026-12-15",
-        "summary": "Tahlia May McGrath took 5 wickets for 14 runs for Australia against Sri Lanka in ODI cricket.",
-        "title": "Tahlia May McGrath takes 5/14 against Sri Lanka"
+        "summary": "Tahlia McGrath took 5 wickets for 14 runs for Australia against Sri Lanka in ODI cricket.",
+        "title": "Tahlia McGrath takes 5/14 against Sri Lanka"
       }
     ],
     "12-16": [
@@ -10397,6 +10397,12 @@
         "title": "Philip Salt scores 109 against West Indies"
       },
       {
+        "competition": "Men’s ODI",
+        "date": "2026-12-16",
+        "summary": "Rohit Sharma scored 179 for India against Sri Lanka in ODI cricket.",
+        "title": "Rohit Sharma scores 179 against Sri Lanka"
+      },
+      {
         "competition": "Women’s ODI",
         "date": "2025-12-16",
         "summary": "Laura Wolvaardt scored 124 for South Africa against Ireland in ODI cricket.",
@@ -10407,12 +10413,6 @@
         "date": "2025-12-16",
         "summary": "SE Luus scored 114 for South Africa against Ireland in ODI cricket.",
         "title": "SE Luus scores 114 against Ireland"
-      },
-      {
-        "competition": "Men’s ODI",
-        "date": "2006-12-16",
-        "summary": "Shivnarine Chanderpaul scored 101 for West Indies against Pakistan in ODI cricket.",
-        "title": "Shivnarine Chanderpaul scores 101 against Pakistan"
       }
     ],
     "12-17": [
