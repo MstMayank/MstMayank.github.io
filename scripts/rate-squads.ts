@@ -4,6 +4,19 @@ import {readFileSync, writeFileSync} from 'node:fs';
 import squads from '../data/ipl-2027-squads.json';
 import ratings from '../data/ipl-2027-phase-ratings.json';
 
+import benchmarks from '../data/ipl-phase-benchmarks.json';
+
+// Retrospective projections from the verified IPL archive, using players who
+// appeared in each season, with current role classifications where available.
+// Anchor the historical median at mid-table and the best at 95. Only the
+// headline is rescaled. Keep original values for the weighted score check.
+const sample = Object.values(benchmarks).flatMap(year => Object.values(year)).sort((a,b) => a-b);
+if (sample.length !== 30 || sample.some(x => !Number.isFinite(x))) throw Error('Invalid historical sample');
+const median = (sample[14]+sample[15])/2;
+const best = sample[29];
+if (best <= median) throw Error('Invalid benchmark range');
+const headline = (raw:number) => Math.max(0,Math.min(100,82.5+(raw-median)*12.5/(best-median)));
+
 const path = 'ipl-squads.html';
 const page = readFileSync(path, 'utf8');
 const pattern = /<details name="teams" id="([^"]+)"[^>]*>[\s\S]*?<\/details>/g;
@@ -31,7 +44,7 @@ const rendered = ranked.map((id,index) => {
   const table = '<table class="phase-grid" aria-label="Phase ratings out of 100"><thead><tr><th scope="col">Phase</th><th scope="col">Powerplay</th><th scope="col">Middle</th><th scope="col">Death</th></tr></thead><tbody>'+
     row('Batting',bat)+row('Bowling',bowl)+'</tbody></table>';
   return html.replace(/<span class="rank">\d+<\/span>/,'<span class="rank">'+String(index+1).padStart(2,'0')+'</span>')
-    .replace(/<strong>[\d.]+<\/strong>/,'<strong>'+r.Rating.toFixed(2)+'</strong>')
+    .replace(/<strong>[\d.]+<\/strong>/,'<strong>'+headline(r.Rating).toFixed(2)+'</strong>')
     .replace(/<\/summary>[\s\S]*?<h2>/,'</summary>\n '+table+'<h2>');
 });
 let i=0;
