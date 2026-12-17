@@ -182,7 +182,7 @@ export function squadMembers(session: SessionView): Member[] {
   }))];
 }
 
-export function createExpertEngine(dataset: RatingDataset, impacts?: readonly SeasonImpact[]) {
+export function createExpertEngine(dataset: RatingDataset, impacts?: readonly SeasonImpact[], includeFullBench = false) {
   const impactById = impactIndex(impacts ?? []);
   const seasons = dataset.seasons.filter(s => s.completed && s.verified && s.year in seasonWeights);
   const years = new Set(seasons.map(s => s.year));
@@ -231,11 +231,16 @@ export function createExpertEngine(dataset: RatingDataset, impacts?: readonly Se
     const keeping = lineup.keepers.length ? .75 * mean(lineup.keepers.map(p => p.reviewedFielding ?? p.fieldingEvidence ?? prior))
       + .25 * (bench.some(p => p.rating.keeper) ? 86 : 66) : 49;
     const deathBowling = roleCoverage(core, 'DEATH', 'bowling');
+    const backupCoverage = mean(backedUp.map(n => n ?? 55));
+    // In a completed squad, measure every reserve as well as the best cover for each role.
+    const benchStrength = includeFullBench && bench.length
+      ? mean([backupCoverage, mean(bench.map(p => p.rating.selectionQuality))])
+      : backupCoverage;
     const general: Scores = {
       battingStrength: round(lineup.batting),
       bowlingStrength: round(lineup.bowling),
       playingXIBalance: round(Math.min(incomplete ? 69 : 100, lineup.balance)),
-      benchStrength: round(mean(backedUp.map(n => n ?? 55))),
+      benchStrength: round(benchStrength),
       phaseCoverage: round(.27 * lineup.phase[0] + .28 * lineup.phase[1] + .45 * lineup.phase[2] - Math.max(0, 69 - deathBowling) * .24),
       fieldingWicketkeeping: round(fielding.length ? .55 * keeping + .45 * mean(fielding) : keeping),
     };
