@@ -1,57 +1,38 @@
-// Run with node --import tsx scripts/rate-squads.ts after updating the season squads.
+// Publish the reviewed post-auction projection. Refresh the snapshot before changing squads.
+// Run from the repository root with node --import tsx scripts/rate-squads.ts.
 import {readFileSync, writeFileSync} from 'node:fs';
-import {squadHistory} from './squad-history';
-import {expertBaselines} from '../browser-auction/expert-baselines';
-import {baselineSquad} from '../browser-auction/store';
-import {overall} from '../lib/ipl-auction/rating/expert';
-import {data} from './squad-dataset';
-import {createExpertEngine, type Member} from '../lib/ipl-auction/rating/expert';
-import {categories, type Category} from '../lib/ipl-auction/rating/expert-config';
-import impacts from '../reference/ipl-2027-season-impact.json';
+import squads from '../data/ipl-2027-squads.json';
+import ratings from '../data/ipl-2027-phase-ratings.json';
 
-const squads: Record<string, Member[]> = JSON.parse(readFileSync('data/ipl-2027-squads.json', 'utf8'));
-const players = Object.values(squads).flat();
-if (new Set(players.map(p => p.id)).size !== players.length) throw Error('Duplicate squad member');
-const keepers = new Set(players.filter(p => p.role === 'WICKETKEEPER').map(p => p.id));
-for (const player of data.players) {
-  if (keepers.has(player.id)) player.playingRole = player.rosterRole = 'WICKETKEEPER';
-}
+const path = 'ipl-squads.html';
+const page = readFileSync(path, 'utf8');
+const pattern = /<details name="teams" id="([^"]+)"[^>]*>[\s\S]*?<\/details>/g;
+const blocks = [...page.matchAll(pattern)];
+type Team = keyof typeof squads;
+const teams = Object.keys(squads) as Team[];
+if (blocks.length !== teams.length || new Set(blocks.map(b => b[1])).size !== teams.length ||
+    Object.keys(ratings).length !== teams.length) throw Error('Team count mismatch');
 
-// Apply identical season weights and performance thresholds to every team.
-const recent = new Set(data.records.filter(r => r.competition === 'IPL' && r.year >= 2024 && r.year <= 2026 && r.matches > 0).map(r => r.playerId));
-const eligible = players.filter(p => !recent.has(p.id));
-const history = squadHistory(eligible);
-console.log('Career coverage', history.size, 'of', eligible.length, 'eligible players');
-const evaluate = createExpertEngine(data, impacts, true, history);
-const baseline = createExpertEngine(data, impacts, true);
-const keys = Object.keys(categories) as Category[];
-const page = readFileSync('ipl-squads.html', 'utf8');
-const blocks = [...page.matchAll(/<details name="teams" id="([^"]+)"[^>]*>[\s\S]*?<\/details>/g)];
-if (blocks.length !== Object.keys(squads).length || !blocks.length) throw Error('Missing team');
-const ranked = blocks.map(([html, id]) => {
-  const members = squads[id];
-  if (members.length !== html.split('<li>').length - 1 || members.some(p => !html.includes('>'+p.name+'<small>'))) {
-    throw Error('Squad and page disagree for '+id);
-  }
-  const report = evaluate(members);
-  const priorSquad = baseline(baselineSquad(id));
-  for (const key of keys) {
-    const difference = report[key] - priorSquad[key];
-    report[key] = Math.min(100, Math.max(0, expertBaselines[id][key] + difference));
-  }
-  report.overallRating = overall(report);
-  console.log(id, report.overallRating, members.filter(p => history.has(p.id)).map(p => p.name));
-  return {html, id, report};
-}).sort((a,b) => b.report.overallRating - a.report.overallRating || a.id.localeCompare(b.id));
-
-const rendered = ranked.map(({html,report},index) => {
-  let category = 0;
-  const result = html
-    .replace(/<span class="rank">\d+<\/span>/, '<span class="rank">'+String(index+1).padStart(2,'0')+'</span>')
-    .replace(/<strong>[\d.]+<\/strong>/, '<strong>'+report.overallRating.toFixed(2)+'</strong>')
-    .replace(/<b>[\d.]+<\/b>/g, () => '<b>'+report[keys[category++]].toFixed(1)+'</b>');
-  if (category !== keys.length) throw Error('Unexpected category count');
-  return result;
+const ranked = teams.sort((a,b) => ratings[b].Rating - ratings[a].Rating || a.localeCompare(b));
+const rendered = ranked.map((id,index) => {
+  const html = blocks.find(b => b[1] === id)?.[0];
+  if (!html || squads[id].length !== html.split('<li>').length-1 ||
+      squads[id].some(p => !html.includes('>'+p.name+'<small>'))) throw Error('Roster mismatch '+id);
+  const r = ratings[id];
+  const bat = [r['Bat PP'],r['Bat middle'],r['Bat death']];
+  const bowl = [r['Bowl PP'],r['Bowl middle'],r['Bowl death']];
+  const values = [...bat,...bowl,r.Balance,r.Specialists,r.Impact,r.Fielding,r.Bench];
+  const weights = [12,14,14,15,10,15,8,5,3,2,2];
+  const total = values.reduce((sum,v,i) => sum+v*weights[i]/100,0);
+  if ([...values,r.Rating].some(v => !Number.isFinite(v) || v<0 || v>100) ||
+      Math.abs(total-r.Rating) > .01001) throw Error('Invalid rating '+id);
+  const row = (label:string, scores:number[]) =>
+    '<tr><th scope="row">'+label+'</th>'+scores.map(v=>'<td>'+v.toFixed(2)+'</td>').join('')+'</tr>';
+  const table = '<table class="phase-grid" aria-label="Phase ratings out of 100"><thead><tr><th scope="col">Phase</th><th scope="col">Powerplay</th><th scope="col">Middle</th><th scope="col">Death</th></tr></thead><tbody>'+
+    row('Batting',bat)+row('Bowling',bowl)+'</tbody></table>';
+  return html.replace(/<span class="rank">\d+<\/span>/,'<span class="rank">'+String(index+1).padStart(2,'0')+'</span>')
+    .replace(/<strong>[\d.]+<\/strong>/,'<strong>'+r.Rating.toFixed(2)+'</strong>')
+    .replace(/<\/summary>[\s\S]*?<h2>/,'</summary>\n '+table+'<h2>');
 });
-let next = 0;
-writeFileSync('ipl-squads.html', page.replace(/<details name="teams"[^>]*>[\s\S]*?<\/details>/g, () => rendered[next++]));
+let i=0;
+writeFileSync(path,page.replace(pattern,()=>rendered[i++]));

@@ -13,8 +13,11 @@
 .squads summary b { font-size: clamp(16px,2vw,23px); line-height: 1.2 }
 .squads strong { font-size: clamp(24px,3vw,38px); font-variant-numeric: tabular-nums }
 .squads .rank { color: var(--ed-muted); font-weight: 700 }
-.squads .breakdown { display: grid; grid-template-columns: repeat(6,1fr); gap: 12px; padding: 20px; text-align: center; background: var(--ed-soft); font-size: 13px }
-.squads .breakdown b { display: block; font-size: 21px }
+.squads .phase-grid { width:100%; table-layout:fixed; border-collapse:collapse; background:var(--ed-soft); color:var(--ed-ink); font-size:clamp(12px,2vw,16px); font-variant-numeric:tabular-nums }
+.squads .phase-grid :is(th,td) { padding:10px 3px; text-align:center; border-top:1px solid var(--ed-line) }
+.squads .phase-grid th { color:var(--ed-muted); font-size:.93em }
+.squads .phase-grid td { font-weight:700 }
+.squads .phase-grid th:first-child { text-align:left; padding-left:clamp(8px,2vw,22px) }
 .squads h2 { font-size: 19px; margin: 22px 20px 8px }
 .squads ul { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(100%,260px),1fr)); margin: 0 20px 22px; padding: 0; gap: 0 18px }
 .squads li { display: flex; align-items: center; gap: 12px; border-top: 1px solid var(--ed-line); padding: 10px 0; font-weight: 650 }
@@ -24,5 +27,4 @@
  .squads summary { grid-template-columns: 36px 1fr auto 16px; gap: 9px; padding: 10px }
  .squads .rank { display: none }
  .squads summary small { font-size: 12px }
- .squads .breakdown { grid-template-columns: repeat(3,1fr); padding: 12px 6px; gap: 12px 4px; font-size: 12px }
 }
