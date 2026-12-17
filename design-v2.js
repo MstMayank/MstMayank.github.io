@@ -48,7 +48,7 @@
   const page = location.pathname.replace(/\/index\.html$/, '/').split('/').pop() || '';
   // Pages reached from the Tools hub light up "Tools"; the article lights up "Stories".
   const section = {'player-battle.html': 'tools.html', 'venues.html': 'tools.html', 'preview.html': 'tools.html', 'record-book.html': 'tools.html',
-    'fantasy.html': 'tools.html', 'ipl-retentions.html': 'tools.html', 'what-makes-the-ipl-so-special.html': 'writing.html'};
+    'fantasy.html': 'tools.html', 'ipl-squads.html': 'tools.html', 'what-makes-the-ipl-so-special.html': 'writing.html'};
   const here = section[page] || page;
   links?.querySelectorAll('a').forEach(link => {
     const target = new URL(link.href, location.href);
