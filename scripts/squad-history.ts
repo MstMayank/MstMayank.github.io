@@ -1,3 +1,4 @@
+import {domesticHistory} from "./squad-domestic";
 import {readFileSync} from 'node:fs';
 import type {Member} from '../lib/ipl-auction/rating/expert';
 
@@ -58,12 +59,19 @@ export function squadHistory(players: Member[]) {
   if (coles && !history.has(coles.id)) history.set(coles.id,{style:'SPIN',formats:{
     t20s_male:{runs:49,balls:46,outs:2,wickets:0,conceded:82,legal:54}
   }});
+  for (const player of players) {
+    if (history.has(player.id)) continue;
+    const domestic = domesticHistory(player.name);
+    if (domestic) history.set(player.id, domestic);
+  }
   return new Map([...history].map(([id,h]) => [id, careerRating(h)] as const));
 }
 
 // Format-specific reference rates keep Test scoring rates out of T20 comparisons.
 // Columns: weight, batting SR, batting average, economy, balls per wicket.
 const reference: Record<string, number[]> = {
+  domestic: [.5,135,28,8.5,22],
+  youth: [.18,80,30,5,32],
   ipl: [1,135,28,8.5,22],
   t20s_male: [.8,130,26,8,21],
   odis_male: [.35,90,35,5.5,33],
