@@ -54,10 +54,11 @@ function bowling(count: Counts, phase?: number) {
   return adjust(.55 * control + .45 * strike, count.legalBalls, phase === undefined ? anchors.sample.bowling : anchors.sample.phase);
 }
 
-function profile(member: Member, records: IPLRecord[], metadata?: PlayerMetadata, impact?: SeasonImpact) {
+type CareerRating = Pick<PlayerRating,'batting'|'bowling'|'style'|'confidence'> & {balls:number; deliveries:number};
+function profile(member: Member, records: IPLRecord[], metadata?: PlayerMetadata, impact?: SeasonImpact, career?: CareerRating) {
   const review = expertProfiles.find(item => item.playerId === member.id);
   const position = [0, 0, 0];
-  let balls = 0, deliveries = 0;
+  let balls = career?.balls ?? 0, deliveries = career?.deliveries ?? 0;
   for (const record of records) {
     balls += record.totals.balls;
     deliveries += record.totals.legalBalls;
@@ -82,19 +83,19 @@ function profile(member: Member, records: IPLRecord[], metadata?: PlayerMetadata
     return .9 * base + .1 * matchupFloor;
   }) : null;
   const rawBowl = bowlingOption ? blend(records, r => bowling(r.totals)) : null;
-  const bat = battingOption ? impactQuality(rawBat, impact, 'batting') : null;
-  const bowl = bowlingOption ? impactQuality(rawBowl, impact, 'bowling') : null;
+  const bat = battingOption ? impactQuality(rawBat ?? career?.batting ?? null, impact, 'batting') : null;
+  const bowl = bowlingOption ? impactQuality(rawBowl ?? career?.bowling ?? null, impact, 'bowling') : null;
   const phase = Object.fromEntries(phases.map((p, i) => [p, {
     batting: battingOption ? blend(records, r => batting(r.phases[p], batRole === 'FINISHER', i)) : null,
     bowling: bowlingOption ? blend(records, r => bowling(r.phases[p], i)) : null,
     confidence: 0,
   }])) as PlayerRating['phase'];
-  const confidence = blend(records, r => Math.max(support(r.totals.balls, anchors.sample.batting), support(r.totals.legalBalls, anchors.sample.bowling))) ?? 0;
+  const confidence = career?.confidence ?? blend(records, r => Math.max(support(r.totals.balls, anchors.sample.batting), support(r.totals.legalBalls, anchors.sample.bowling))) ?? 0;
   const coverage = records.reduce((sum, r) => sum + seasonWeights[r.year as keyof typeof seasonWeights], 0);
   const rating: PlayerRating = {
     id: member.id, name: member.name, metadataSource: metadata?.metadataSource ?? null, metadataStatus: metadata?.metadataStatus ?? 'UNAVAILABLE',
-    batRole, style: metadata?.bowlingStyle ?? 'UNKNOWN', keeper, battingOption, bowlingOption, allRounder,
-    batting: bat, bowling: bowl, form: null, experience: null, phase, roles: {}, confidence: confidence * coverage * 100,
+    batRole, style: career?.style ?? metadata?.bowlingStyle ?? 'UNKNOWN', keeper, battingOption, bowlingOption, allRounder,
+    batting: bat, bowling: bowl, form: null, experience: null, phase, roles: {}, confidence: confidence * (career ? 1 : coverage) * 100,
     seasonCoverage: coverage, matches: records.reduce((sum, r) => sum + r.matches, 0), metrics: null, seasons: [], issues: [],
     selectionQuality: (Math.max(bat ?? prior, bowl ?? prior) + (allRounder ? 4 : 0)) * (.85 + .15 * confidence),
   };
@@ -182,7 +183,7 @@ export function squadMembers(session: SessionView): Member[] {
   }))];
 }
 
-export function createExpertEngine(dataset: RatingDataset, impacts?: readonly SeasonImpact[], includeFullBench = false) {
+export function createExpertEngine(dataset: RatingDataset, impacts?: readonly SeasonImpact[], includeFullBench = false, careers?: ReadonlyMap<string, CareerRating>) {
   const impactById = impactIndex(impacts ?? []);
   const seasons = dataset.seasons.filter(s => s.completed && s.verified && s.year in seasonWeights);
   const years = new Set(seasons.map(s => s.year));
@@ -208,7 +209,7 @@ export function createExpertEngine(dataset: RatingDataset, impacts?: readonly Se
   }));
 
   function evaluate(members: Member[]) {
-    const pool = [...members].sort((a, b) => a.id.localeCompare(b.id)).map(member => profile(member, records.get(member.id) ?? [], metadata.get(member.id), impactById.get(member.id)));
+    const pool = [...members].sort((a, b) => a.id.localeCompare(b.id)).map(member => profile(member, records.get(member.id) ?? [], metadata.get(member.id), impactById.get(member.id), careers?.get(member.id)));
     const reference = impacts ? undefined : approved.get(rosterKey(pool.map(p => p.id)));
     const {xi, reason} = practicalXI(pool);
     const incomplete = !xi.length;

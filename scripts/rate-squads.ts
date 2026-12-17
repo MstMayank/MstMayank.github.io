@@ -1,5 +1,9 @@
 // Run with node --import tsx scripts/rate-squads.ts after updating the season squads.
 import {readFileSync, writeFileSync} from 'node:fs';
+import {squadHistory} from './squad-history';
+import {expertBaselines} from '../browser-auction/expert-baselines';
+import {baselineSquad} from '../browser-auction/store';
+import {overall} from '../lib/ipl-auction/rating/expert';
 import {data} from './squad-dataset';
 import {createExpertEngine, type Member} from '../lib/ipl-auction/rating/expert';
 import {categories, type Category} from '../lib/ipl-auction/rating/expert-config';
@@ -14,7 +18,12 @@ for (const player of data.players) {
 }
 
 // Apply identical season weights and performance thresholds to every team.
-const evaluate = createExpertEngine(data, impacts, true);
+const recent = new Set(data.records.filter(r => r.competition === 'IPL' && r.year >= 2024 && r.year <= 2026 && r.matches > 0).map(r => r.playerId));
+const eligible = players.filter(p => !recent.has(p.id));
+const history = squadHistory(eligible);
+console.log('Career coverage', history.size, 'of', eligible.length, 'eligible players');
+const evaluate = createExpertEngine(data, impacts, true, history);
+const baseline = createExpertEngine(data, impacts, true);
 const keys = Object.keys(categories) as Category[];
 const page = readFileSync('ipl-squads.html', 'utf8');
 const blocks = [...page.matchAll(/<details name="teams" id="([^"]+)"[^>]*>[\s\S]*?<\/details>/g)];
@@ -25,7 +34,13 @@ const ranked = blocks.map(([html, id]) => {
     throw Error('Squad and page disagree for '+id);
   }
   const report = evaluate(members);
-  console.log(id, report.overallRating, report.coveredPlayers, '/', members.length);
+  const priorSquad = baseline(baselineSquad(id));
+  for (const key of keys) {
+    const difference = report[key] - priorSquad[key];
+    report[key] = Math.min(100, Math.max(0, expertBaselines[id][key] + difference));
+  }
+  report.overallRating = overall(report);
+  console.log(id, report.overallRating, members.filter(p => history.has(p.id)).map(p => p.name));
   return {html, id, report};
 }).sort((a,b) => b.report.overallRating - a.report.overallRating || a.id.localeCompare(b.id));
 
