@@ -1,8 +1,5 @@
 {
-  "discoveryPending": [
-    "series 24886: HTTP Error 502: Bad Gateway",
-    "series 24918 on 2026-12-10: HTTP Error 502: Bad Gateway"
-  ],
+  "discoveryPending": [],
   "matches": {
     "1539439": {
       "aliases": {
@@ -6388,6 +6385,479 @@
         ]
       ]
     },
+    "1563432": {
+      "aliases": {
+        "espn:1054103": [
+          "AGC Vimukthi",
+          "Aluth Gedara Chethana Vimukthi",
+          "Chethana Vimukthi"
+        ],
+        "espn:1176132": [
+          "P Litchfield",
+          "Phoebe Litchfield"
+        ],
+        "espn:1208915": [
+          "T Shehani",
+          "Tharuka Shehani",
+          "Tharuka Shehani Vithanawasam"
+        ],
+        "espn:1215360": [
+          "G Voll",
+          "Georgia Voll"
+        ],
+        "espn:1290105": [
+          "RMVD Gunaratne",
+          "Rajapaksha Mudiyanselage Vishmi Dewmini Gunarathne",
+          "Vishmi Gunaratne"
+        ],
+        "espn:1321016": [
+          "Edirisooriya Mohottilage Kaushini Nuthyanga Heram Senavirathna",
+          "Kaushini Nuthyangana"
+        ],
+        "espn:1343643": [
+          "LK Hamilton",
+          "Lucy Hamilton",
+          "Lucy Kay Hamilton"
+        ],
+        "espn:1380033": [
+          "NM Meepage",
+          "Nimasha Madushani Meepage",
+          "Nimasha Meepage"
+        ],
+        "espn:275487": [
+          "EA Perry",
+          "Ellyse Alexandra Perry",
+          "Ellyse Perry"
+        ],
+        "espn:318853": [
+          "AMCJK Athapaththu",
+          "Athapaththu Mudiyanselage Chamari Jayangani Kumai Athapaththu",
+          "Chamari Athapaththu"
+        ],
+        "espn:381258": [
+          "BL Mooney",
+          "Beth Mooney",
+          "Bethany Louise Mooney"
+        ],
+        "espn:381311": [
+          "TM McGrath",
+          "Tahlia May McGrath",
+          "Tahlia McGrath"
+        ],
+        "espn:420314": [
+          "M Schutt",
+          "Megan Schutt"
+        ],
+        "espn:557764": [
+          "NND Silva",
+          "Nilakshika Silva",
+          "Nishshanka Nilakshika Damayanthi Silva"
+        ],
+        "espn:557839": [
+          "H Samarawickrama",
+          "Harshitha Madavi Dissanayake Samarawickrama",
+          "Harshitha Samarawickrama"
+        ],
+        "espn:631609": [
+          "BMSM Kumari",
+          "Dasanayaka Mudiyanselage Sugandika Manel Kumari",
+          "Sugandika Kumari"
+        ],
+        "espn:858809": [
+          "A Gardner",
+          "Ashleigh Gardner",
+          "Ashleigh Katherine Gardner"
+        ],
+        "espn:923703": [
+          "Kavisha Dilhari",
+          "WK Dilhari",
+          "Welikonthage Kavisha Dilhari"
+        ],
+        "espn:924291": [
+          "I Dulani",
+          "Imesha Dulani",
+          "Imesha Dulani Witharana"
+        ],
+        "espn:944373": [
+          "S Molineux",
+          "Sophie Molineux"
+        ],
+        "espn:944393": [
+          "AM King",
+          "Alana King",
+          "Alana Maria King"
+        ],
+        "espn:946057": [
+          "G Wareham",
+          "Georgia Lee Wareham",
+          "Georgia Wareham"
+        ]
+      },
+      "date": "2026-12-18",
+      "format": "ODI",
+      "rows": [
+        [
+          "Batting",
+          "Vishmi Gunaratne",
+          "Sri Lanka",
+          "Australia",
+          0,
+          0,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:1290105",
+          "",
+          "1563432",
+          2,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Chamari Athapaththu",
+          "Sri Lanka",
+          "Australia",
+          0,
+          28,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:318853",
+          "",
+          "1563432",
+          1,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Chamari Athapaththu",
+          "Sri Lanka",
+          "Australia",
+          4,
+          0,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:318853",
+          "",
+          "1563432",
+          2,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Imesha Dulani",
+          "Sri Lanka",
+          "Australia",
+          28,
+          0,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:924291",
+          "",
+          "1563432",
+          2,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Harshitha Samarawickrama",
+          "Sri Lanka",
+          "Australia",
+          7,
+          0,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:557839",
+          "",
+          "1563432",
+          2,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Nilakshika Silva",
+          "Sri Lanka",
+          "Australia",
+          0,
+          0,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:557764",
+          "",
+          "1563432",
+          2,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Kavisha Dilhari",
+          "Sri Lanka",
+          "Australia",
+          0,
+          22,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:923703",
+          "",
+          "1563432",
+          1,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Sugandika Kumari",
+          "Sri Lanka",
+          "Australia",
+          0,
+          27,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:631609",
+          "",
+          "1563432",
+          1,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Chethana Vimukthi",
+          "Sri Lanka",
+          "Australia",
+          0,
+          36,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:1054103",
+          "",
+          "1563432",
+          1,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Nimasha Meepage",
+          "Sri Lanka",
+          "Australia",
+          0,
+          27,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:1380033",
+          "",
+          "1563432",
+          1,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Tharuka Shehani",
+          "Sri Lanka",
+          "Australia",
+          0,
+          27,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:1208915",
+          "",
+          "1563432",
+          1,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Phoebe Litchfield",
+          "Australia",
+          "Sri Lanka",
+          87,
+          0,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:1176132",
+          "",
+          "1563432",
+          1,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Georgia Voll",
+          "Australia",
+          "Sri Lanka",
+          73,
+          0,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:1215360",
+          "",
+          "1563432",
+          1,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Ellyse Perry",
+          "Australia",
+          "Sri Lanka",
+          4,
+          0,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:275487",
+          "",
+          "1563432",
+          1,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Ashleigh Gardner",
+          "Australia",
+          "Sri Lanka",
+          2,
+          11,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:858809",
+          "",
+          "1563432",
+          2,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Sophie Molineux",
+          "Australia",
+          "Sri Lanka",
+          0,
+          11,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:944373",
+          "",
+          "1563432",
+          2,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Megan Schutt",
+          "Australia",
+          "Sri Lanka",
+          0,
+          16,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:420314",
+          "",
+          "1563432",
+          2,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Lucy Hamilton",
+          "Australia",
+          "Sri Lanka",
+          1,
+          1,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "espn:1343643",
+          "",
+          "1563432",
+          2,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Team totals",
+          "Sri Lanka",
+          "Sri Lanka",
+          "Australia",
+          40,
+          0,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "",
+          "",
+          "1563432",
+          2,
+          "2026-12-18",
+          "recent-scorecard"
+        ],
+        [
+          "Team totals",
+          "Australia",
+          "Australia",
+          "Sri Lanka",
+          170,
+          0,
+          "2026-12-18",
+          "female",
+          "Australia Women in Sri Lanka ODI Series 2026/27",
+          "2026",
+          "",
+          "",
+          "1563432",
+          1,
+          "2026-12-18",
+          "recent-scorecard"
+        ]
+      ]
+    },
     "1563766": {
       "aliases": {
         "espn:1143147": [
@@ -10800,6 +11270,6 @@
     }
   },
   "pending": {},
-  "scannedThrough": "2026-12-18",
+  "scannedThrough": "2026-12-19",
   "version": 1
 }
