@@ -1,14 +1,570 @@
 {
   "discoveryPending": [
-    "series 1554058 on 2026-12-12: HTTP Error 502: Bad Gateway",
-    "series 24196 on 2026-12-17: HTTP Error 502: Bad Gateway",
-    "series 24196 on 2026-12-19: HTTP Error 502: Bad Gateway",
-    "series 24464 on 2026-12-15: HTTP Error 502: Bad Gateway",
-    "series 24558 on 2026-12-19: HTTP Error 502: Bad Gateway",
-    "series 24886 on 2026-12-18: HTTP Error 502: Bad Gateway",
-    "series 24888 on 2026-12-16: HTTP Error 502: Bad Gateway"
+    "series 1565655: HTTP Error 502: Bad Gateway",
+    "series 1566840: HTTP Error 502: Bad Gateway",
+    "series 24195: HTTP Error 502: Bad Gateway",
+    "series 24903: HTTP Error 502: Bad Gateway",
+    "series 24905 on 2026-12-13: HTTP Error 502: Bad Gateway",
+    "series 24918: HTTP Error 502: Bad Gateway",
+    "series 24937: HTTP Error 502: Bad Gateway"
   ],
   "matches": {
+    "1529237": {
+      "aliases": {
+        "espn:1028655": [
+          "P Nissanka",
+          "Pathum Nissanka",
+          "Pathum Nissanka Silva"
+        ],
+        "espn:1070173": [
+          "Shubman Gill"
+        ],
+        "espn:1152427": [
+          "DN Wellalage",
+          "Dunith Nethmika Wellalage",
+          "Dunith Wellalage"
+        ],
+        "espn:1171180": [
+          "P Rathnayake",
+          "Pavan Rathnayake"
+        ],
+        "espn:1175496": [
+          "K Nitish Kumar Reddy",
+          "Kaki Nitish Kumar Reddy",
+          "Nitish Kumar Reddy"
+        ],
+        "espn:1287033": [
+          "Gurnoor Brar"
+        ],
+        "espn:234675": [
+          "RA Jadeja",
+          "Ravindra Jadeja",
+          "Ravindrasinh Anirudhsinh Jadeja"
+        ],
+        "espn:253802": [
+          "V Kohli",
+          "Virat Kohli"
+        ],
+        "espn:34102": [
+          "RG Sharma",
+          "Rohit Gurunath Sharma",
+          "Rohit Sharma"
+        ],
+        "espn:422108": [
+          "KL Rahul",
+          "Kannaur Lokesh Rahul"
+        ],
+        "espn:437316": [
+          "Dasun Shanaka",
+          "MD Shanaka",
+          "Madagamagamage Dasun Shanaka"
+        ],
+        "espn:552152": [
+          "Dushmantha Chameera",
+          "PVD Chameera",
+          "Pathira Vasan Dushmantha Chameera"
+        ],
+        "espn:625383": [
+          "JJ Bumrah",
+          "Jasprit Bumrah",
+          "Jasprit Jasbirsingh Bumrah"
+        ],
+        "espn:629074": [
+          "BKG Mendis",
+          "Balapuwaduge Kusal Gimhan Mendis",
+          "Kusal Mendis"
+        ],
+        "espn:681681": [
+          "J Liyanage",
+          "Janith Liyanage",
+          "Kongala Liyanage Janith Vimukthi"
+        ],
+        "espn:719715": [
+          "Washington Sundar"
+        ],
+        "espn:720471": [
+          "Ishan Kishan",
+          "Ishan Pranav Kumar Pandey Kishan"
+        ],
+        "espn:784373": [
+          "Kamindu Mendis",
+          "PHKD Mendis",
+          "Pasqual Handi Kamindu Dilanka Mendis"
+        ],
+        "espn:784379": [
+          "PW Hasaranga",
+          "Pinnaduwage Wanindu Hasaranga de Silva",
+          "Wanindu Hasaranga"
+        ],
+        "espn:786925": [
+          "AM Fernando",
+          "Asitha Fernando",
+          "Asitha Madusanka Fernando"
+        ],
+        "espn:793007": [
+          "D Madushanka",
+          "Dilshan Madushanka",
+          "Lokumarakkalage Dilshan Madushanka"
+        ],
+        "espn:940973": [
+          "Mohammed Siraj"
+        ]
+      },
+      "date": "2026-12-19",
+      "format": "ODI",
+      "rows": [
+        [
+          "Batting",
+          "Rohit Sharma",
+          "India",
+          "Sri Lanka",
+          25,
+          0,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:34102",
+          "",
+          "1529237",
+          2,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Shubman Gill",
+          "India",
+          "Sri Lanka",
+          172,
+          0,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:1070173",
+          "",
+          "1529237",
+          2,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Virat Kohli",
+          "India",
+          "Sri Lanka",
+          107,
+          0,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:253802",
+          "",
+          "1529237",
+          2,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Ravindra Jadeja",
+          "India",
+          "Sri Lanka",
+          1,
+          30,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:234675",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Nitish Kumar Reddy",
+          "India",
+          "Sri Lanka",
+          1,
+          18,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:1175496",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Washington Sundar",
+          "India",
+          "Sri Lanka",
+          1,
+          46,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:719715",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Gurnoor Brar",
+          "India",
+          "Sri Lanka",
+          0,
+          61,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:1287033",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Mohammed Siraj",
+          "India",
+          "Sri Lanka",
+          0,
+          87,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:940973",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Jasprit Bumrah",
+          "India",
+          "Sri Lanka",
+          2,
+          63,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:625383",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Pathum Nissanka",
+          "Sri Lanka",
+          "India",
+          63,
+          0,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:1028655",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Kamindu Mendis",
+          "Sri Lanka",
+          "India",
+          20,
+          0,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:784373",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Kusal Mendis",
+          "Sri Lanka",
+          "India",
+          108,
+          0,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:629074",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Pavan Rathnayake",
+          "Sri Lanka",
+          "India",
+          0,
+          0,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:1171180",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Janith Liyanage",
+          "Sri Lanka",
+          "India",
+          14,
+          0,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:681681",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Janith Liyanage",
+          "Sri Lanka",
+          "India",
+          0,
+          30,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:681681",
+          "",
+          "1529237",
+          2,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Dasun Shanaka",
+          "Sri Lanka",
+          "India",
+          79,
+          0,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:437316",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Dasun Shanaka",
+          "Sri Lanka",
+          "India",
+          0,
+          14,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:437316",
+          "",
+          "1529237",
+          2,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Batting",
+          "Wanindu Hasaranga",
+          "Sri Lanka",
+          "India",
+          12,
+          0,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:784379",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Wanindu Hasaranga",
+          "Sri Lanka",
+          "India",
+          0,
+          64,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:784379",
+          "",
+          "1529237",
+          2,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Dunith Wellalage",
+          "Sri Lanka",
+          "India",
+          0,
+          62,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:1152427",
+          "",
+          "1529237",
+          2,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Dushmantha Chameera",
+          "Sri Lanka",
+          "India",
+          0,
+          42,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:552152",
+          "",
+          "1529237",
+          2,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Asitha Fernando",
+          "Sri Lanka",
+          "India",
+          1,
+          54,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:786925",
+          "",
+          "1529237",
+          2,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Bowling",
+          "Dilshan Madushanka",
+          "Sri Lanka",
+          "India",
+          0,
+          40,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "espn:793007",
+          "",
+          "1529237",
+          2,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Team totals",
+          "India",
+          "India",
+          "Sri Lanka",
+          314,
+          0,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "",
+          "",
+          "1529237",
+          2,
+          "2026-12-19",
+          "recent-scorecard"
+        ],
+        [
+          "Team totals",
+          "Sri Lanka",
+          "Sri Lanka",
+          "India",
+          311,
+          0,
+          "2026-12-19",
+          "male",
+          "Sri Lanka in India ODI Series 2026/27",
+          "2026",
+          "",
+          "",
+          "1529237",
+          1,
+          "2026-12-19",
+          "recent-scorecard"
+        ]
+      ]
+    },
     "1539439": {
       "aliases": {
         "espn:1070173": [
@@ -6419,7 +6975,8 @@
           "Vishmi Gunaratne"
         ],
         "espn:1321016": [
-          "Edirisooriya Mohottilage Kaushini Nuthyanga Heram Senavirathna",
+          "Edirisooriya Mohottige Kaushini Nuthyanga Seram Senavirathna",
+          "Kaushini Nuthyanga",
           "Kaushini Nuthyangana"
         ],
         "espn:1343643": [
@@ -11277,7 +11834,10 @@
       ]
     }
   },
-  "pending": {},
+  "pending": {
+    "1564612": "24902",
+    "1564829": "24905"
+  },
   "scannedThrough": "2026-12-19",
   "version": 1
 }
