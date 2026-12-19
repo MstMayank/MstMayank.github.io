@@ -1,23 +1,12 @@
 {
   "discoveryPending": [
-    "series 1554058: HTTP Error 504: Gateway Timeout",
-    "series 1561011: HTTP Error 502: Bad Gateway",
-    "series 1565435: HTTP Error 502: Bad Gateway",
-    "series 1565655 on 2026-12-16: HTTP Error 502: Bad Gateway",
-    "series 1565655 on 2026-12-19: HTTP Error 502: Bad Gateway",
-    "series 24196: HTTP Error 502: Bad Gateway",
-    "series 24280: HTTP Error 502: Bad Gateway",
-    "series 24285: HTTP Error 502: Bad Gateway",
-    "series 24464: HTTP Error 502: Bad Gateway",
-    "series 24557: HTTP Error 504: Gateway Timeout",
-    "series 24558: HTTP Error 502: Bad Gateway",
-    "series 24651: HTTP Error 502: Bad Gateway",
-    "series 24886: HTTP Error 502: Bad Gateway",
-    "series 24888: HTTP Error 502: Bad Gateway",
-    "series 24903 on 2026-12-12: HTTP Error 502: Bad Gateway",
-    "series 24905 on 2026-12-09: HTTP Error 502: Bad Gateway",
-    "series 24918 on 2026-12-11: HTTP Error 502: Bad Gateway",
-    "series 24935: HTTP Error 504: Gateway Timeout"
+    "series 1554058 on 2026-12-12: HTTP Error 502: Bad Gateway",
+    "series 24196 on 2026-12-17: HTTP Error 502: Bad Gateway",
+    "series 24196 on 2026-12-19: HTTP Error 502: Bad Gateway",
+    "series 24464 on 2026-12-15: HTTP Error 502: Bad Gateway",
+    "series 24558 on 2026-12-19: HTTP Error 502: Bad Gateway",
+    "series 24886 on 2026-12-18: HTTP Error 502: Bad Gateway",
+    "series 24888 on 2026-12-16: HTTP Error 502: Bad Gateway"
   ],
   "matches": {
     "1539439": {
@@ -11288,11 +11277,7 @@
       ]
     }
   },
-  "pending": {
-    "1539524": "24463",
-    "1564829": "24905",
-    "1564830": "24905"
-  },
+  "pending": {},
   "scannedThrough": "2026-12-19",
   "version": 1
 }
