@@ -7,9 +7,9 @@
       "revision": "bec0847ed4c9aa46"
     },
     "ODI": {
-      "matches": 3280,
+      "matches": 3281,
       "through": "2026-12-19",
-      "revision": "0a2b89a53b87c7a9"
+      "revision": "2198a4abcdd965db"
     },
     "T20I": {
       "matches": 6276,
@@ -17,5 +17,5 @@
       "revision": "5fa3dc125580a0ca"
     }
   },
-  "pendingScorecards": 2
+  "pendingScorecards": 0
 }
