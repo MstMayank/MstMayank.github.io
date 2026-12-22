@@ -10517,8 +10517,8 @@
       {
         "competition": "Women’s ODI",
         "date": "2026-12-20",
-        "summary": "Tahlia May McGrath took 5 wickets for 45 runs for Australia against Sri Lanka in ODI cricket.",
-        "title": "Tahlia May McGrath takes 5/45 against Sri Lanka"
+        "summary": "Tahlia McGrath took 5 wickets for 45 runs for Australia against Sri Lanka in ODI cricket.",
+        "title": "Tahlia McGrath takes 5/45 against Sri Lanka"
       },
       {
         "competition": "Men’s ODI",
@@ -10551,6 +10551,11 @@
         "title": "United Arab Emirates win Gulf T20I Championship"
       },
       {
+        "date": "2026-12-21",
+        "summary": "Thailand defeated Philippines by 20 runs in the final of Thailand Tri-Nation T20I Series.",
+        "title": "Thailand win Thailand Tri-Nation T20I Series"
+      },
+      {
         "competition": "Men’s T20I",
         "date": "2022-12-21",
         "summary": "Rizwan Butt took 5 wickets for 16 runs for Bahrain against Singapore in T20I cricket.",
@@ -10561,12 +10566,6 @@
         "date": "2023-12-21",
         "summary": "Sanju Samson scored 108 for India against South Africa in ODI cricket.",
         "title": "Sanju Samson scores 108 against South Africa"
-      },
-      {
-        "competition": "Women’s ODI",
-        "date": "2024-12-21",
-        "summary": "Annabel Sutherland scored 105 for Australia against New Zealand in ODI cricket.",
-        "title": "Annabel Sutherland scores 105 against New Zealand"
       }
     ],
     "12-22": [
