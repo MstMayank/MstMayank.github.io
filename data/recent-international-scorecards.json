@@ -1,11 +1,5 @@
 {
-  "discoveryPending": [
-    "series 24886 on 2026-12-18: HTTP Error 502: Bad Gateway",
-    "series 24888 on 2026-12-16: HTTP Error 504: Gateway Timeout",
-    "series 24937: HTTP Error 502: Bad Gateway",
-    "series 24949 on 2026-12-18: HTTP Error 504: Gateway Timeout",
-    "series 24950 on 2026-12-19: HTTP Error 502: Bad Gateway"
-  ],
+  "discoveryPending": [],
   "matches": {
     "1529238": {
       "aliases": {
