@@ -1,5 +1,13 @@
 {
-  "discoveryPending": [],
+  "discoveryPending": [
+    "series 1561011: HTTP Error 502: Bad Gateway",
+    "series 1567215: HTTP Error 502: Bad Gateway",
+    "series 1568149: HTTP Error 502: Bad Gateway",
+    "series 24280: HTTP Error 502: Bad Gateway",
+    "series 24285: HTTP Error 502: Bad Gateway",
+    "series 24459: HTTP Error 502: Bad Gateway",
+    "series 24461: HTTP Error 502: Bad Gateway"
+  ],
   "matches": {
     "1529238": {
       "aliases": {
