@@ -15,7 +15,7 @@
 .squads .rank { color: var(--ed-muted); font-weight: 700 }
 .squads .phase-grid { width:100%; table-layout:fixed; border-collapse:collapse; background:var(--ed-soft); color:var(--ed-ink); font-size:clamp(12px,2vw,16px); font-variant-numeric:tabular-nums }
 .squads .phase-grid :is(th,td) { padding:10px 3px; text-align:center; border-top:1px solid var(--ed-line) }
-.squads .phase-grid th { color:var(--ed-muted); font-size:.93em }
+.squads .phase-grid th { color:var(--ed-muted); font-size:max(12px, .93em) }
 .squads .phase-grid td { font-weight:700 }
 .squads .phase-grid th:first-child { text-align:left; padding-left:clamp(8px,2vw,22px) }
 .squads h2 { font-size: 19px; margin: 22px 20px 8px }
