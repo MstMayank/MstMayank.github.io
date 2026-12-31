@@ -4,14 +4,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IPL Match Charts: Worm, Manhattan, Win Probability | The Cricket Space</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="canonical" href="https://mstmayank.github.io/match.html">
+<link rel="canonical" href="https://thecricketspace.in/match.html">
 <meta name="description" content="Every IPL and WPL match with a worm chart, Manhattan chart, ball-by-ball win probability for the chase, and the top batters and bowlers.">
 <meta name="theme-color" content="#09090f" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f6f6fb" media="(prefers-color-scheme: light)">
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Cricket Space">
 <meta property="og:title" content="IPL Match Charts | The Cricket Space">
 <meta property="og:description" content="Worm, Manhattan and win-probability charts for every IPL and WPL match.">
-<meta property="og:url" content="https://mstmayank.github.io/match.html">
-<meta property="og:image" content="https://mstmayank.github.io/og-record-book.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://thecricketspace.in/match.html">
+<meta property="og:image" content="https://thecricketspace.in/og-record-book.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <style>
   * { box-sizing: border-box; }
@@ -244,7 +244,7 @@
     $('mx-foot').textContent = 'Source: Cricsheet ball-by-ball data. Scorecards show the top 4 batters and top 3 bowlers. Super overs are not charted.';
     const title = match.teams[0] + ' vs ' + match.teams[1] + ', ' + idx.label + ' ' + match.season + ': worm, Manhattan, win probability | The Cricket Space';
     document.title = title;
-    document.querySelector('link[rel="canonical"]').href = 'https://mstmayank.github.io/' + link({id: matchId});
+    document.querySelector('link[rel="canonical"]').href = 'https://thecricketspace.in/' + link({id: matchId});
     document.querySelector('meta[name="description"]').content = match.teams[0] + ' vs ' + match.teams[1] + ' (' + when(match.date) + '): ' + $('mx-result').textContent + '. Worm, Manhattan and ball-by-ball win-probability charts.';
   }
 

@@ -1567,7 +1567,7 @@ function venueLabel(name) {
       write(lead.toUpperCase(), y, `700 ${Math.round(20 * big)}px Manrope, Arial, sans-serif`, gold);
       for (const part of parts) { y += Math.round(36 * big); write(part.trim(), y, `700 ${Math.round(24 * big)}px Manrope, Arial, sans-serif`, cream); }
     }
-    write('mstmayank.github.io/player-battle', H - Math.round(40 * big), `700 ${Math.round(20 * big)}px Manrope, Arial, sans-serif`, gold);
+    write('thecricketspace.in/player-battle', H - Math.round(40 * big), `700 ${Math.round(20 * big)}px Manrope, Arial, sans-serif`, gold);
     return out;
   }
 
@@ -1773,7 +1773,7 @@ function venueLabel(name) {
     rule(1755);
     const phaseLine = cardPhaseLine(table.format);
     if (phaseLine) label(phaseLine, 540, 1800, 26, 956, cream);
-    label('Archived matches · mstmayank.github.io/player-battle', 540, phaseLine ? 1846 : 1834, 20, 956, muted);
+    label('Archived matches · thecricketspace.in/player-battle', 540, phaseLine ? 1846 : 1834, 20, 956, muted);
     photos.filter(photo=>photo?.credit).forEach((photo,index)=>label(photo.credit,540,1863+index*24,17,956,muted));
     const output = composeCardSize(canvas, table, names);
     output.toBlob(blob=>{

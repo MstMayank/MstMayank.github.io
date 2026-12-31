@@ -1,6 +1,6 @@
 # The Cricket Space
 
-Cricket stories, records and player comparisons by Mayank Shekhar Tiwari, live at <https://mstmayank.github.io/>.
+Cricket stories, records and player comparisons by Mayank Shekhar Tiwari, live at <https://thecricketspace.in/>.
 
 ## Pages
 

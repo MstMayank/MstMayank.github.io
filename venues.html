@@ -4,14 +4,14 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>IPL Venue Stats and Pitch Reports | The Cricket Space</title>
 <link rel="icon" href="/favicon.svg" type="image/svg+xml"><link rel="icon" href="/favicon.ico" sizes="any"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="canonical" href="https://mstmayank.github.io/venues.html">
+<link rel="canonical" href="https://thecricketspace.in/venues.html">
 <meta name="description" content="IPL and WPL ground-by-ground stats: average first-innings score, par scores, chasing record, toss trends, phase run rates and top performers at every venue.">
 <meta name="theme-color" content="#09090f" media="(prefers-color-scheme: dark)"><meta name="theme-color" content="#f6f6fb" media="(prefers-color-scheme: light)">
 <meta property="og:type" content="website"><meta property="og:site_name" content="The Cricket Space">
 <meta property="og:title" content="IPL Venue Stats and Pitch Reports | The Cricket Space">
 <meta property="og:description" content="Average scores, par scores, chasing record, toss trends and top performers at every IPL and WPL ground.">
-<meta property="og:url" content="https://mstmayank.github.io/venues.html">
-<meta property="og:image" content="https://mstmayank.github.io/og-record-book.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://thecricketspace.in/venues.html">
+<meta property="og:image" content="https://thecricketspace.in/og-record-book.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
 <style>
   * { box-sizing: border-box; }
@@ -186,7 +186,7 @@
     $('venue-status').textContent = data.venues.length + ' grounds · ' + num(data.matches) + ' matches · data to ' + when(data.venues.reduce((a, v) => v.lastMatch > a ? v.lastMatch : a, ''));
     setMeta(data.label + ' Venue Stats and Pitch Reports | The Cricket Space',
       'Ground-by-ground ' + data.label + ' stats: average first-innings score, par scores, chasing record, toss trends and top performers at all ' + data.venues.length + ' venues.',
-      'https://mstmayank.github.io/' + link({}));
+      'https://thecricketspace.in/' + link({}));
     const query = $('venue-search').value.trim().toLowerCase();
     const list = data.venues.filter(v => !query || (v.name + ' ' + (v.city || '') + ' ' + v.names.join(' ')).toLowerCase().includes(query));
     const tbody = $('venue-rows');
@@ -261,7 +261,7 @@
     const city = venue.city ? ' (' + venue.city + ')' : '';
     setMeta(venue.name.split(',')[0] + city + ' ' + data.label + ' Stats: Average Score, Pitch Report | The Cricket Space',
       venue.name.split(',')[0] + ' ' + data.label + ' record: average first-innings score ' + fixed(venue.all.firstInnings.average, 0) + ', chasing teams win ' + pct(venue.all.results.chaseWinPct) + ', par scores, toss trends and top performers.',
-      'https://mstmayank.github.io/' + link({v: venue.slug}));
+      'https://thecricketspace.in/' + link({v: venue.slug}));
   }
 
   function open(next) {
