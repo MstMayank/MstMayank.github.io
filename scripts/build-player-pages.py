@@ -27,7 +27,7 @@ from datetime import date
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SITE = 'https://mstmayank.github.io'
+SITE = 'https://thecricketspace.in'
 OUT = ROOT / 'player'
 LEAGUES = {'IPL': 'ipl', 'WPL': 'wpl'}
 FORMATS = [('IPL', 'IPL'), ('WPL', 'WPL'), ('T20I', 'T20I'), ('ODI', 'ODI'), ('Test', 'Test'), ('FC', 'First-class'), ('List A', 'List A')]
@@ -469,7 +469,7 @@ def page(shell, slug, row, profile, leagues, slugs, international=None):
           'mainEntity': {'@type': 'Person', 'name': name, **({'nationality': country} if country else {}), **({'alternateName': ([full_name] if full_name != name else []) + aliases} if aliases or full_name != name else {})}}
     head = shell['head'].replace('{{TITLE}}', esc(title)).replace('{{DESC}}', esc(desc)).replace('{{URL}}', url).replace('{{OGTITLE}}', esc(name + ' | The Cricket Space'))
     if PHOTOS.get(slug):
-        head = head.replace('https://mstmayank.github.io/og-player-battle.jpg', SITE + PHOTOS[slug].replace('/thumbs/', '/').replace('.webp', '.jpg'))
+        head = head.replace('https://thecricketspace.in/og-player-battle.jpg', SITE + PHOTOS[slug].replace('/thumbs/', '/').replace('.webp', '.jpg'))
     short = leagues[0][2] if leagues else ''
     cards = [international_card(profile, international or {})] if leagues else []
     for label, key, sh, s, data in leagues:
@@ -515,7 +515,7 @@ def shell_from(source):
             '<script async src="https://www.googletagmanager.com/gtag/js?id=G-CT3F1MC8VS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag(\'js\',new Date());gtag(\'config\',\'G-CT3F1MC8VS\');</script>\n'
             '<meta property="og:type" content="profile"><meta property="og:site_name" content="The Cricket Space">\n'
             '<meta property="og:title" content="{{OGTITLE}}">\n<meta property="og:description" content="{{DESC}}">\n<meta property="og:url" content="{{URL}}">\n'
-            '<meta property="og:image" content="https://mstmayank.github.io/og-player-battle.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">\n'
+            '<meta property="og:image" content="https://thecricketspace.in/og-player-battle.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">\n'
             '<meta name="twitter:card" content="summary_large_image">\n' + styles.strip() + '<link rel="stylesheet" href="/player/player.css?v=ed-3">\n')
     return {'head': head, 'nav': nav.replace('<a href="/player/">Players</a>', '<a href="/player/" aria-current="page">Players</a>'), 'footer': footer}
 

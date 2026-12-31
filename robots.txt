@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://mstmayank.github.io/sitemap.xml
+Sitemap: https://thecricketspace.in/sitemap.xml

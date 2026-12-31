@@ -71,7 +71,7 @@ class BuiltPagesTests(unittest.TestCase):
 
     def test_page_has_unique_meta(self):
         text = (ROOT / 'player' / f'{self.links["ipl"]["V Kohli"]}.html').read_text()
-        self.assertIn('<link rel="canonical" href="https://mstmayank.github.io/player/virat-kohli.html">', text)
+        self.assertIn('<link rel="canonical" href="https://thecricketspace.in/player/virat-kohli.html">', text)
         self.assertRegex(text, r'<title>Virat Kohli: IPL stats')
         self.assertIn('Batting by phase', text)
         self.assertEqual(len(re.findall(r'id="top"', text)), 1)
