@@ -1,7 +1,5 @@
 {
-  "discoveryPending": [
-    "series 1568149 on 2026-12-23: HTTP Error 502: Bad Gateway"
-  ],
+  "discoveryPending": [],
   "matches": {
     "1539439": {
       "aliases": {
@@ -8730,6 +8728,6 @@
     }
   },
   "pending": {},
-  "scannedThrough": "2027-01-01",
+  "scannedThrough": "2027-01-02",
   "version": 1
 }
